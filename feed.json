@@ -3,8 +3,26 @@
   "home_page_url": "https://news.recart.ir/",
   "feed_url": "https://news.recart.ir/feed.json",
   "description": "فید یکپارچه اخبار روزانه، فناوری و رسانه",
-  "last_updated": "2026-11-29T02:10:52.324149+00:00",
+  "last_updated": "2026-11-29T02:30:53.944703+00:00",
   "items": [
+    {
+      "hash": "c40d8fda86822efd",
+      "webpage_persian_date": "۸ آذر ۱۴۰۵",
+      "webpage_gregorian_date": "۲۹ November ۲۰۲۶",
+      "webpage_publish_time": "۰۶:۰۰",
+      "topic": "عمومی و ایران",
+      "title": "اسپانیا پای صندوق‌های رای می‌رود و جریان راست به قدرت نزدیک می‌شود",
+      "summary": "اسپانیایی‌ها یکشنبه ۸ آذر در انتخابات زودهنگام پارلمانی رای می‌دهند. به گزارش رویترز، نظرسنجی‌ها ائتلاف حزب محافظه‌کار مردم و حزب راست وُکس را محتمل‌ترین برنده نتایج می‌دانند، ائتلافی که می‌تواند برای نخستین‌بار پس از دوران فرانکو، «راست افراطی» را وارد دولت ملی کند.",
+      "source": "Iran International",
+      "source_datetime_fa": "۸ آذر • ۰۵:۴۳",
+      "source_date_raw": "2026-11-29T02:13:27+00:00",
+      "category": "سیاست و دیپلماسی",
+      "tags": [
+        "رویداد",
+        "گزارش"
+      ],
+      "link": "https://www.iranintl.com/202611299400"
+    },
     {
       "hash": "be86678d0483cb22",
       "webpage_persian_date": "۸ آذر ۱۴۰۵",
@@ -1774,23 +1792,6 @@
         "نتفلیکس"
       ],
       "link": "https://www.netflix-nederland.nl/post-apocalyptische-deense-serie-blijft-netflix-kijkers-verbazen/"
-    },
-    {
-      "hash": "b7b78a831c8cc599",
-      "webpage_persian_date": "۸ آذر ۱۴۰۵",
-      "webpage_gregorian_date": "۲۹ November ۲۰۲۶",
-      "webpage_publish_time": "۲۲:۵۰",
-      "topic": "عمومی و ایران",
-      "title": "در پی بستن گذرگاه‌های مرزی، تهران خواستار جلوگیری بغداد از تاثیر فشار خارجی بر روابط شد",
-      "summary": "محسن رضایی، دبیر شورای عالی امنیت ملی جمهوری اسلامی، شنبه هفتم آذر در دیدار با قاسم العبودی، مشاور امنیت ملی عراق، خواستار اجرای کامل توافق‌نامه امنیتی میان دو کشور شد و گفت نباید اجازه داد کشورهای خارجی بر همکاری‌های اقتصادی تهران و بغداد تاثیر منفی بگذارند.",
-      "source": "Iran International",
-      "source_datetime_fa": "۷ آذر • ۲۲:۳۳",
-      "source_date_raw": "2026-11-28T19:03:24+00:00",
-      "category": "امنیت سایبری و شبکه",
-      "tags": [
-        "امنیت سایبری"
-      ],
-      "link": "https://www.iranintl.com/202611287276"
     }
   ]
 }
