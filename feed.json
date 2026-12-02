@@ -3,8 +3,26 @@
   "home_page_url": "https://news.recart.ir/",
   "feed_url": "https://news.recart.ir/feed.json",
   "description": "فید یکپارچه اخبار روزانه، فناوری و رسانه",
-  "last_updated": "2026-12-02T06:40:32.728003+00:00",
+  "last_updated": "2026-12-02T06:50:31.645523+00:00",
   "items": [
+    {
+      "hash": "fe194f80669f01df",
+      "webpage_persian_date": "۱۱ آذر ۱۴۰۵",
+      "webpage_gregorian_date": "۲ December ۲۰۲۶",
+      "webpage_publish_time": "۱۰:۲۰",
+      "topic": "عمومی و ایران",
+      "title": "وال‌استریت ژورنال: روسیه برای توسعه موشک‌های قاره‌پیما به تهران کمک می‌کند",
+      "summary": "وال‌استریت ژورنال به نقل از مقام‌های غربی گزارش داد کارشناسان روسی به جمهوری اسلامی برای توسعه فناوری ساخت موشک‌های بالستیک قاره‌پیما کمک می‌کنند. تسلیحاتی که دستیابی تهران به آن‌ها می‌تواند دامنه تهدیدهای موشکی حکومت ایران را به خاک آمریکا و سراسر اروپا گسترش دهد.",
+      "source": "Iran International",
+      "source_datetime_fa": "۱۱ آذر • ۱۰:۰۰",
+      "source_date_raw": "2026-12-02T06:30:00+00:00",
+      "category": "جامعه و رویدادها",
+      "tags": [
+        "رویداد",
+        "گزارش"
+      ],
+      "link": "https://www.iranintl.com/202612026455"
+    },
     {
       "hash": "2e00d83c454b8be7",
       "webpage_persian_date": "۱۱ آذر ۱۴۰۵",
@@ -1771,24 +1789,6 @@
         "بورس و طلا"
       ],
       "link": "https://www.theguardian.com/world/2026/dec/02/how-china-smuggles-in-banned-ai-chips-nvidia-us-export-controls"
-    },
-    {
-      "hash": "741de53cea97f44b",
-      "webpage_persian_date": "۱۱ آذر ۱۴۰۵",
-      "webpage_gregorian_date": "۲ December ۲۰۲۶",
-      "webpage_publish_time": "۰۴:۳۰",
-      "topic": "مدیا و هنر",
-      "title": "همه آلبوم ها در دسامبر منتشر می شوند",
-      "summary": "خلاصه ما را برای بزرگ‌ترین نسخه‌های جدید این ماه که باید تماشا کنید، از جمله Slayyyter، Panda Bear، و Don Toliver را بررسی کنید به خلاصه ماهانه جدید ما از بزرگترین نسخه‌های جدید موسیقی برای تماشا خوش آمدید. در دسامبر، اسلایتر رکورد مورد انتظار Wor$t Girl in America را رها کرد، دان تولیور موفقیت خود در سال 2026 را با آلبوم دیگری دنبال کرد و لوسی داکوس اولین آلبوم خود را برای دهمین سالگرد انتشار مجدداً منتشر کرد. به‌علاوه، آلبوم‌های زنده از نوح کاهان، آریانا گرانده، و خرس پاندا، و آلبوم‌های جدید از 2 Chainz و Cleo Reed. تقویم های خود را علامت گذاری کنید و از شنیدن آن لذت ببرید. The Healing Power of Horses، 8725 EP [Partisan] 2 Chainz، Playaz Only Live Once [Million Dollar Habits/Empire] Art Pepper، Art in the Apple: Live at Fat Tuesday, New York, 1980 [Omnivore/Widow’s Taste] Cleo Reed, Die How Is How? EP [Reeding] Don Toliver، Nitrous [Donnway Co/Cactus Jack/Atlantic] (بیشتر را در داستان جلد Musicians on Musicians 2026 با مالکوم تاد بخوانید). گراهام لش و دوستان، جلد. 2 - جونو [خود منتشر شده] جانی گرین‌وود و دودو تاسا، جالسا [دی‌تی رکوردز] کینگ گیزارد جادوگر مارمولک، انتروپی [(p) عذاب] لوسی داکوس، بدون بار (نسخه سالگرد 10) [ضبط‌های اردک خوش شانس] Slayyyter، درباره‌ی آمریکا [$Read] Slayyyter در مصاحبه ژوئن 2026 ما). Serpentwithfeet، Sentinel EP [One Little Independent] The Jack Wharff Band، Coming Home [Big Machine] Wham!، WHAM! 10 روز در چین – The Live EP [کلمبیا/میراث] چارلی پارکر، پرنده جادوگر: چارلی پارکر در کافه سوسایتی و لیندزی اسکای بار [سالن آزادی]",
-      "source": "Rolling Stone",
-      "source_datetime_fa": "۱۱ آذر • ۰۴:۲۲",
-      "source_date_raw": "2026-12-02T00:52:30+00:00",
-      "category": "هوش مصنوعی مولد",
-      "tags": [
-        "Apple",
-        "موسیقی"
-      ],
-      "link": "https://www.rollingstone.com/music/music-news/best-new-album-releases-december-2026-calendar-1235654738/"
     }
   ]
 }
