@@ -3,8 +3,25 @@
   "home_page_url": "https://news.recart.ir/",
   "feed_url": "https://news.recart.ir/feed.json",
   "description": "فید یکپارچه اخبار روزانه، فناوری و رسانه",
-  "last_updated": "2026-12-04T02:10:49.028920+00:00",
+  "last_updated": "2026-12-04T02:20:45.466714+00:00",
   "items": [
+    {
+      "hash": "41e6c49c6fa554b6",
+      "webpage_persian_date": "۱۳ آذر ۱۴۰۵",
+      "webpage_gregorian_date": "۴ December ۲۰۲۶",
+      "webpage_publish_time": "۰۵:۵۰",
+      "topic": "فناوری و هوش مصنوعی",
+      "title": "خوش آمدید Qwen 4: هوش پیشرفته روی دستگاه",
+      "summary": "بازگشت به مقالات a]:hidden\"> خوش آمدید Qwen 4: اطلاعات پیشرفته در دستگاه منتشر شده در 4 دسامبر 2026 به‌روزرسانی در GitHub رای مثبت 5 merve merve دنبال کنید Adina Yakefu AdinaY را دنبال کنید Pedro Cuenca pcuenq را دنبال کنید Albert Villanova del Moral albertvillanova دنبال کنید Jun VJu Nguyen ngxson Ben burtenshaw burtenshaw را دنبال کنید Aritra Roy Gosthipaty ariG23498 Follow :last-child]:mb-0\"> آموزش تقویتی Qwen 4 برای دفاع سایبری با TRL /strong>، کودکان :[{ id : the-pipeline:[id:Pripeline, label is], :true, title : The pipeline },{ id : run-the-pipeline-on-hugging-face-jobs , label : Run the pipeline on Hugging Face Jobs , Children :[], isValid :true, title : Run the pipeline on Hugging Face Jobs-:-labelu-ward-,{id : پاداش آموزشی و ارزیابی سایبری، کودکان :[]، isValid :true، عنوان: پاداش آموزشی و ارزیابی سایبری }]، isValid :true، عنوان: آموزش تقویتی Qwen 4 برای دفاع سایبری با TRL },{ id : demos , label : دموها, label: : Demos },{ id : wrapping-up , label : strong>Wrapping Up /strong> , Children :[], isValid :true, title : Wrapping Up }], classNames : not-prose hidden lg:block }\"> Qwen4-35B-A3B. به دنبال پیش‌نمایش معماری در Qwen3.8-Flash-Next، Qwen4-35B-A3B طراحی ترکیبی کامل نسل بعدی Qwen را وارد مرحله تولید می‌کند. این یک مدل ترکیبی چندوجهی (MoE) بومی با 35B پارامتر اصلی و ~3.8B پارامتر فعال در هر توکن و ~20.5B پارامتر در هر لایه N-gram Embedding (PLE) (~56B مجموع) است. از ورودی های متن، تصویر و ویدئو بومی، یک پنجره زمینه توکن 1M پشتیبانی می کند و تحت مجوز Apache-2.0 است.",
+      "source": "HuggingFace Blog",
+      "source_datetime_fa": "۱۳ آذر • ۰۳:۳۰",
+      "source_date_raw": "2026-12-04T00:00:00+00:00",
+      "category": "هوش مصنوعی مولد",
+      "tags": [
+        "امنیت سایبری"
+      ],
+      "link": "https://huggingface.co/blog/qwen4"
+    },
     {
       "hash": "6eb53937a49e260e",
       "webpage_persian_date": "۱۳ آذر ۱۴۰۵",
@@ -1765,23 +1782,6 @@
         "سینما"
       ],
       "link": "https://www.hollywoodreporter.com/tv/tv-news/zendaya-euphoria-executive-produce-season-3-not-as-involved-1236769016/"
-    },
-    {
-      "hash": "c031b18c419628ba",
-      "webpage_persian_date": "۱۳ آذر ۱۴۰۵",
-      "webpage_gregorian_date": "۴ December ۲۰۲۶",
-      "webpage_publish_time": "۰۱:۴۰",
-      "topic": "مدیا و هنر",
-      "title": "جوایز ICG Publicists نامزدهای سال 2027، از جمله آنجلیک جکسون و Jazz Tangcay از Variety را اعلام کردند.",
-      "summary": "انجمن صنفی بین المللی سینماگران اولین دور نامزدهای شصت و چهارمین جوایز سالانه ICG Publicists را اعلام کرد که شامل نویسنده ارشد سرگرمی ورایتی، آنجلیک جکسون و Jazz Tangcay ویراستار ارشد صنعتگران برای دومین سال متوالی است. تبلیغاتی ها همچنین نامزدهای جایزه برجسته ماکسول واینبرگ را برای [ ] نشان دادند که شش دسته جایزه دیگر نیز وجود دارد که برتری در تبلیغات، روزنامه نگاری و عکاسی واحد را به رسمیت می شناسند. این مراسم از افراد تبلیغاتی، عکاسان واحد و روزنامه نگاران سرگرمی که کمپین های تبلیغاتی فیلم و تلویزیون را تسهیل می کنند، تجلیل می شود. جکسون و تانگ کی هر دو در بخش مطبوعات نامزد شدند. برندگان از طریق رای گیری آنلاین اعضای ICG Publicists تعیین خواهند شد. آنها طی یک مراسم ناهار در 12 مارس در هتل بورلی ویلشر در بورلی هیلز اعلام خواهند شد. جایزه Les Mason برای دستاوردهای شغلی در تبلیغات رففی بوقوسیان، Blinx's \"Raffi Talks\" (Middle East North Africa) Mari Glans، \"Aftenposten\" (نروژ) Raquel Laguna Pardo، \"Europa Press\" (اسپانیا) Miriam Spritzer، \"Steal Unrazit Award for Photoillence\"",
-      "source": "Variety",
-      "source_datetime_fa": "۱۳ آذر • ۰۱:۴۰",
-      "source_date_raw": "2026-12-03T22:10:00+00:00",
-      "category": "هوش مصنوعی مولد",
-      "tags": [
-        "سینما"
-      ],
-      "link": "https://variety.com/2026/awards/news/icg-publicists-awards-2027-nominations-1236964629/"
     }
   ]
 }
