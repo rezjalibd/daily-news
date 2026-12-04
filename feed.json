@@ -3,8 +3,44 @@
   "home_page_url": "https://news.recart.ir/",
   "feed_url": "https://news.recart.ir/feed.json",
   "description": "فید یکپارچه اخبار روزانه، فناوری و رسانه",
-  "last_updated": "2026-12-04T13:20:36.068217+00:00",
+  "last_updated": "2026-12-04T13:30:29.133108+00:00",
   "items": [
+    {
+      "hash": "8b9f7ce35a222ab2",
+      "webpage_persian_date": "۱۳ آذر ۱۴۰۵",
+      "webpage_gregorian_date": "۴ December ۲۰۲۶",
+      "webpage_publish_time": "۱۷:۰۰",
+      "topic": "عمومی و ایران",
+      "title": "بهترین ۷۵ هتل جهان در سال ۲۰۲۶؛ ۲۸ هتل در اروپا قرار دارند",
+      "summary": "از یک پناهگاه شیک در پورتوفینو تا اقامتگاه تاریخی در کنار دریاچه ویندرمیر، این‌ها املاک اروپایی هستند که روزنامه تلگراف برگزیده است.",
+      "source": "Euronews Persian",
+      "source_datetime_fa": "۱۳ آذر • ۱۶:۵۱",
+      "source_date_raw": "2026-12-04T13:21:50+00:00",
+      "category": "جامعه و رویدادها",
+      "tags": [
+        "رویداد",
+        "گزارش"
+      ],
+      "link": "https://parsi.euronews.com/2026/12/04/the-worlds-75-best-hotels-for-2026-28-of-them-are-in-europe"
+    },
+    {
+      "hash": "f8c7264f0b834fb8",
+      "webpage_persian_date": "۱۳ آذر ۱۴۰۵",
+      "webpage_gregorian_date": "۴ December ۲۰۲۶",
+      "webpage_publish_time": "۱۷:۰۰",
+      "topic": "عمومی و ایران",
+      "title": "تایید حکم اعدام چهار بازداشت‌شده اعتراضات دی در نجف‌آباد",
+      "summary": "بر اساس اطلاعات رسیده به ایران‌اینترنشنال، حکم اعدام چهار تن از بازداشت‌شدگان اعتراضات انقلاب ملی دی‌ماه در نجف‌آباد استان اصفهان، به نام‌های حسن سلطانی نجف‌آبادی، عباس مختاری قلعه‌سفیدی، مهدی بابایی و نوید کریمی، در شعبه ۴۱ دیوان عالی جمهوری اسلامی تایید شده است.",
+      "source": "Iran International",
+      "source_datetime_fa": "۱۳ آذر • ۱۶:۴۶",
+      "source_date_raw": "2026-12-04T13:16:14+00:00",
+      "category": "اقتصاد و بازرگانی",
+      "tags": [
+        "رویداد",
+        "گزارش"
+      ],
+      "link": "https://www.iranintl.com/202612042251"
+    },
     {
       "hash": "6aca55cb361612df",
       "webpage_persian_date": "۱۳ آذر ۱۴۰۵",
@@ -1770,44 +1806,6 @@
         "نوآوری"
       ],
       "link": "https://www.businessinsider.com/elon-musk-mkbhd-marques-brownlee-tesla-cybercab-shave-head-bet-2026-12"
-    },
-    {
-      "hash": "d01dd178f3b379e4",
-      "webpage_persian_date": "۱۳ آذر ۱۴۰۵",
-      "webpage_gregorian_date": "۴ December ۲۰۲۶",
-      "webpage_publish_time": "۱۴:۲۰",
-      "topic": "فناوری و هوش مصنوعی",
-      "title": "یک مدیر صندوق پیشرو بازار هشدار می دهد که درد تجارت هوش مصنوعی تازه شروع شده است و 3 سهمی را که روی آنها شرط بندی کرده است به اشتراک می گذارد.",
-      "summary": "tktk Michael M. Santiago/Getty Images جف موهلنکامپ، مدیر صندوق سرمایه گذاری با عملکرد برتر، از تجارت زیرساخت هوش مصنوعی خارج شده است. او ادامه جابجایی سهام را مرتبط با ساخت هوش مصنوعی می‌بیند، زیرا نسبت به سفارش‌های معوقه بدبین است. بزرگترین شرط بندی Muhlenkamp در حال حاضر بر روی استخراج کنندگان طلا مانند Newmont، Agnico Eagle Mines و Royal Gold است، به عنوان یک پرچین جف Muhlenkamp نمی خواست استقبال خود را در تجارت زیرساخت های هوش مصنوعی ادامه دهد، بنابراین در اوایل سال جاری، از آن خارج شد. Muhlenkamp، که صندوق Muhlenkamp (MUHLX) را مدیریت می کند، در ابتدا به طور تصادفی در زیرساخت های هوش مصنوعی قرار گرفت. او در سال 2022 هر دو شرکت ساختمانی MasTec و Broadcom تولید کننده نیمه هادی ها را بر اساس شایستگی های خود در آن زمان در اختیار داشت و سپس متوجه شد که این دو ذینفعان عظیمی از رونق مرکز داده خواهند بود. بنابراین، او قبل از خروج از Broadcom در پاییز گذشته و MasTec در اواخر سه ماهه اول سال جاری، بیش از 400٪ در هر سهم صعود کرد. او گفت که این دو موقعیت بدون شک به صندوق او کمک کرد تا S P 500 را در پنج سال گذشته شکست دهد. Muhlenkamp روز چهارشنبه به Business Insider گفت: \"من بسیار عمدی در مورد این که مطمئن شوم این معامله را برای مدت طولانی انجام ندهم\". وی ادامه داد: اگر قرار است بوم بازی کنید یا حباب بازی کنید، می خواهید زود وارد شوید، سوار آن شوید، اما قبل از اینکه بپرد بیرون بروید. باید دید که آیا بازار سهام ساخت هوش مصنوعی به اوج خود رسیده است یا خیر، اما جدول امتیازی غیرقابل انکار است. این است که برخی از پروکسی‌های اصلی تجارت هوش مصنوعی نسبت به اوج‌های سال 2026 چقدر کاهش یافته‌اند: ETF نیمه هادی iShares:",
-      "source": "Business Insider",
-      "source_datetime_fa": "۱۳ آذر • ۱۳:۴۰",
-      "source_date_raw": "2026-12-04T10:10:01+00:00",
-      "category": "هوش مصنوعی مولد",
-      "tags": [
-        "هوش مصنوعی",
-        "Nvidia",
-        "تراشه",
-        "بورس و طلا"
-      ],
-      "link": "https://www.businessinsider.com/ai-pain-trade-just-getting-started-backlogs-interest-rates-election-2026-12"
-    },
-    {
-      "hash": "bb3d38e5ffa5005c",
-      "webpage_persian_date": "۱۳ آذر ۱۴۰۵",
-      "webpage_gregorian_date": "۴ December ۲۰۲۶",
-      "webpage_publish_time": "۱۴:۲۰",
-      "topic": "فناوری و هوش مصنوعی",
-      "title": "من یکی از مدیران عامل Raising Cane's هستم. روزهای من شامل بستنی، فیجت اسپینر، موسیقی دهه 80 و هک صندوق ورودی من است.",
-      "summary": "AJ Kumaran. Raising Cane s This as-told-to essay is based on a conversation with AJ Kumaran, the co-CEO of Raising Cane's Chicken Fingers, based in the Dallas area. It's been edited for length and clarity. I've been co-CEO and chief operating officer of Raising Cane's since 2017. I joined in 2014 when we had about 200 restaurants. Now we've passed 1,000, with $6 billion in sales and over 90,000 employees worldwide. My other titles are fry cook and cashier. Everyone at Raising Cane's has \"fry cook\" and \"cashier\" in their title. We don't do it to be cute. We train everyone to have the essential skills to work in our restaurants. Here's what a typical day in my life looks like. 3 a.m. to 5 a.m. — I like early mornings I wake up early every day, including weekends. I try to get four to six hours of sleep. Business Insider's Power Hours series gives readers an inside look at how powerful people structure their workday. Reach out to editor Lauryn Haas to share your daily routine. After I get ready, my personal trainer comes to my house for our sessions. I try to stay consistent with my workouts, though travel sometimes gets in the way. Morning — Tea, but usually no breakfast I'm from India, and I start and end every day with tea, usually Munnar tea from my home state. I'm not a big breakfast guy. I skip it most days, though my wife sometimes makes me a nice Indian breakfast. My 15-minute commute My commute to the office takes 15 minutes. I drive myself and don't listen to podcasts, even though everyone asks me which ones I listen to. I use that time to call family and friends around the world. My parents live in India, so I call my mom and dad every day when it's evening for them and early morning for me. By the time I arrive at the office, the overnight sales reports are in. We're a global business, so the data from the previous day isn't fully compiled until around 8:30 or 9 a.m. I spend a few minutes catching up on that before my morning meetings. I don't read the major news outlets, but I get reports from Capital One, JPMorgan, Bank of America, and Goldman Sachs. I also subscribe to industry publications like Technomic and NRN to stay up to date on what's happening in our industry. Working at my desk My workspace is basic, nothing fancy. I have a lot of trinkets and tchotchkes that I play around with: stress balls, fidget spinners , everything you can imagine. I also have a picture of my grandma and two or three headsets on my desk. My most cherished item is",
-      "source": "Business Insider",
-      "source_datetime_fa": "۱۳ آذر • ۱۳:۳۵",
-      "source_date_raw": "2026-12-04T10:05:01+00:00",
-      "category": "هوش مصنوعی مولد",
-      "tags": [
-        "امنیت سایبری",
-        "موسیقی"
-      ],
-      "link": "https://www.businessinsider.com/day-in-the-life-co-ceo-raising-canes-aj-kumaran-2026-12"
     }
   ]
 }
