@@ -3,8 +3,26 @@
   "home_page_url": "https://news.recart.ir/",
   "feed_url": "https://news.recart.ir/feed.json",
   "description": "فید یکپارچه اخبار روزانه، فناوری و رسانه",
-  "last_updated": "2026-12-04T08:30:52.066453+00:00",
+  "last_updated": "2026-12-04T08:40:45.457274+00:00",
   "items": [
+    {
+      "hash": "a73e3a1f92b77cbd",
+      "webpage_persian_date": "۱۳ آذر ۱۴۰۵",
+      "webpage_gregorian_date": "۴ December ۲۰۲۶",
+      "webpage_publish_time": "۱۲:۱۰",
+      "topic": "فناوری و هوش مصنوعی",
+      "title": "طرح‌های 140 مرکز داده در بریتانیا می‌تواند منجر به مصرف نیمی از مصرف برق کشور در سال 2025 شود.",
+      "summary": "خط لوله دیتاسنتر بریتانیا بزرگترین خط لوله در اروپا است و می تواند هر سال 153 تراوات ساعت برق مصرف کند، بررسی ها نشان می دهد که برنامه های ساخت 140 مرکز داده در بریتانیا می تواند این بخش را با استفاده از بیش از نیمی از برق مصرفی کل کشور در سال 2025 ترک کند. گاردین و سورس ماتریال در تحلیل مشترک رسانه های اروپایی از اسناد مربوط به 2900 تاسیسات فعال و برنامه ریزی شده دریافتند که خط لوله مرکز داده بریتانیا بزرگترین خط لوله در اروپا است. پیش بینی می شود که اگر توسعه دهندگان تمام برنامه های اعلام شده را تحقق بخشند، مراکز داده جدید هر سال از 153 تراوات ساعت (TWh) برق استفاده کنند. ادامه مطلب...",
+      "source": "The Guardian AI",
+      "source_datetime_fa": "۱۳ آذر • ۱۰:۳۰",
+      "source_date_raw": "2026-12-04T07:00:38+00:00",
+      "category": "موسیقی و هنر",
+      "tags": [
+        "فناوری",
+        "نوآوری"
+      ],
+      "link": "https://www.theguardian.com/uk-news/2026/dec/04/rush-build-140-uk-datacentres-derail-net-zero-goals"
+    },
     {
       "hash": "af2228cf58319d6e",
       "webpage_persian_date": "۱۳ آذر ۱۴۰۵",
@@ -1774,24 +1792,6 @@
         "هنر"
       ],
       "link": "https://www.rollingstone.com/music/music-news/cardi-b-jamaican-festival-organizer-lawsuit-1235669733/"
-    },
-    {
-      "hash": "0bc581ecd92c1a7a",
-      "webpage_persian_date": "۱۳ آذر ۱۴۰۵",
-      "webpage_gregorian_date": "۴ December ۲۰۲۶",
-      "webpage_publish_time": "۰۵:۳۰",
-      "topic": "فناوری و هوش مصنوعی",
-      "title": "ما 9 مدل هوش مصنوعی مرزی را در اشکال زدایی در دنیای واقعی آزمایش کردیم: Gemini 4 Neon پیشتاز است، Amazon Ergo 6.5 برابر Qwen را کاهش می دهد، و هر مدلی همان تله را از دست داد.",
-      "summary": "هنگامی که رهبران مهندسی سازمانی مدل‌های کدگذاری را ارزیابی می‌کنند، معمولاً روی امتیازات تابلوی رهبران سرفصل ثابت می‌کنند. با این حال، در اولین ارزیابی مهندسی نرم‌افزار داخلی VentureBeat در 9 مدل پیشرو هوش مصنوعی - از جمله مدل تازه راه‌اندازی شده آمازون، Amazon Ergo 1.0 - بزرگ‌ترین شگفتی‌ها از کسی که اول شد رخ نداد. ادامه مطلب",
-      "source": "VentureBeat Tech",
-      "source_datetime_fa": "۱۳ آذر • ۰۵:۲۱",
-      "source_date_raw": "2026-12-04T01:51:30+00:00",
-      "category": "هوش مصنوعی مولد",
-      "tags": [
-        "هوش مصنوعی",
-        "Google"
-      ],
-      "link": "https://venturebeat.com/technology/we-tested-9-frontier-ai-models-on-real-world-debugging-gemini-4-neon-leads-amazon-ergo-undercuts-qwen-by-6-5x-and-every-model-missed-the-same-trap"
     }
   ]
 }
