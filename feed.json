@@ -3,8 +3,44 @@
   "home_page_url": "https://news.recart.ir/",
   "feed_url": "https://news.recart.ir/feed.json",
   "description": "فید یکپارچه اخبار روزانه، فناوری و رسانه",
-  "last_updated": "2026-12-05T12:40:23.858462+00:00",
+  "last_updated": "2026-12-05T12:50:18.546947+00:00",
   "items": [
+    {
+      "hash": "873ebddd19bb4b84",
+      "webpage_persian_date": "۱۴ آذر ۱۴۰۵",
+      "webpage_gregorian_date": "۵ December ۲۰۲۶",
+      "webpage_publish_time": "۱۶:۲۰",
+      "topic": "عمومی و ایران",
+      "title": "پوشش اسلحه با گل و چادر برای کشتار معترضان انقلاب ملی در کرمانشاه",
+      "summary": "اطلاعات رسیده به ایران‌اینترنشنال نشان می‌دهد ماموران جمهوری اسلامی در جریان سرکوب اعتراضات دی ۱۴۰۴ در استان کرمانشاه، از مساجد، مدارس و ادارات به‌عنوان پایگاه استقرار و شلیک مستقیم به سوی مردم استفاده کردند و اجساد جان‌باختگان را به ارتفاعات خارج شهر و ورزشگاه‌ها منتقل کردند.",
+      "source": "Iran International",
+      "source_datetime_fa": "۱۴ آذر • ۱۶:۱۸",
+      "source_date_raw": "2026-12-05T12:48:37+00:00",
+      "category": "اقتصاد و بازرگانی",
+      "tags": [
+        "رویداد",
+        "گزارش"
+      ],
+      "link": "https://www.iranintl.com/202612054200"
+    },
+    {
+      "hash": "bca964018074008c",
+      "webpage_persian_date": "۱۴ آذر ۱۴۰۵",
+      "webpage_gregorian_date": "۵ December ۲۰۲۶",
+      "webpage_publish_time": "۱۶:۲۰",
+      "topic": "عمومی و ایران",
+      "title": "تباس: رئال مادرید فرهنگ قربانی‌نمایی و خودمحوری ایجاد کرده است",
+      "summary": "خاویر تباس، رئیس لالیگا، با اشاره به احتمال ثبت رکورد ۱۰۰ امتیازی از سوی بارسلونا در فصل جاری گفت علاقه‌ای ندارد این تیم به چنین دستاوردی برسد.",
+      "source": "Iran International",
+      "source_datetime_fa": "۱۴ آذر • ۱۵:۴۲",
+      "source_date_raw": "2026-12-05T12:12:30+00:00",
+      "category": "جامعه و رویدادها",
+      "tags": [
+        "رویداد",
+        "گزارش"
+      ],
+      "link": "https://www.iranintl.com/202612051642"
+    },
     {
       "hash": "f51c0251af0ba047",
       "webpage_persian_date": "۱۴ آذر ۱۴۰۵",
@@ -1748,41 +1784,6 @@
         "بورس و طلا"
       ],
       "link": "https://www.bbc.com/persian/articles/cwe9ky503gr9o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "hash": "11b4237e7e4c52cb",
-      "webpage_persian_date": "۱۴ آذر ۱۴۰۵",
-      "webpage_gregorian_date": "۵ December ۲۰۲۶",
-      "webpage_publish_time": "۱۲:۲۰",
-      "topic": "عمومی و ایران",
-      "title": "حذف لبران جیمز از جام ان‌بی‌ای؛ آتلانتا و اسپرز به نیمه‌نهایی رسیدند",
-      "summary": "تیم‌های بسکتبال آتلانتا هاوکس و سن‌آنتونیو اسپرز با پیروزی مقابل فیلادلفیا سونی‌سیکسرز و دالاس موریکس، برای دومین فصل متوالی به مرحله نیمه‌نهایی جام میان‌فصل ان‌بی‌ای راه یافتند.",
-      "source": "Iran International",
-      "source_datetime_fa": "۱۴ آذر • ۱۲:۱۰",
-      "source_date_raw": "2026-12-05T08:40:03+00:00",
-      "category": "جامعه و رویدادها",
-      "tags": [
-        "رویداد",
-        "گزارش"
-      ],
-      "link": "https://www.iranintl.com/202612059087"
-    },
-    {
-      "hash": "b934e3ea868386d4",
-      "webpage_persian_date": "۱۴ آذر ۱۴۰۵",
-      "webpage_gregorian_date": "۵ December ۲۰۲۶",
-      "webpage_publish_time": "۱۲:۲۰",
-      "topic": "فناوری و هوش مصنوعی",
-      "title": "هیچ بانکی رتبه A امنیت سایبری نگرفت؛ رفاه، ملت و پاسارگاد در سطح B قرار گرفتند",
-      "summary": "در ارزیابی افتا از ۲۷ بانک کشور، رفاه، ملت و پاسارگاد سطح B و ۲۴ بانک دیگر سطح نامطلوب C گرفتند. هیچ بانکی در سطح بحرانی D قرار ندارد. بوکمارک اشتراک © زومیت تبلیغات از این مطلب راضی بودی؟ آره نه نظر بوکمارک اشتراک چی کم داشت؟ (اختیاری)",
-      "source": "Zoomit",
-      "source_datetime_fa": "۱۴ آذر • ۱۲:۰۴",
-      "source_date_raw": "2026-12-05T08:34:28+00:00",
-      "category": "امنیت سایبری و شبکه",
-      "tags": [
-        "امنیت سایبری"
-      ],
-      "link": "https://www.zoomit.ir/report/472463-iran-banks-cybersecurity-ranking-results/"
     }
   ]
 }
