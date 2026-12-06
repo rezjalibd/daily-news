@@ -3,8 +3,26 @@
   "home_page_url": "https://news.recart.ir/",
   "feed_url": "https://news.recart.ir/feed.json",
   "description": "فید یکپارچه اخبار روزانه، فناوری و رسانه",
-  "last_updated": "2026-12-06T05:00:47.588832+00:00",
+  "last_updated": "2026-12-06T05:10:45.148603+00:00",
   "items": [
+    {
+      "hash": "cded346e14e0fb28",
+      "webpage_persian_date": "۱۵ آذر ۱۴۰۵",
+      "webpage_gregorian_date": "۶ December ۲۰۲۶",
+      "webpage_publish_time": "۰۸:۴۰",
+      "topic": "مدیا و هنر",
+      "title": "نامزدهای جوایز ICG Publicists: \"East of Eden\"، \"Cupertino\" در میان رقبای بهترین کمپین تبلیغاتی تلویزیونی",
+      "summary": "انجمن بین المللی سینماگرها (ICG)، IATSE Local 600، اولین دور نامزدهای شصت و چهارمین جوایز سالانه ICG Publicists را اعلام کرد که دستاوردهای برجسته اعضای تبلیغاتی خود، از جمله تبلیغاتگران واحد، فردی و استودیویی، و همچنین عکاسان واحد و اعضای رسانه را جشن می گیرد. برندگان از طریق رای گیری آنلاین عضویت ICG Publicists تعیین می شوند و طی یک ناهار در روز جمعه، 12 مارس 2027، در هتل بورلی ویلشر اعلام خواهند شد. نامزدها داستان های مرتبط هستند فیلم ها کیت هادسون افتخار ویژه ای را در جوایز ICG Publicists به عنوان گناهکار می پذیرد و پیت جوایز برتر را می گیرد. پاتر و سنگ فیلسوف - HBO، برادران وارنر. Television NCIS: New York – CBS Studios Star Trek 60 Years – CBS Studios S.W.A.T. Exiles – Sony Pictures Television The Simpsons 800 Episode – 20th Television Animation VisionQuest – Walt Disney Studios, Marvel Television Award Les Mason برای دستاوردهای شغلی در تبلیغات هایدی فالکونر Kira Feola Andrew Lipschultz Carri McClure Soliz Laire Frankie Raskind کرک پاتریک کتی لوویک جان پیسانی رفی بوقوسیان، Blinx's \"Raffi Talks\" (Middle East North Africa) Mari Glans-Doré، Aftenposten (نروژ) Al Horner، Freelancer (بریتانیا) Cleide Klock، Caras (برزیل) Raquel Laguna Steam Pardopa، Europain (برزیل)",
+      "source": "Hollywood Reporter",
+      "source_datetime_fa": "۱۵ آذر • ۰۸:۳۷",
+      "source_date_raw": "2026-12-06T05:07:36+00:00",
+      "category": "هوش مصنوعی مولد",
+      "tags": [
+        "سینما",
+        "نتفلیکس"
+      ],
+      "link": "https://www.hollywoodreporter.com/news/general-news/icg-publicists-awards-nominations-2027-1236769018/"
+    },
     {
       "hash": "23bbe7004bf86f5d",
       "webpage_persian_date": "۱۵ آذر ۱۴۰۵",
@@ -1754,23 +1772,6 @@
         "نوآوری"
       ],
       "link": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/"
-    },
-    {
-      "hash": "1673fbc3bd929092",
-      "webpage_persian_date": "۱۵ آذر ۱۴۰۵",
-      "webpage_gregorian_date": "۶ December ۲۰۲۶",
-      "webpage_publish_time": "۰۰:۰۰",
-      "topic": "فناوری و هوش مصنوعی",
-      "title": "VRM VRAM نیست، اما هر دو برای رایانه شما بسیار مهم هستند",
-      "summary": "محاسبات پر از کلمات اختصاری است که برخی از آنها به اندازه کافی نزدیک هستند که باعث سردرگمی شوند. اما VRM و VRAM با وجود نام های مشابه، بسیار متفاوت هستند. Dikushin Dmitry/Shutterstock Engadget را در Google دنبال کنید: به علاقه مندی ها اضافه کنید درک کلمات اختصاری و اختصاری زیاد رایانه ها ممکن است گاهی اوقات کمی ناخوشایند به نظر برسد. چند مورد وجود دارد که باید به خاطر بسپارید، و برخی به اندازه کافی مشابه هستند که ممکن است آنها را اشتباه بگیرید. مورد مورد نظر: VRAM و VRM. اما علیرغم اینکه فقط یک حرف با هم تفاوت دارند، اما این دو جهان از هم جدا هستند. VRAM مخفف Video Random Access Memory است، حافظه ای که کارت گرافیک شما از آن استفاده می کند. وقتی یک بازی ویدیویی انجام می‌دهید، VRAM بافت‌ها، سایه‌بان‌ها و سایر داده‌های بصری مورد نیاز بازی را کنترل می‌کند. از نظر عملکردی شبیه به رم سیستم روی مادربرد شما است، اما بسیار سریعتر است و به طور خاص برای کارت گرافیک شما طراحی شده است. اگر در طول یک کار به خصوص با بار سنگین، VRAM تمام شود، این کارها به حافظه رم روی برد شما بارگذاری می شوند. یک VRM - به تفاوت یک حرفی توجه کنید - یک ماژول تنظیم کننده ولتاژ است. اینها از چندین مؤلفه تشکیل شده‌اند که با هم کار می‌کنند تا برق ورودی به چندین مؤلفه سیستم مانند CPU، GPU، چیپ‌ست و RAM را تنظیم کنند و اطمینان حاصل کنند که ولتاژ از آنچه که اجزا می‌توانند تحمل کنند، بیشتر نمی‌شود. VRM ها را روی مادربرد خود و همه کارت های گرافیک مدرن پیدا خواهید کرد. Stas Malyarevsky/Shutterstock میزان VRAM یک کارت گرافیک یکی از مهمترین مشخصاتی است که باید در هنگام خرید آن در نظر گرفت. هرچه بیشتر بتوانید به دست آورید، تجربه بازی شما بهتر",
-      "source": "Engadget",
-      "source_datetime_fa": "۱۴ آذر • ۲۳:۴۵",
-      "source_date_raw": "2026-12-05T20:15:00+00:00",
-      "category": "تراشه و سخت‌افزار",
-      "tags": [
-        "Google"
-      ],
-      "link": "https://www.engadget.com/2332068/vrm-vs-vram-crucial-computer-parts/"
     }
   ]
 }
