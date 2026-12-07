@@ -3,8 +3,26 @@
   "home_page_url": "https://news.recart.ir/",
   "feed_url": "https://news.recart.ir/feed.json",
   "description": "فید یکپارچه اخبار روزانه، فناوری و رسانه",
-  "last_updated": "2026-12-07T01:10:35.438456+00:00",
+  "last_updated": "2026-12-07T01:30:31.110346+00:00",
   "items": [
+    {
+      "hash": "118c9d553bf545e5",
+      "webpage_persian_date": "۱۶ آذر ۱۴۰۵",
+      "webpage_gregorian_date": "۷ December ۲۰۲۶",
+      "webpage_publish_time": "۰۵:۰۰",
+      "topic": "عمومی و ایران",
+      "title": "آیزنکوت از موفقیت خود در تشکیل دولت جدید اسرائیل خبر داد؛ آیا نتانیاهو از قدرت کنار می‌رود؟",
+      "summary": "گادی آیزنکوت، رهبر اپوزیسیون اسرائیل، روز یکشنبه به رئیس‌جمهوری این کشور اعلام کرد که موفق به تشکیل دولت جدید شده است و در چند روز آینده برای کسب رای اعتماد به کنست مراجعه خواهد کرد. او در صورت کسب این رای، نتانیاهو را کنار خواهد زد و به‌عنوان نخست‌وزیر جدید اسرائیل به قدرت خواهد رسید.",
+      "source": "Euronews Persian",
+      "source_datetime_fa": "۱۶ آذر • ۰۴:۵۱",
+      "source_date_raw": "2026-12-07T01:21:23+00:00",
+      "category": "سیاست و دیپلماسی",
+      "tags": [
+        "رویداد",
+        "گزارش"
+      ],
+      "link": "https://parsi.euronews.com/2026/12/07/eisenkot-announces-forming-new-israeli-government-will-netanyahu-step-down"
+    },
     {
       "hash": "b5752622954c9ee4",
       "webpage_persian_date": "۱۶ آذر ۱۴۰۵",
@@ -1772,24 +1790,6 @@
         "هنر"
       ],
       "link": "https://www.hollywoodreporter.com/tv/tv-news/marlyne-barrett-dead-chicago-med-cast-tributes-1236770310/"
-    },
-    {
-      "hash": "cca369410a77d0b0",
-      "webpage_persian_date": "۱۶ آذر ۱۴۰۵",
-      "webpage_gregorian_date": "۷ December ۲۰۲۶",
-      "webpage_publish_time": "۲۲:۱۰",
-      "topic": "عمومی و ایران",
-      "title": "تاتنهام ۱-۱ آرسنال؛ توپچی‌ها با گل گابریل ماگالایس از باخت در دربی شمال لندن گریختند",
-      "summary": "تیم فوتبال آرسنال در هفته چهاردهم لیگ برتر انگلیس با گل گابریل ماگالایس در دقیقه ۷۴، از شکست برابر تاتنهام گریخت و دربی شمال لندن با تساوی ۱-۱ به پایان رسید. محمد کودوس در دقیقه ۳۷ با ضربه والی آکروباتیک پای چپ، گل تماشایی تاتنهام را به ثمر رسانده بود.",
-      "source": "Iran International",
-      "source_datetime_fa": "۱۵ آذر • ۲۲:۰۰",
-      "source_date_raw": "2026-12-06T18:30:32+00:00",
-      "category": "جامعه و رویدادها",
-      "tags": [
-        "رویداد",
-        "گزارش"
-      ],
-      "link": "https://www.iranintl.com/202612066469"
     }
   ]
 }
