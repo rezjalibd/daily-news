@@ -3,8 +3,44 @@
   "home_page_url": "https://news.recart.ir/",
   "feed_url": "https://news.recart.ir/feed.json",
   "description": "فید یکپارچه اخبار روزانه، فناوری و رسانه",
-  "last_updated": "2026-12-10T11:01:08.679742+00:00",
+  "last_updated": "2026-12-10T11:11:05.745401+00:00",
   "items": [
+    {
+      "hash": "a27fb2ad9c4c3ceb",
+      "webpage_persian_date": "۱۹ آذر ۱۴۰۵",
+      "webpage_gregorian_date": "۱۰ December ۲۰۲۶",
+      "webpage_publish_time": "۱۴:۴۰",
+      "topic": "عمومی و ایران",
+      "title": "مجله خبری| ۱۹ آذر ۱۴۰۵ (۱۰ دسامبر ۲۰۲۶) - نیم‌روزی",
+      "summary": "آخرین تحولات اروپا و جهان را دنبال کنید ۱۹ آذر ۱۴۰۵ (۱۰ دسامبر ۲۰۲۶). با یورونیوز در جریان آخرین اخبار و رویدادهای سیاسی، اقتصادی، فرهنگی و سرگرمی قرار بگیرید.",
+      "source": "Euronews Persian",
+      "source_datetime_fa": "۱۹ آذر • ۱۴:۳۰",
+      "source_date_raw": "2026-12-10T11:00:47+00:00",
+      "category": "اقتصاد و بازرگانی",
+      "tags": [
+        "رویداد",
+        "گزارش"
+      ],
+      "link": "https://parsi.euronews.com/video/2026/12/10/mglh-khbri-athr-dsambr-nimrozi"
+    },
+    {
+      "hash": "c5135ea015766115",
+      "webpage_persian_date": "۱۹ آذر ۱۴۰۵",
+      "webpage_gregorian_date": "۱۰ December ۲۰۲۶",
+      "webpage_publish_time": "۱۴:۴۰",
+      "topic": "عمومی و ایران",
+      "title": "«گوی برفی غول‌پیکر با تمسخر روابط ترامپ و اپستین» در نیویورک رونمایی شد",
+      "summary": "یک گوی برفی عظیم کریسمس با تصویر دونالد ترامپ و جفری اپستین، مجرم جنسی درگذشته، ۹ دسامبر ۲۰۲۶ در میدان تایمز نیویورک ظاهر شد و به‌طور طنزآمیز به ارتباط گذشته رئیس‌جمهور آمریکا با اپستین اشاره می‌کند.",
+      "source": "Euronews Persian",
+      "source_datetime_fa": "۱۹ آذر • ۱۴:۲۹",
+      "source_date_raw": "2026-12-10T10:59:42+00:00",
+      "category": "سیاست و دیپلماسی",
+      "tags": [
+        "رویداد",
+        "گزارش"
+      ],
+      "link": "https://parsi.euronews.com/video/2026/12/10/giant-snow-globe-mocking-trump-epstein-ties-unveiled-in-new-york"
+    },
     {
       "hash": "c546e56deacbda66",
       "webpage_persian_date": "۱۹ آذر ۱۴۰۵",
@@ -1756,42 +1792,6 @@
         "نتفلیکس"
       ],
       "link": "https://variety.com/2026/tv/reviews/the-murder-of-jonbenet-ramsey-review-netflix-1236970424/"
-    },
-    {
-      "hash": "b0d49268266dad09",
-      "webpage_persian_date": "۱۹ آذر ۱۴۰۵",
-      "webpage_gregorian_date": "۱۰ December ۲۰۲۶",
-      "webpage_publish_time": "۱۱:۳۰",
-      "topic": "عمومی و ایران",
-      "title": "انویدیا حقوق سالانه هوانگ را پس از بازگشت به شرکت به یک دلار کاهش داد",
-      "summary": "انویدیا حقوق پایه مدیرعامل میلیاردر خود را از ۱.۵ میلیون دلار به تنها یک دلار کاهش داد. جنسن هوانگ پس از استعفا و بازگشت جنجالی به شرکت، اکنون با تحقیقات درباره احتمال نقض محدودیت‌های صادرات تراشه به چین نیز روبه‌روست.",
-      "source": "Euronews Persian",
-      "source_datetime_fa": "۱۹ آذر • ۱۱:۲۸",
-      "source_date_raw": "2026-12-10T07:58:13+00:00",
-      "category": "هوش مصنوعی مولد",
-      "tags": [
-        "Nvidia",
-        "تراشه"
-      ],
-      "link": "https://parsi.euronews.com/2026/12/10/nvidia-jensen-huang-salary-cut-one-dollar-return-chip-smuggling-investigation"
-    },
-    {
-      "hash": "f97e7f6d55c648b2",
-      "webpage_persian_date": "۱۹ آذر ۱۴۰۵",
-      "webpage_gregorian_date": "۱۰ December ۲۰۲۶",
-      "webpage_publish_time": "۱۱:۳۰",
-      "topic": "عمومی و ایران",
-      "title": "گره‌گشایی از پرونده ساپینتو و خبر خوب برای سهراب؛ پنجره نقل‌وانتقالاتی استقلال باز شد",
-      "summary": "خود بازیکن بگیرد.باشگاه استقلال در تازه‌ترین به‌روزرسانی سامانه نقل‌وانتقالاتی فیفا از زیر بار سه پنجره بسته خارج شد؛ اما همچنان به دلیل شکایت منتظر محمد از دو پنجره محروم است. این محرومیت با آغاز نقل‌وانتقالات زمستانی به پایان می‌رسد و استقلال می‌تواند بازیکن جدید جذب کند.",
-      "source": "Iran International",
-      "source_datetime_fa": "۱۹ آذر • ۱۱:۰۱",
-      "source_date_raw": "2026-12-10T07:31:54+00:00",
-      "category": "جامعه و رویدادها",
-      "tags": [
-        "رویداد",
-        "گزارش"
-      ],
-      "link": "https://www.iranintl.com/202612100849"
     }
   ]
 }
