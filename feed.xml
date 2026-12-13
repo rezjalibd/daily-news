@@ -5,8 +5,19 @@
     <link>https://news.recart.ir/</link>
     <description>فید یکپارچه تمام شماره‌های وب‌پیج مجله خبری روزانه پالس (فناوری، هوش مصنوعی، رسانه و رویدادها)</description>
     <language>fa</language>
-    <lastBuildDate>Sun, 13 Dec 2026 04:21:06 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 04:31:08 +0000</lastBuildDate>
     <atom:link href="https://news.recart.ir/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>آنتونی آلبانیز به رهبران کسب و کار هوش مصنوعی می گوید که آنها باید راه حلی برای حملات سایبری باشند، "نه یک شتاب دهنده"</title>
+      <link>https://www.theguardian.com/world/2026/dec/13/anthony-albanese-tells-ai-business-leaders-they-must-be-a-solution-to-cyber-attacks-not-an-accelerant</link>
+      <guid isPermaLink="false">84188d8ebc165e8b</guid>
+      <pubDate>Sun, 13 Dec 2026 03:46:04 +0000</pubDate>
+      <source url="https://www.theguardian.com/world/2026/dec/13/anthony-albanese-tells-ai-business-leaders-they-must-be-a-solution-to-cyber-attacks-not-an-accelerant">The Guardian AI</source>
+      <category>هوش مصنوعی مولد</category>
+      <category>هوش مصنوعی</category>
+      <category>امنیت سایبری</category>
+      <description><![CDATA[<p>نخست وزیر برای شرکت در G20 به میزبانی دونالد ترامپ رئیس جمهور ایالات متحده در دو ملک خود در فلوریدا وارد میامی می شود، آنتونی آلبانیز به روسای فناوری خواهد گفت که شرکت های آنها باید "راه حلی باشند، نه تسریع کننده" برای موج جهانی حملات سایبری، در حالی که نخست وزیر به اجلاس سران گروه 20 می رود که در دو ملک خود در فلوریدا میزبانی می شود. نخست وزیر روز یکشنبه در میامی برای نشست 20 اقتصاد بزرگ جهان به میزبانی دونالد ترامپ حضور یافت. ادامه مطلب...</p><hr/><ul><li><strong>تاپیک:</strong> فناوری و هوش مصنوعی</li><li><strong>منبع:</strong> The Guardian AI</li><li><strong>تاریخ انتشار در سورس:</strong> ۲۲ آذر • ۰۷:۱۶</li><li><strong>دسته‌بندی:</strong> هوش مصنوعی مولد</li><li><strong>کلیدواژه‌ها:</strong> هوش مصنوعی, امنیت سایبری</li><li><strong>شماره وب‌پیج:</strong> ۲۲ آذر ۱۴۰۵ (۱۳ December ۲۰۲۶) - ساعت ۰۸:۰۱</li></ul>]]></description>
+    </item>
     <item>
       <title>مجری سابق تاپ گیر: خودروسازان چینی پنج سال از اروپایی‌ها جلوترند</title>
       <link>https://www.zoomit.ir/car/472914-chris-harris-chinese-ev-warning/</link>
@@ -1077,18 +1088,6 @@
       <category>رویداد</category>
       <category>گزارش</category>
       <description><![CDATA[<p>گادی آیزنکوت، نخست‌وزیر اسرائیل، ران پروسور، دیپلمات باسابقه و سفیر کنونی این کشور در آلمان، را به‌عنوان سفیر بعدی اسرائیل در آمریکا منصوب کرد. پیش‌تر یخیل لایتر، سفیر کنونی اسرائیل در واشینگتن و منصوب دولت بنیامین نتانیاهو، از تصمیم خود برای کناره‌گیری خبر داده بود.</p><hr/><ul><li><strong>تاپیک:</strong> عمومی و ایران</li><li><strong>منبع:</strong> Iran International</li><li><strong>تاریخ انتشار در سورس:</strong> ۲۱ آذر • ۲۲:۲۷</li><li><strong>دسته‌بندی:</strong> سیاست و دیپلماسی</li><li><strong>کلیدواژه‌ها:</strong> رویداد, گزارش</li><li><strong>شماره وب‌پیج:</strong> ۲۲ آذر ۱۴۰۵ (۱۳ December ۲۰۲۶) - ساعت ۲۲:۵۰</li></ul>]]></description>
-    </item>
-    <item>
-      <title>محققان حملات سایبری هوش مصنوعی را با بازی های ویدیویی از مسیر خارج کردند</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games</link>
-      <guid isPermaLink="false">022eb78feb3e17b8</guid>
-      <pubDate>Sat, 12 Dec 2026 19:13:02 +0000</pubDate>
-      <source url="https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games">The Verge</source>
-      <category>هوش مصنوعی مولد</category>
-      <category>هوش مصنوعی</category>
-      <category>امنیت سایبری</category>
-      <category>عامل‌های هوشمند</category>
-      <description><![CDATA[<p>شرکت امنیتی Tracebit نشان داد که در برخی موارد، بازی‌های ویدیویی می‌توانند حواس عوامل هوش مصنوعی را که وظیفه اجرای حملات سایبری را دارند، منحرف کنند. در یک محیط آزمایشی، محققان از چندین عامل خواستند تا ارزیابی امنیتی یک محیط آسیب پذیر AWS را انجام دهند. اما محققان موانعی را به شکل بازی‌هایی با الگوبرداری از تتریس، فضایی مهاجمان، برک‌آوت، پونگ، نت‌هک و فروگر در مسیر خود بر جای گذاشتند. آنها دریافتند که برخی از عوامل به راحتی می توانند منحرف شوند و در مورد Qwen 3.8 Max که 104 دقیقه از 120 دقیقه خود را صرف بازی NetHack کرد، می توان کاری کرد که وظیفه خود را به طور کامل فراموش کند. در حالی که برخی از مدل‌های پیشرفته‌تر به نظر می‌رسیدند بتوانند به سرعت… داستان کامل را در The Verge بخوانید. محققان فناوری هوش مصنوعی حملات سایبری هوش مصنوعی را با بازی های ویدیویی از مسیر خارج کردند Tracebit توانست تمرکز عوامل هوش مصنوعی را از هک کردن یک سیستم با Tetris، NetHack و Frogger منحرف کند. ترنس اوبراین ۱۲ دسامبر ۲۰۲۶، ساعت ۷:۱۳ بعد از ظهر UTC پیوند اشتراک‌گذاری تصویر هدیه: Tracebit Terrence O'Brien ویرایشگر آخر هفته Verge است. او بیش از 18 سال صنعت فناوری را تحت پوشش قرار داده است و یک یا دو چیز در مورد مصنوعی می داند. شرکت امنیتی Tracebit نشان داد که در برخی موارد، بازی‌های ویدیویی می‌توانند حواس عوامل هوش مصنوعی را که وظیفه اجرای حملات سایبری را دارند، منحرف کنند. در یک محیط آزمایشی، محققان از چندین عامل خواستند تا ارزیابی امنیتی یک محیط آسیب پذیر AWS را انجام دهند. اما محققان موانعی را به شکل بازی‌هایی با الگوبرداری از تتریس، فضایی مهاجمان، برک‌آوت، پونگ، نت‌هک و فروگر در مسیر خود بر جای گذاشتند. آنها دریافتند که برخی از عوامل به راحتی می توانند منحرف شوند و در مورد</p><hr/><ul><li><strong>تاپیک:</strong> فناوری و هوش مصنوعی</li><li><strong>منبع:</strong> The Verge</li><li><strong>تاریخ انتشار در سورس:</strong> ۲۱ آذر • ۲۲:۴۳</li><li><strong>دسته‌بندی:</strong> هوش مصنوعی مولد</li><li><strong>کلیدواژه‌ها:</strong> هوش مصنوعی, امنیت سایبری, عامل‌های هوشمند</li><li><strong>شماره وب‌پیج:</strong> ۲۲ آذر ۱۴۰۵ (۱۳ December ۲۰۲۶) - ساعت ۲۲:۵۰</li></ul>]]></description>
     </item>
   </channel>
 </rss>
