@@ -3,8 +3,26 @@
   "home_page_url": "https://news.recart.ir/",
   "feed_url": "https://news.recart.ir/feed.json",
   "description": "فید یکپارچه اخبار روزانه، فناوری و رسانه",
-  "last_updated": "2026-12-14T09:10:33.751645+00:00",
+  "last_updated": "2026-12-14T09:20:23.056231+00:00",
   "items": [
+    {
+      "hash": "0acf71b74e529ea5",
+      "webpage_persian_date": "۲۳ آذر ۱۴۰۵",
+      "webpage_gregorian_date": "۱۴ December ۲۰۲۶",
+      "webpage_publish_time": "۱۲:۵۰",
+      "topic": "عمومی و ایران",
+      "title": "رابرت دنیرو در برنامه «اس‌ان‌ال»: ترامپ دارد آمریکا را نابود می‌کند",
+      "summary": "رابرت دنیرو در یکی از بخش‌های نمایشی برنامه تلویزیونی «ساتردی نایت لایو» (اس‌ان‌ال)، دونالد ترامپ را «موجودی نفرت‌انگیز» خواند و گفت: «ترامپ دارد این کشور را نابود می‌کند!» این جمله با تشویق بلند تماشاگران استودیو روبه‌رو شد.",
+      "source": "Euronews Persian",
+      "source_datetime_fa": "۲۳ آذر • ۱۱:۳۸",
+      "source_date_raw": "2026-12-14T08:08:12+00:00",
+      "category": "جامعه و رویدادها",
+      "tags": [
+        "رویداد",
+        "گزارش"
+      ],
+      "link": "https://parsi.euronews.com/2026/12/14/robert-de-niro-criticises-donald-trump-on-snl-trump-is-destroying-this-country"
+    },
     {
       "hash": "d4bead1de72cd317",
       "webpage_persian_date": "۲۳ آذر ۱۴۰۵",
@@ -1774,24 +1792,6 @@
         "نوآوری"
       ],
       "link": "https://www.zoomit.ir/wearables/473010-nubia-watch-live-4-smartwatch/"
-    },
-    {
-      "hash": "a24748945e1a696d",
-      "webpage_persian_date": "۲۳ آذر ۱۴۰۵",
-      "webpage_gregorian_date": "۱۴ December ۲۰۲۶",
-      "webpage_publish_time": "۰۷:۳۰",
-      "topic": "عمومی و ایران",
-      "title": "سپاه: به مرکز ارتباطات هدایت رادیویی پهپادها در پایگاه آمریکا در کویت حمله کردیم",
-      "summary": "سپاه پاسداران بامداد دوشنبه در اطلاعیه‌ای اعلام کرد که با حملات موشکی و پهپادی، مرکز ارتباطات رادیویی برای هدایت پهپادهای آمریکایی را در پایگاه «علی السالم» کویت هدف قرار داده است. سپاه اعلام کرد که این اقدام را در پاسخ به حمله آمریکا در شب گذشته به یک دکل مخابراتی در جزیره هنگام انجام داده است.",
-      "source": "Euronews Persian",
-      "source_datetime_fa": "۲۳ آذر • ۰۷:۰۹",
-      "source_date_raw": "2026-12-14T03:39:31+00:00",
-      "category": "اقتصاد و بازرگانی",
-      "tags": [
-        "رویداد",
-        "گزارش"
-      ],
-      "link": "https://parsi.euronews.com/2026/12/14/irgc-we-attacked-radio-communications-center-for-guiding-drones-at-us-base-in-kuwait"
     }
   ]
 }
