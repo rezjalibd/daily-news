@@ -3,8 +3,292 @@
   "home_page_url": "https://news.recart.ir/",
   "feed_url": "https://news.recart.ir/feed.json",
   "description": "فید یکپارچه اخبار روزانه، فناوری و رسانه",
-  "last_updated": "2026-12-16T16:50:35.827826+00:00",
+  "last_updated": "2026-12-16T17:00:45.418896+00:00",
   "items": [
+    {
+      "hash": "43d8bd458d9eef07",
+      "webpage_persian_date": "۲۶ آذر ۱۴۰۵",
+      "webpage_gregorian_date": "۱۷ December ۲۰۲۶",
+      "webpage_publish_time": "۲۰:۳۰",
+      "topic": "عمومی و ایران",
+      "title": "شایان منشادی، شهروند بهایی، در کرمان بازداشت شد",
+      "summary": "بر اساس گزارش رسیده به ایران‌وایر، شایان منشادی، شهروند بهایی ساکن کرمان، پس از مراجعه به اداره اطلاعات این شهر برای دریافت وسایل شخصی ض ... تاکنون اطلاعی از دلایل بازداشت این شهروند بهایی و محل نگهداری او منتشر نشده است. پیش‌تر، شامگاه اول آذر ۱۴۰۵، ماموران امنیتی بدون ارائه حکم قضایی به منزل شایان منشادی و همسرش، نکیسا مرادی‌پور، در کرمان یورش برده و آن را تفتیش کرده بودند. ماموران در جریان این بازرسی تعدادی از وسایل الکترونیکی، از جمله تلفن‌های همراه، آی‌پد و لپ‌تاپ را ضبط کردند. هنگام ورود ماموران، چندین مهمان نیز در منزل حضور داشتند که تلفن‌های همراه آن‌ها هم توقیف شد. ماموران همچنین یکی از مهمانان به نام کیمیا مصطفوی را به منزل شخصی‌اش منتقل کردند و پس از تفتیش آنجا، بازداشت کردند. در این بخش ایران وایر می‌توانید با مسوولان تماس بگیرید و کارزار خود را برای مشکلات مختلف راه‌اندازی کنید با ایران‌وایر همکاری کنید ویدیوها و مطالب خود را برای ما بفرستید",
+      "source": "IranWire",
+      "source_datetime_fa": "۲۵ آذر • ۲۰:۱۹",
+      "source_date_raw": "2026-12-16T16:49:07+00:00",
+      "category": "امنیت سایبری و شبکه",
+      "tags": [
+        "رویداد",
+        "گزارش"
+      ],
+      "link": "https://iranwire.com/fa/news-1/161675-%D8%B4%D8%A7%DB%8C%D8%A7%D9%86-%D9%85%D9%86%D8%B4%D8%A7%D8%AF%DB%8C-%D8%B4%D9%87%D8%B1%D9%88%D9%86%D8%AF-%D8%A8%D9%87%D8%A7%DB%8C%DB%8C-%D8%AF%D8%B1-%DA%A9%D8%B1%D9%85%D8%A7%D9%86-%D8%A8%D8%A7%D8%B2%D8%AF%D8%A7%D8%B4%D8%AA-%D8%B4%D8%AF/"
+    },
+    {
+      "hash": "0c6de7a026be215f",
+      "webpage_persian_date": "۲۶ آذر ۱۴۰۵",
+      "webpage_gregorian_date": "۱۷ December ۲۰۲۶",
+      "webpage_publish_time": "۲۰:۳۰",
+      "topic": "عمومی و ایران",
+      "title": "پارلمان ایالت زاکسن-آنهالت آلمان با طرح راست افراطی برای خروج از نظام رسانه‌های عمومی موافقت کرد",
+      "summary": "پارلمان زاکسن-آنهالت آلمان با حمایت دو حزب آلترناتیو برای آلمان و ائتلاف زارا واگن‌کنشت، طرح خروج از توافق‌های رسانه‌های عمومی را تصویب کرد. این تصمیم می‌تواند آینده شبکه‌های عمومی و حق اشتراک اجباری تلویزیون را تحت تاثیر قرار دهد، اما هنوز قطعی نیست.",
+      "source": "Euronews Persian",
+      "source_datetime_fa": "۲۵ آذر • ۲۰:۱۹",
+      "source_date_raw": "2026-12-16T16:49:54+00:00",
+      "category": "موسیقی و هنر",
+      "tags": [
+        "رویداد",
+        "گزارش"
+      ],
+      "link": "https://parsi.euronews.com/2026/12/16/saxony-anhalt-afd-public-broadcasting-treaties-withdrawal-germany"
+    },
+    {
+      "hash": "c4048bb285a71110",
+      "webpage_persian_date": "۲۶ آذر ۱۴۰۵",
+      "webpage_gregorian_date": "۱۷ December ۲۰۲۶",
+      "webpage_publish_time": "۲۰:۳۰",
+      "topic": "مدیا و هنر",
+      "title": "تیلور سویفت، لودویگ گورانسون و دیگر دونده های پیشرو اسکار نامزد جوایز SCL 2027: فهرست کامل",
+      "summary": "انجمن آهنگسازان ترانه سرا نامزدهای هشتمین دوره جوایز سالانه SCL را اعلام کرد. جوایز در 4 فوریه در لس آنجلس برگزار می شود. چهار تا از موسیقی‌های فیلم نامزد شده و سه آهنگ نامزد نیز نامزدی گلدن گلوب را در 7 دسامبر دریافت کردند و در فهرست نهایی اسکار قرار گرفتند که روز سه‌شنبه (15 دسامبر) اعلام شد. موسیقی‌های اصلی که سه بار مورد تقدیر قرار گرفته‌اند عبارتند از Project Hail Mary (دانیل پمبرتون)، La Bola Negra (Raül Refree)، ادیسه (Ludwig Göransson) و Dune: Part Three (Hans Zimmer). آهنگ های نامزد شده عبارتند از: «I Knew It, I Knew You» از Toy Story 5 (تیلور سویفت)، «La Nieve» از La Bola Negra (Guitarricadelafuente و Raül Refree) و «This City May Have Me Up (But It Hasn’t Spit Me Out)» (Jessenberg) از The Debutise. ( جک آنتونوف ، که در نوشتن «I Knew It, I Knew You» مشارکت داشت، و لوکاس دوران، که در نوشتن «La Nieve» مشارکت داشت، به عنوان نامزد فهرست نشده‌اند زیرا عضو SCL نیستند. نامزدها باید عضو انجمن باشند.) دایان وارن برای آهنگ اوریجینال برجسته برای یک فیلم درام یا مستند به خاطر نوشتن «One Right Here» از فیلم Maserati: The Brothers نامزد شده است. از زمان آغاز جوایز SCL، وارن هر سال نامزد شده است. She won SCL Awards in 2025 for “The Journey” from The Six Triple Eight and in 2023 for Applause from Tell It Like a Woman . Warren, who is still looking for her first Oscar, has two songs on this year’s Oscar shortlist: “One Right Here” and the title song from the film By Any Means . Oscar-winning composer Michael Giacchino and Oscar-winning director, screenwriter and producer Brad Bird will receive the 2027 SCL Spirit of Collaboration Award, the organization’s most distinctive honor. این جایزه مشارکت آهنگساز/کارگردانی را که مجموعه‌ای از",
+      "source": "Billboard",
+      "source_datetime_fa": "۲۵ آذر • ۲۰:۳۰",
+      "source_date_raw": "2026-12-16T17:00:00+00:00",
+      "category": "هوش مصنوعی مولد",
+      "tags": [
+        "سینما",
+        "موسیقی"
+      ],
+      "link": "https://www.billboard.com/music/awards/scl-awards-2027-nominees-list-taylor-swift-ludwig-goransson-1236407864/"
+    },
+    {
+      "hash": "4ca42b770957a85a",
+      "webpage_persian_date": "۲۶ آذر ۱۴۰۵",
+      "webpage_gregorian_date": "۱۷ December ۲۰۲۶",
+      "webpage_publish_time": "۲۰:۳۰",
+      "topic": "مدیا و هنر",
+      "title": "Reservoir Investors Wesbild، Richmond Hill، ناشر Indie را خصوصی می‌کند",
+      "summary": "Reservoir Media، اولین شرکت انتشاراتی مستقل که در بازار سهام ایالات متحده معامله می کند، روز چهارشنبه (16 دسامبر) گفت که سرمایه گذاران آن Wesbild و Richmond Hill شرکت را در معامله ای خصوصی می کنند که به Reservoir ارزش شرکتی 1.2 میلیارد دلاری می دهد. Wesbild و Richmond Hill قصد دارند تمام سهام معمولی موجود در Reservoir را به قیمت 11.75 دلار به ازای هر سهم به صورت نقدی خریداری کنند که این حق بیمه حدود 55٪ نسبت به قیمت بسته شدن Reservoir در 25 فوریه است. این توافق به دنبال پیشنهاد Irenic Capital Management، یکی دیگر از سرمایه گذاران بزرگ Reservoir بود که اولین بار توسط Bloomberg در 26 فوریه گزارش شد. Reservoir گفت که شرکت های وابسته به Irenic، Wesbild و Richmond Hill قصد دارند تمام سهام Reservoir خود را به عنوان بخشی از ادغام واگذار کنند، با انتظار می رود معامله تا اواسط سال 2027 بسته شود. بازار جهانی، جایی که از طریق ادغام معکوس با یک شرکت خرید با هدف ویژه در سال 2021 عمومی شد. سهام Reservoir در روز چهارشنبه پس از اعلام این خبر بیش از 7 درصد افزایش یافت و به 11.74 دلار برای هر سهم رسید. مرتبط 6 ادغام بزرگ موسیقی در سال 2026 کریس براون با افزایش حمایت از کودکان در حال حاضر موافقت کرد تا Diamond در Bitter Custdy Fight Rod Wave متهم به اتهامات اسلحه مواد مخدر برای مواردی است که ظاهراً در خودرو پس از Speeding Stop پیدا شده است. و آهنگ‌هایی مانند لیدی گاگا و برونو مارس، Reservoir سومین شرکت موسیقی است که در سال‌های اخیر پس از خرید Hipgnosis توسط بلک‌استون و تصاحب صندوق عمومی Round Hill توسط Concord خصوصی شده است. برخلاف آن شرکت‌ها، Reservoir یک شرکت انتشاراتی و ضبط‌کننده تمام عیار است که در سال 2007 به رهبری گلنار خسروشاهی تأسیس شد. فهرست",
+      "source": "Billboard",
+      "source_datetime_fa": "۲۵ آذر • ۲۰:۲۴",
+      "source_date_raw": "2026-12-16T16:54:45+00:00",
+      "category": "هوش مصنوعی مولد",
+      "tags": [
+        "موسیقی",
+        "بورس و طلا"
+      ],
+      "link": "https://www.billboard.com/pro/reservoir-investors-to-take-indie-publisher-private/"
+    },
+    {
+      "hash": "c1341c8ad993d00a",
+      "webpage_persian_date": "۲۶ آذر ۱۴۰۵",
+      "webpage_gregorian_date": "۱۷ December ۲۰۲۶",
+      "webpage_publish_time": "۲۰:۳۰",
+      "topic": "مدیا و هنر",
+      "title": "پنج نکته‌ای که از کتاب سفید بی‌بی‌سی آموختیم: سود اندک از مالیات خانوارها، ترک لندن و تغییر iPlayer",
+      "summary": "در پایان همه چیز کمی عجله داشت. کتاب سفید دولت بریتانیا که منشور 10 ساله بی‌بی‌سی را از ژانویه 2028 تنظیم می‌کند، اینجا است و عنوان آن این است که هزینه مجوز بی‌بی‌سی پس از بیش از 100 سال کنار گذاشته می‌شود و با مالیات عمومی 150 پوندی (191 دلار) برای خانوار جایگزین می‌شود. همانطور که کشور می‌داند، این [ ] مهلت، مقداری محاسبات در پشت پاکت قرارداد بودجه جدید بی‌بی‌سی را انجام داده است. به نظر می رسد نتیجه این باشد: تمام دردهای ناشی از اصلاحات می تواند به سود بسیار کمی منجر شود. بیایید در اعداد و ارقام قدم برداریم... اخبار مرتبط بی بی سی به عنوان بخشی از قرارداد تامین مالی جدید دستور داد تا حقوق های متورم شده را کاهش دهد. اگر 100 درصد از 29 میلیون خانوار بریتانیا، 150 پوند «مجوز رسانه ملی» جدید را پرداخت کنند، به 4.35 میلیارد پوند خواهید رسید. به جز این که دولت تایید کرده است که \"امتیازات\" بی بی سی، از جمله یک میلیون مجوز رایگان برای افراد بالای 75 سال، باقی خواهد ماند. دولت همچنین می خواهد یک ردیف پایه 100 پوندی، یک صندوق سختی و یک معامله مقدماتی هدفمند برای افراد زیر 25 سال معرفی کند. فرض کنید این امتیازات درآمد بی بی سی را 150 میلیون تا 200 میلیون پوند کاهش می دهد. سپس باید هزینه های جمع آوری مداوم را در نظر بگیرید، که دولت برآورد می کند 80 میلیون پوند خواهد بود. That leaves you with &#xA3;4.1B with every single household in the UK paying the licence fee, which feels very unlikely. So what about if the 94% of UK households who use the BBC pay? That gets you to roughly &#xA3;4B. But you would still need to subtract concessions and enforcement costs from this, which could take you to less than the BBC&#x2019;s",
+      "source": "Deadline",
+      "source_datetime_fa": "۲۵ آذر • ۲۰:۳۰",
+      "source_date_raw": "2026-12-16T17:00:26+00:00",
+      "category": "هوش مصنوعی مولد",
+      "tags": [
+        "سرمایه‌گذاری"
+      ],
+      "link": "https://deadline.com/2026/12/bbc-white-paper-analysis-household-levy-iplayer-relocation-1237251997/"
+    },
+    {
+      "hash": "400cb2ae61b06916",
+      "webpage_persian_date": "۲۶ آذر ۱۴۰۵",
+      "webpage_gregorian_date": "۱۷ December ۲۰۲۶",
+      "webpage_publish_time": "۲۰:۳۰",
+      "topic": "مدیا و هنر",
+      "title": "نامزدهای فیلم جوایز آرتیوس مشخص شدند. انجمن بازیگران همچنین برگزیدگان و مجریان نمایش سال 2027 را نام می برد",
+      "summary": "انجمن بازیگران اولین فراخوان فصل جوایز فیلم را انجام داده است. این گروه روز چهارشنبه نامزدهای فیلم سینمایی را در هفت بخش برای چهل و دومین دوره جوایز سالانه Artios معرفی کرد. لیست زیر را ببینید. رقابت در خیمه شب بازی ویژگی با بودجه کلان: گروه درام بازیگران حرفه ای هستند. مقوله کمدی پرهزینه تقابل خواهد بود [ ] CSA همچنین روز چهارشنبه از برگزیدگان حرفه ای خود در سال 2027 نیز نام برد، از جمله نینا جیکوبسون، که جایزه لین استالمستر را برای دستاورد شغلی دریافت خواهد کرد، و نینا گلد، کارگردان انتخاب بازیگر هامنت، که برای فیلم Capelier-Shaw در اکسلانس Award A آماده شده است. در زیر فهرست نامزدها، بیشتر در مورد آنها و دیگر برگزیدگان اتریوس امسال بخوانید. برندگان Watch on Deadline در 18 فوریه طی مراسم سه گانه Artios در لس آنجلس، نیویورک و لندن که به ترتیب توسط برنده مسابقه Drag Race RuPaul، Bob the Drag Queen، آلوم Somebody Somewhere جف هیلر و تد لاسو، نیک محمد برگزار می شود، تجلیل می شود. موارد مرتبط: تقویم فصل جوایز 2026-27: جوایز اسکار، امی، گرمی، تونی ها، انجمن های صنفی موارد بیشتر مرتبط: 65 فیلمی که بیش از 1 میلیارد دلار در باکس آفیس جهانی حفار فرانسین میسلر ساخته اند. کارگردانان بازیگری بریتانیا: Kharmel Cochrane، Nina Gold، Martin Ware; مکزیک بازیگران کارگردان: لوئیس روزالس; دستیار کارگردان بازیگر: مولی رز در نقش راکی ​​ریک مونتگومری بازی می کنم. دستیار کارگردان بازیگر: پروژه توماس سالیوان درود بر مری نیکول آبلرا هالمن; کارگردان بازیگران بریتانیا: Martin Ware; دستیار کارگردان بازیگر: تارا لبوویتز; دستیار کارگردان بازیگری بریتانیا: اولیویا بریتانیا درام کیت آنتوگنینی، خارمل کاکرین. بازیگران بوستون کارگردانان: لیزا لوبل، آنجلا پری; کارگردان بازیگری نیواورلئان: برنت کابالرو; بوستون مدیر بازیگری: ملیسا موریس",
+      "source": "Deadline",
+      "source_datetime_fa": "۲۵ آذر • ۲۰:۳۰",
+      "source_date_raw": "2026-12-16T17:00:00+00:00",
+      "category": "هوش مصنوعی مولد",
+      "tags": [
+        "سینما"
+      ],
+      "link": "https://deadline.com/2026/12/artios-awards-film-nominees-are-set-casting-society-also-names-2027-career-honorees-show-hosts-1237251249/"
+    },
+    {
+      "hash": "2656797d85c4bcce",
+      "webpage_persian_date": "۲۶ آذر ۱۴۰۵",
+      "webpage_gregorian_date": "۱۷ December ۲۰۲۶",
+      "webpage_publish_time": "۲۰:۳۰",
+      "topic": "مدیا و هنر",
+      "title": "UTA کمیک استند آپ و نویسنده اولگا کخ را امضا می کند",
+      "summary": "اختصاصی: UTA با اولگا کوچ، کمدین استندآپ، نویسنده و بازیگر برنده‌ی جوایز مختلف، برای نمایندگی در تمام حوزه‌ها قرارداد بسته است. کوخ یک چهره باتجربه در جشنواره ادینبورگ فرینج است که ششمین نمایش خود با عنوان «فت تام کروز» را به کارگردانی جت ووِرز، از 5 تا 31 ژانویه 2027 در تئاتر سوهو پلی‌هوس در شهر نیویورک اجرا خواهد کرد. به عنوان جاه‌طلبانه‌ترین نمایش او در ساعت انفرادی قبلی کخ Fight نامزد دریافت جایزه بهترین تازه وارد در جوایز کمدی ادینبورگ در سال 2018 شد و جایزه انجمن نویسندگان را برای بهترین کمدی رادیویی در سال 2022 دریافت کرد، در حالی که دو برنامه قبلی او، Flight و Prawn Cocktail و Channel4 برای توسعه FX خریداری شدند. نمایش قبلی او در ادینبورگ فرنج، اولگا کخ از پول می آید، نامزد بهترین نمایش در جشنواره بین المللی کمدی ملبورن در سال 2025 شد. Watch on Deadline Koch s screen and audio credits include three seasons of the BBC Radio 4 series OK Computer (nominated for a BBC Audio Drama Award), regular appearances on UK television shows including Live at the Apollo (BBC Two), Mock the Week (BBC Two) and QI (BBC Two), as well as Late Night Mash (U Dave), Unacceptable (TLC), Guessable? (Comedy Central) and World s Most Dangerous Roads (Dave). Koch also writes and presents the social media series Bad Advice , co-hosts the podcast Glue Factory and has most recently been seen co-hosting the Heated Rivalry podcast Tonsil Hockey with Catherine Bohart. She continues to be represented by Individual Artist Management and Shark Party Media. Get our Breaking News Alerts and Keep your inbox happy. Comments On Deadline Hollywood are monitored. So don't go off topic, don't impersonate anyone, and don't get your facts wrong.",
+      "source": "Deadline",
+      "source_datetime_fa": "۲۵ آذر • ۲۰:۳۰",
+      "source_date_raw": "2026-12-16T17:00:00+00:00",
+      "category": "هوش مصنوعی مولد",
+      "tags": [
+        "رسانه",
+        "هنر"
+      ],
+      "link": "https://deadline.com/2026/12/olga-koch-signs-uta-1237251163/"
+    },
+    {
+      "hash": "a74604407a0769ff",
+      "webpage_persian_date": "۲۶ آذر ۱۴۰۵",
+      "webpage_gregorian_date": "۱۷ December ۲۰۲۶",
+      "webpage_publish_time": "۲۰:۳۰",
+      "topic": "مدیا و هنر",
+      "title": "نینا گلد، لین ناتج، نینا جاکوبسون در میان برندگان جوایز آرتیوس ۲۰۲۷",
+      "summary": "Bob the Drag Queen, Jeff Hiller and Nick Mohammed will host the Los Angeles, New York and London Ceremonies held by the Casting Society, which has named 'Being Heumann,' 'Club Kid' and 'Michael' among its film nominees. The Casting Society (CSA) has announced the hosts, honorees and nominees for the 2027 Artios Awards , recognizing the contributions of casting professionals across TV, film, short film, short-form series, theater and commercials. از نامزدهای فیلم بلند می توان به هیمن بودن، ادیسه، مایکل، راکی ​​بازی می کنم، السینور و بچه باشگاه اشاره کرد. نینا جیکوبسون با به رسمیت شناختن تأثیر خود به عنوان تهیه کننده و بنیانگذار شرکت تولید مستقل Color Force، مسئول فیلم هایی مانند سریال Crazy Rich Asians و The Hunger Games، و همچنین فرنچایز تلویزیونی American Crime Story و Love Story: Besr John F. Kenneol, جایزه لین استالمستر را برای دستاورد شغلی دریافت خواهد کرد. داستان‌های مرتبط فیلم‌ها ببینید من راکی را از طریق فیلم‌های لنز آناسوفیا راب بازی می‌کنم تحلیل فهرست‌های کوتاه اسکار: اولین نتایج از اعضای آکادمی به ما چه می‌گویند (و نه) نینا گلد، نامزد دریافت جایزه اسکار در مراسم افتتاحیه بازیگری در جوایز اسکار 2026 و دریافت‌کننده قبلی جایزه اکسلی، جایزه 12 جایزه اکسلی را دریافت خواهد کرد. بازیگری، تجلیل از کار او در سینما، تلویزیون و تئاتر. The Marion Dougherty New York Apple Award, bestowed upon an individual for their special commitment to the New York entertainment industry through collaboration with the casting community, will be presented to Lynn Nottage , the first woman in history to win two Pulitzer Prizes for Drama. Her most recent works include the books for Imitation of Life and MJ: The Musical as well as the librettos for This House at Opera Theatre of St. Louis and Intimate Apparel .",
+      "source": "Hollywood Reporter",
+      "source_datetime_fa": "۲۵ آذر • ۲۰:۳۰",
+      "source_date_raw": "2026-12-16T17:00:00+00:00",
+      "category": "هوش مصنوعی مولد",
+      "tags": [
+        "Apple",
+        "سینما"
+      ],
+      "link": "https://www.hollywoodreporter.com/movies/movie-news/2027-csa-artios-awards-nominees-1236777568/"
+    },
+    {
+      "hash": "8019ad22094ad0a6",
+      "webpage_persian_date": "۲۶ آذر ۱۴۰۵",
+      "webpage_gregorian_date": "۱۷ December ۲۰۲۶",
+      "webpage_publish_time": "۲۰:۳۰",
+      "topic": "مدیا و هنر",
+      "title": "گروه لابی برتر استودیو، قرارداد چارلز ریوکین را تمدید کرد",
+      "summary": "انجمن تصاویر متحرک از زمان جک والنتی تا به حال چنین رهبر طولانی مدتی نداشته است. برای اولین بار در نزدیک به 40 سال، رئیس گروه برتر لابی استودیوها و استریمرها قرار است برای چهارمین دوره خدمت کند. به گفته MPA، که آخرین رهبر آن جک والنتی برای مدت طولانی ریاست سازمان را بر عهده داشت، این حرکت به اعتقاد اعضای هیئت مدیره به رهبری او اشاره دارد. از زمانی که Rivkin در سال 2017 شروع به کار کرد، نتفلیکس، آمازون پرایم ویدئو و استودیو ام جی ام آمازون به آن پیوستند و این سازمان تلاش های خود را برای مبارزه با دزدی دریایی دیجیتال با اتحاد خلاقیت و سرگرمی (ACE) افزایش داده است. تحت رهبری ریوکین، MPA به شدت برای مشوق های مالیاتی ایالتی برای صنعت سرگرمی لابی کرده و نقشی در افزایش سقف برنامه سالانه کالیفرنیا از 330 میلیون دلار به 750 میلیون دلار در سال 2025 ایفا کرده است. The MPA has also centralized its operations and become more of a global player, working to bring U.S. streaming platforms to new territories and U.S. projects to theaters worldwide. &#x201C;Every day, I feel honored and humbled to lead the MPA, lift up the voices of our industry, and represent the world&#x2019;s greatest storytellers,&#x201D; Rivkin said in a statement. &#x201C;I am deeply grateful to our Board for its continued confidence in me, and I am enormously proud of our talented global team that goes to bat for the best interests of our creative community at home and across the globe. I believe in what we have built over the past nine years and remain energized and excited about what lies ahead.&#x201D; Prior to Rivkin&#x2018;s work at the MPA, he worked as the assistant secretary of state for economic and business affairs for the U.S. Department of State and served",
+      "source": "Hollywood Reporter",
+      "source_datetime_fa": "۲۵ آذر • ۲۰:۳۰",
+      "source_date_raw": "2026-12-16T17:00:00+00:00",
+      "category": "هوش مصنوعی مولد",
+      "tags": [
+        "نتفلیکس"
+      ],
+      "link": "https://www.hollywoodreporter.com/business/business-news/studios-top-lobbying-group-charles-rivkins-contract-1236774854/"
+    },
+    {
+      "hash": "a39c3901f6a2ab90",
+      "webpage_persian_date": "۲۶ آذر ۱۴۰۵",
+      "webpage_gregorian_date": "۱۷ December ۲۰۲۶",
+      "webpage_publish_time": "۲۰:۳۰",
+      "topic": "مدیا و هنر",
+      "title": "Jubilee حق امتیاز پرچم‌دار «Surrounded» را به بخش سرگرمی و ورزش گسترش می‌دهد (اختصاصی)",
+      "summary": "این شرکت رسانه‌های دیجیتال سال آینده این قالب را که در فضای سیاست موفقیت‌آمیز است، به ژانرها و دسته‌های جدیدی خواهد برد. در محاصره، نمایش مناظره دیجیتال ویروسی از Jubilee Media، در حال گسترش فراتر از سیاست است. Surrounded: Sports and Surrounded: Entertainment در سال 2027 در هشت فصل منتشر می شود که در کانال های دیجیتال و اجتماعی Jubilee پخش می شود. نسخه ورزشی با زمان‌های اپیزود ویژه در سوپر باول سال آینده آغاز می‌شود. Related Stories Movies Ahead of Avengers: Doomsday, Pharrell s Joopiter Is Betting Big on Comics Memorabilia Lifestyle How Downstate Got Broadway Audiences to Applaud a Sex Offender Surrounded sees a protagonist with a strong opinion or point of view surrounded by 20 people with opposing views, engaging in a series of one on one debates. Past episodes of the series have included featured debaters like Charlie Kirk, Mehdi Hasan, Ben Shapiro, Piers Morgan, Pete Buttigieg and Ro Khanna. اسپین‌آف‌های ورزشی و سرگرمی آن قالب را به ورزش‌های حرفه‌ای و کالج، فن‌دمی‌ها، فیلم، تلویزیون، موسیقی و کمدی، با اپیزودهایی که به رویدادهای فرهنگی در طول سال اختصاص داده می‌شوند، خواهد آورد. مجموعه کلاسیک Surrounded با بررسی مسائل سیاسی، هویتی و اجتماعی ادامه خواهد یافت. جیسون وای لی، بنیانگذار و مدیر عامل جوبیلی مدیا، گفت: «ورزش و سرگرمی الهام‌بخش برخی از قوی‌ترین نظرات و پرشورترین بحث‌ها در فرهنگ هستند. \"با احاطه شده، ما قالبی ایجاد کرده ایم که به افراد عادی دسترسی بی سابقه ای به شخصیت هایی که آن مکالمات را شکل می دهند، می دهد. پتانسیل خلاقانه بسیار زیادی وجود دارد که طرفداران، منتقدان و برخی از بزرگ ترین نام ها در ورزش و سرگرمی را رو در رو قرار دهیم، زیرا ما همچنان به تکامل قالب برای گنجاندن لحظات تعاملی جدید فراتر از بحث های سنتی ادامه می دهیم.\"",
+      "source": "Hollywood Reporter",
+      "source_datetime_fa": "۲۵ آذر • ۲۰:۳۰",
+      "source_date_raw": "2026-12-16T17:00:00+00:00",
+      "category": "هوش مصنوعی مولد",
+      "tags": [
+        "سینما",
+        "موسیقی"
+      ],
+      "link": "https://www.hollywoodreporter.com/business/business-news/jubilee-expanding-flagship-surrounded-franchise-1236773020/"
+    },
+    {
+      "hash": "54206dc54d0e42bb",
+      "webpage_persian_date": "۲۶ آذر ۱۴۰۵",
+      "webpage_gregorian_date": "۱۷ December ۲۰۲۶",
+      "webpage_publish_time": "۲۰:۳۰",
+      "topic": "مدیا و هنر",
+      "title": "سندنس غزه مستند بیسان اودا «داستان سرا» به کارگردانی داگووف (اختصاصی)",
+      "summary": "Dogwoof حقوق فروش «داستان‌گو» محصول Watermelon Pictures را خریداری کرده است. این فیلم اولین اثر بلند سینمایی بیسان عوده، روزنامه‌نگار، فیلمساز و فعال فلسطینی برنده جوایز پیبادی و امی است. این فیلم در بخش مستند سینمای جهان در جشنواره فیلم ساندنس به نمایش در خواهد آمد. با افزایش عملیات نظامی اسرائیل در غزه، عودا 25 ساله تصمیم به ماندن در [ ] با افزایش عملیات نظامی اسرائیل در غزه، عودا 25 ساله تصمیم می گیرد در سرزمین خود بماند تا داستان ها، فرهنگ و مبارزات مردمش را مستند کند. او در کنار فیلمبردار دهمن ایاد و خانواده اش، نور را فراتر از سرفصل ها و به خاطرات دنیایی از هم پاشیده، اما گم نشده زنده می کند. داستان‌های مرتبط ماهرشالا علی، بری جنکینز، مهتاب 10 ساله و مادرت، مادرت، مادرت را در سینماتک آمریکایی تنظیم کردند. قبل از جنگ، آثار او فلسطینی متفاوت را نشان می‌داد: یکی از زیبایی‌های طبیعی و فرهنگی غنی که سختی‌های زیادی را متحمل شده است، بدون اینکه توسط آن تعریف شود. &#x201C;The Storyteller&#x201D; captures what the years since 2023 have felt like for the people living through them, while holding on to what has been lost. The deal was brokered by Dogwoof s chief content officer Oli Harbottle with Watermelon Pictures&#x2019; co-founder Hamza Ali and Watermelon Pictures&#x2019; exec VP Justin DiPietro. هاربوتل گفت: «از زمانی که ممنوعیت گزارش‌دهی خبرنگاران بین‌المللی از غزه اعلام شد، صدای بیسان منبع مستمر اطلاعات روی زمین بوده است که مخاطبان جهانی زیادی پیدا کرده است.",
+      "source": "Variety",
+      "source_datetime_fa": "۲۵ آذر • ۲۰:۳۰",
+      "source_date_raw": "2026-12-16T17:00:13+00:00",
+      "category": "هوش مصنوعی مولد",
+      "tags": [
+        "سینما"
+      ],
+      "link": "https://variety.com/2026/film/global/bisan-owda-sundance-gaza-doc-the-storyteller-dogwoof-1236976672/"
+    },
+    {
+      "hash": "f0c5ec7f1a6bd300",
+      "webpage_persian_date": "۲۶ آذر ۱۴۰۵",
+      "webpage_gregorian_date": "۱۷ December ۲۰۲۶",
+      "webpage_publish_time": "۲۰:۳۰",
+      "topic": "مدیا و هنر",
+      "title": "چارلز ریوکین برای دو سال دیگر لابی‌گر ارشد هالیوود باقی خواهد ماند",
+      "summary": "چارلز ریوکین با تمدید دو ساله به عنوان رئیس و مدیر عامل انجمن فیلم سینمایی موافقت کرد و برای یک دوره دیگر به عنوان لابیست برتر هالیوود قرارداد امضا کرد. ریوکین 64 ساله با مدت کوتاه‌تری نسبت به آخرین تمدید قراردادش موافقت کرد، این تمدید سه ساله در سال 2024 انجام شد که نشان می‌دهد او ممکن است در پایان سال 2028 ادامه دهد. ریوکین در سال 2017 جانشین کریس داد شد و در حال حاضر طولانی ترین رهبر این سازمان از زمان کناره گیری جک والنتی در سال 2004 پس از 38 سال است. داستان‌های مرتبط ماهرشالا علی، بری جنکینز، فیلم دوبله سینماتک آمریکایی، مادرت، مادرت، مادرت، مادرت، مادرت را تنظیم می‌کنند، طبق یک پرونده مالیاتی، به ریوکین 4.5 میلیون دلار در سال 2024 پرداخت شده است. MPA در بیانیه ای گفت که او در دهه گذشته به دریافت میلیاردها مشوق مالیاتی برای تولید فیلم و تلویزیون کمک کرده است. او همچنین به سازماندهی ائتلافی همراه با اتحادیه های کارگری هالیوود و سایر گروه های تجاری کمک کرد تا برای اولین بار اعتبار مالیاتی ایالات متحده برای تولید داخلی را تحت فشار قرار دهند. این تلاش منجر به معرفی قانونی در ماه سپتامبر شد که از آن زمان تاکنون بیش از 100 حامی مالی جمع آوری شده است. فشار لابی‌گری تا کنگره 120 ادامه خواهد یافت، زمانی که دموکرات‌ها کنترل را در دست بگیرند، زیرا کنگره نتوانست در روزهای پایانی سال 2026 بر سر این موضوع به توافق برسد. در دوران تصدی او، این سازمان نتفلیکس و آمازون MGM را به عنوان اعضای خود اضافه کرده است، و تمایز قبلی بین هالیوود و فناوری را محو می‌کند. اخیراً، دو عضو پارامونت و برادران وارنر توسط Skydance خریداری شده‌اند و عضویت MPA را به شش شرکت کاهش داده‌اند.",
+      "source": "Variety",
+      "source_datetime_fa": "۲۵ آذر • ۲۰:۳۰",
+      "source_date_raw": "2026-12-16T17:00:00+00:00",
+      "category": "هوش مصنوعی مولد",
+      "tags": [
+        "سینما",
+        "نتفلیکس"
+      ],
+      "link": "https://variety.com/2026/film/news/charles-rivkin-mpa-hollywood-top-lobbyist-renewal-1236975799/"
+    },
+    {
+      "hash": "9e1073f9cabd26aa",
+      "webpage_persian_date": "۲۶ آذر ۱۴۰۵",
+      "webpage_gregorian_date": "۱۷ December ۲۰۲۶",
+      "webpage_publish_time": "۲۰:۳۰",
+      "topic": "مدیا و هنر",
+      "title": "CAA با راننده مسابقات ناسکار، مدل تونی برایدینگر قرارداد بست",
+      "summary": "CAA با تونی برایدینگر، راننده پیشگام مسابقات ناسکار و مدل، قرارداد نمایندگی جدیدی امضا کرده است. برایدینگر، 27 ساله، از نه سالگی مسابقه می‌دهد و کار خود را با کارتینگ آغاز کرد و سپس به مسابقات خودروهای تک‌نفره و بعداً، در سن 21 سالگی، به NASCAR رفت. او در کنار یک خواهر دوقلو در کالیفرنیا بزرگ شد، جایی که علاقه‌مند شد [ ] بریدینگر در بیانیه‌ای آماده می‌گوید: «من واقعاً قصد داشتم خودم را با افرادی احاطه کنم که همه جنبه‌های مختلف شخصیت من را چه در مسیر و چه در خارج از آن درک می‌کنند. \"از اولین مکالمات ما، واضح بود که CAA جاه‌طلبی‌های من را برای آینده‌ای در حرفه‌ام به اشتراک می‌گذارد. من برای کار با تیمی که فرصت های زیادی را در آینده موتوراسپورت می بیند، هیجان زده هستم. Breidinger به عنوان یک مدل کار کرده است و در کمپین های Victoria's Secret، Gap و Free People و غیره حضور داشته است. کار او باعث شد تا کوچ به اولین خانه مد لوکسی تبدیل شود که وارد فضای NASCAR شد. او با بازاریابان از جمله Raising Cane s، Celsius، Sunoco و Dave Buster s کار کرده است. او در مصاحبه‌ها، کار مدلینگ خود را راهی برای ایجاد حمایت از خود در صورت بروز چالش‌هایی در حرفه مسابقه‌ای خود توصیف کرده است. Breidinger در Ellen and Today و در نشریاتی از جمله GQ، Marie Claire، Glamour و Shape ظاهر شده است. او در سال 2025 در شماره لباس شنای Sports Illustrated ظاهر شد. در سال 2026، بریدینگر به گسترش حضور خود در عرصه ورزش و سرگرمی ادامه داد و در مسابقات جایزه بزرگ فرمول 1 لاس وگاس به همراه ونوس ویلیامز قدم زد و در مسابقات آزاد US، Cannes Lions، هفته مد نیویورک، Fanatics Fest و ESPYs حضور پیدا کرد. او همچنین در برنامه رو به رشد جوایز",
+      "source": "Variety",
+      "source_datetime_fa": "۲۵ آذر • ۲۰:۳۰",
+      "source_date_raw": "2026-12-16T17:00:00+00:00",
+      "category": "هوش مصنوعی مولد",
+      "tags": [
+        "رسانه",
+        "هنر"
+      ],
+      "link": "https://variety.com/2026/tv/news/caa-nascar-racer-model-toni-breidinger-1236973765/"
+    },
+    {
+      "hash": "8632794664e610a2",
+      "webpage_persian_date": "۲۶ آذر ۱۴۰۵",
+      "webpage_gregorian_date": "۱۷ December ۲۰۲۶",
+      "webpage_publish_time": "۲۰:۳۰",
+      "topic": "مدیا و هنر",
+      "title": "میگل برناردو جایزه ورایتی جشنواره بین المللی فیلم پالم اسپرینگز را دریافت می کند",
+      "summary": "ورایتی از میگوئل برناردو با جایزه خلاقیت در اجرای موفقیت آمیز در جشنواره بین المللی فیلم پالم اسپرینگز 2027 تقدیر خواهد کرد. این جایزه در برانچ سالانه 10 کارگردان برای تماشای Variety و جوایز تأثیر خلاقانه در 8 ژانویه 2027 اهدا خواهد شد. میگل برناردو، بازیگر اسپانیایی، نقش رافائل رودریگز راپون را در «La Bola Negra» به تصویر می‌کشد، [ ] برناردو به عنوان بخشی از 10 کارگردان برای تماشای Variety و جوایز تأثیر خلاقانه در 8 ژانویه مورد تجلیل قرار می‌گیرد. ایفای نقش او در نقش گوزمان در Netflix's Élite با اولین نمایش در اکتبر 2018 آغاز شد. در جولای 2021، اکانت های رسمی سریال اعلام کردند که او پس از چهار فصل ترک می کند. In 2019, he won best new actor at the Turia Awards. He has appeared in the series &#x201C;Caronte&#x201D; (2020), &#x201C;Todo lo otro&#x201D; (2021), &#x201C;Spellbound&#x201D; (2022), the Netflix drama &#x201C;1899&#x201D; (2022) and the miniseries &#x201C;Our Only Chance&#x201D; (2022). His performance as Aitor Gorosmendi in &#x201C;Querer&#x201D; (2024) earned him a nomination at the 2025 Actors and Actresses Union Awards and one for best actor at the 2026 Iris Awards. میگل برنادو در La Bola Negra نقش رافائل، یک سرباز مجروح در جنگ داخلی اسپانیا در سال 1937 را بازی می‌کند - و در حالی که او منتظر محکومیت نهایی خود برای مراقبت از مردی است که او را دوست دارد، میگل یکی از ترسناک‌ترین اجراهای سال 2026 را ارائه می‌کند. رامین ستوده، رئیس و سردبیر مشترک ورایتی گفت. از سریال Elite گرفته تا کمدی 2017 Its for Your Own Good، میگل در دهه گذشته به طور پیوسته در اسپانیا بازی می کرد. اما با La Bola Negra، او در نهایت از راه می رسد، آماده برای مقابله با هالیوود. ما خوشحالیم که به او جایزه خلاقیت Variety را در عملکرد موفقیت آمیز اهدا می کنیم.",
+      "source": "Variety",
+      "source_datetime_fa": "۲۵ آذر • ۲۰:۳۰",
+      "source_date_raw": "2026-12-16T17:00:00+00:00",
+      "category": "هوش مصنوعی مولد",
+      "tags": [
+        "سینما",
+        "نتفلیکس"
+      ],
+      "link": "https://variety.com/2026/biz/news/miguel-bernardeau-palm-springs-international-film-festival-1236976157/"
+    },
+    {
+      "hash": "9c9d17a35908a9d5",
+      "webpage_persian_date": "۲۶ آذر ۱۴۰۵",
+      "webpage_gregorian_date": "۱۷ December ۲۰۲۶",
+      "webpage_publish_time": "۲۰:۳۰",
+      "topic": "مدیا و هنر",
+      "title": "اولیویا وایلد و لس جاویس موافق هستند که «دعوت» با جدایی پایان می‌یابد در حالی که درباره عشق، «لابولا نگرا» و موارد دیگر بحث می‌کنند",
+      "summary": "در حالی که آنها برای گفتگو می نشینند، اولیویا وایلد به خاویر آمبروسی و خاویر کالوو - کارگردانان مشترک معروف به لس جاویس - می گوید که فیلم آنها \"La Bola Negra\" را به تنهایی با یک لیوان ریوجا عالی تماشا کرده است: \"من ناگهان وارد فیلم شدم.\" وایلد می‌گوید که او با اشتیاق و هنری مرتبط است که [ ] و این دو مرد به‌ویژه با «دعوت» و دیدگاه آن از روابط در حال گذار طنین‌اندازی کردند. (واایلد فیلم را کارگردانی کرد و در نقش آنجلا بازی کرد که از ازدواجش ناامید است و آپارتمانش میزبان یک مهمانی بداهه نوازندگان است.) همکاری طولانی مدت عاشقانه آمبروسی و کالوو در طول تولید \"La Bola Negra\" به پایان رسید - که وایلد، که در حال کار بر روی سومین فیلم بلند خود است و به خوبی با روزهای سخت و طاقت فرسا آشنا شده است، به پایان رسید. داستان‌های مرتبط ماهرشالا علی، بری جنکینز گردهمایی ۱۰ ساله Moonlight و Your Mother, Your Mother, Your Mother را برگزار می‌کنند نمایش دوتایی در American Cinematheque (اختصاصی) هر سه نفر حرفه خود را به عنوان بازیگر آغاز کردند و در مورد بهترین روش برای ایجاد بازی‌های عالی با هم ارتباط برقرار کردند — حتی همانطور که وایلد می‌گوید یکی از چالش‌های «The Invite» این بود که سرانجام با بازی کردن خودش موافقت کند. Javier Ambrossi: It&#x2019;s funny that both movies, &#x201C;The Invite&#x201D; and &#x201C;La Bola Negra,&#x201D; are inspired by a Spanish play. Olivia Wilde: And they both have Pen&#xE9;lope Cruz. Wilde: It makes sense to me, though, growing up obsessed with Almod&#xF3;var and thinking that I want to be in one of those movies. I want to make a movie that&#x2019;s that beautiful, that feels so visceral, so exciting &#x2014; like heightened reality. چیزی در مورد فرهنگ اسپانیایی وجود دارد، برای من، که احساس",
+      "source": "Variety",
+      "source_datetime_fa": "۲۵ آذر • ۲۰:۳۰",
+      "source_date_raw": "2026-12-16T17:00:00+00:00",
+      "category": "هوش مصنوعی مولد",
+      "tags": [
+        "سینما"
+      ],
+      "link": "https://variety.com/2026/film/features/olivia-wilde-los-javis-the-invite-la-bola-negra-1236975797/"
+    },
+    {
+      "hash": "5da8aaf9c0d5c6b8",
+      "webpage_persian_date": "۲۶ آذر ۱۴۰۵",
+      "webpage_gregorian_date": "۱۷ December ۲۰۲۶",
+      "webpage_publish_time": "۲۰:۳۰",
+      "topic": "مدیا و هنر",
+      "title": "اولین نمایش «هری پاتر» HBO معترضان حقوق ترنس ها را به جی.کی. دیدگاه های رولینگ: \"تامین مالی نفرت رولینگ را متوقف کنید\"",
+      "summary": "اولین نمایش جهانی سریال جدید «هری پاتر» شبکه HBO در چهارشنبه شب معترضان حقوق ترنس ها را به نویسنده J.K. دیدگاه های جنجالی رولینگ در مورد جنسیت. حتی قبل از باز شدن فرش قرمز، یک گروه کوچک اما پر سر و صدا از معترضان در بالای میدان لستر تجمع کرده بودند. همانطور که امنیت بررسی شد، یک گروه حدوداً شش نفره - [ ] رولینگ، که از قبل گفته بود به دلیل «مسائل خانوادگی» از مراسم نخست وزیری صرفنظر می کند، از سال 2019 در مورد دیدگاه های خود درباره افراد ترنس، جنسیت بیولوژیکی و هویت جنسی صریح صحبت کرده است. در مقاله‌ای که اخیراً در وب‌سایتش منتشر شد، او گفت که به دلیل دیدگاه‌هایش مورد تجاوز و تهدید به مرگ قرار گرفته است، اما مواضع او «تغییر نکرده است»، توضیح می‌دهد که او همچنان با «رویه غالب فعلی و غالب ترنس‌گرایی مخالف است، که معتقد است مردی که خود را زن اعلام می‌کند، به معنای واقعی کلمه، یک زن است». دیدگاه‌های رولینگ انتقاد بسیاری از ستارگان فیلم‌های اصلی، از جمله دنیل رادکلیف و اما واتسون، و همچنین تعدادی از بازیگران درگیر در سریال‌های آینده مانند بل پاولی و نیک فراست را برانگیخته است. پاولی در مصاحبه ای با تلگراف گفت: «من به شدت با دیدگاه جی کی رولینگ درباره جنسیت مخالفم. \"من فکر می کنم که جامعه ترنس سزاوار امنیت و عزت و احترام و پذیرش کامل است.\" عصر چهارشنبه، تعداد زیادی از ستاره های کودک سریال در اولین نمایش در لندن حضور داشتند، از جمله دومینیک مک لافلین 12 ساله، بازیگر نقش هری، آرابلا استانتون، بازیگر نقش هرمیون و آلستر استات، بازیگر نقش رون. قبل از نمایش، از هواداران خواسته شد که در میدان لستر جمع نشوند زیرا این رویداد فقط دعوتی بود.",
+      "source": "Variety",
+      "source_datetime_fa": "۲۵ آذر • ۲۰:۲۹",
+      "source_date_raw": "2026-12-16T16:59:43+00:00",
+      "category": "هوش مصنوعی مولد",
+      "tags": [
+        "امنیت سایبری",
+        "سینما",
+        "سرمایه‌گذاری"
+      ],
+      "link": "https://variety.com/2026/tv/global/harry-potter-premiere-trans-rights-protestors-jk-rowling-1236973737/"
+    },
     {
       "hash": "9f7af4b17f01b410",
       "webpage_persian_date": "۲۶ آذر ۱۴۰۵",
@@ -1511,301 +1795,6 @@
         "نتفلیکس"
       ],
       "link": "https://variety.com/2026/film/box-office/dunesday-fans-theaters-avengers-doomsday-dune-3-1236974476/"
-    },
-    {
-      "hash": "c44461dd0b9511ef",
-      "webpage_persian_date": "۲۶ آذر ۱۴۰۵",
-      "webpage_gregorian_date": "۱۷ December ۲۰۲۶",
-      "webpage_publish_time": "۱۸:۵۰",
-      "topic": "فناوری و هوش مصنوعی",
-      "title": "Orange Collective کتاب بازی جدیدی برای سرمایه گذاری خطرپذیر بومی هوش مصنوعی دارد",
-      "summary": "این شرکت با تمرکز بر تلاش پیشگیرانه، تحقیقات مستمر مبتنی بر هوش مصنوعی و سرمایه گذاری های اولیه، اکنون یک صندوق جدید 56 میلیون دلاری جمع آوری کرده است. با وجود تمام تمرکز بر دیجیتالی شدن و تغییرات مخرب، سرمایه گذاری خطرپذیر هنوز یک تجارت دستی است. جلسات موسسان هنوز حضوری اتفاق می‌افتد، معاملات از طریق روابط انجام می‌شود، و شبکه‌سازی عمدتاً به روش قدیمی اتفاق می‌افتد. اما با نزدیک شدن موج جزر و مدی هوش مصنوعی، یک شرکت برنامه‌ای دارد تا با چیزی خودکارتر، روند معامله قدیمی را مختل کند. Orange Collective رویکرد جدیدی دارد که بر تلاش پیشگیرانه، تحقیقات مستمر مبتنی بر هوش مصنوعی و سرمایه گذاری های اولیه تعیین کننده تمرکز دارد. روز چهارشنبه، این شرکت یک صندوق جدید 56 میلیون دلاری را اعلام کرد که توسط شرکت Blue Opal Capital پشتیبانی می شود. شرکای محدود این شرکت شامل 150 آلوم Y Combinator از جمله جاش کوشنر، آدام دی آنجلو و کریس فارمر از SignalFire است. صندوق جدید در چهار شرکت از هر دسته Y combinator سرمایه گذاری خواهد کرد و هر کدام چک های 1 تا 2 میلیون دلاری می نویسد - دامنه محدودی در مقایسه با بسیاری از شرکت های VC. اما این محدوده محدود به شرکا اجازه می‌دهد تا با استفاده از ابزارهای هوش مصنوعی برای انجام تحقیقات عمیق و مستمر که داده‌ها را بر تماس‌های حضوری اولویت می‌دهد، رویکردی کاملاً متفاوت را پیشگام کنند. شریک عمومی دیو ین می گوید: «شکل سرمایه گذاری در حال تغییر است، درست مانند هر صنعتی که بنیانگذاران در آن ایجاد می کنند. \"ما فکر می کنیم آینده اینجاست. و ما در قلب خود سازنده هستیم، بنابراین ما عاشق انجام آن هستیم.\" در قلب این سیستم ابزاری به نام Portal قرار دارد که تحقیقات مستمری را بر روی هر شرکتی که از Y Combinator خارج می شود انجام",
-      "source": "TechCrunch Main",
-      "source_datetime_fa": "۲۵ آذر • ۱۸:۴۵",
-      "source_date_raw": "2026-12-16T15:15:05+00:00",
-      "category": "هوش مصنوعی مولد",
-      "tags": [
-        "هوش مصنوعی",
-        "عامل‌های هوشمند",
-        "سرمایه‌گذاری"
-      ],
-      "link": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/"
-    },
-    {
-      "hash": "16c44165c218ab17",
-      "webpage_persian_date": "۲۶ آذر ۱۴۰۵",
-      "webpage_gregorian_date": "۱۷ December ۲۰۲۶",
-      "webpage_publish_time": "۱۸:۵۰",
-      "topic": "فناوری و هوش مصنوعی",
-      "title": "چین می گوید دونالد ترامپ و شی جین پینگ توافق کردند که در زمینه چیپ ها \"همکاری\" داشته باشند",
-      "summary": "به گزارش رسانه های دولتی چین، علیرغم تلاش های آمریکا برای تشدید کنترل بر صادرات تراشه ها به چین در پی رسوایی انویدیا، شی جین پینگ و دونالد ترامپ پس از دیدار در اجلاس سران گروه 20 در میامی توافق کردند که در زمینه نیمه هادی ها همکاری کنند. به گزارش خبرگزاری شینهوا، ترامپ در یک شام خصوصی با شی در روز سه‌شنبه در پایان نشست سران گروه 20، پیشنهاد صادرات تراشه‌های بیشتری به چین را داد. این چهارمین دیدار در سال جاری بین رهبران ایالات متحده و چین بود که یک دوره دیپلماسی غیرمعمول را در اختیار داشت. شین هوا گفت: «هر دو طرف توافق کردند که در زمینه تراشه‌ها برای دستیابی به منافع متقابل و نتایج برد-برد همکاری کنند. مقاله کامل را بخوانید نظرات تنظیمات متن متن داستان اندازه کوچک استاندارد پهنای بزرگ * پیوندهای استاندارد عریض استاندارد نارنجی * فقط مشترکین بیشتر بدانید خی جینپینگ و دونالد ترامپ پس از دیدار در اجلاس G20 در میامی، با وجود تلاش های ایالات متحده برای تشدید کنترل های چین بر صادرات تراشه های N، و دونالد ترامپ توافق کرده اند پس از دیدار در نشست G20 در میامی، در زمینه نیمه هادی ها همکاری کنند. بازخوانی ایالات متحده از این نشست هنوز منتشر نشده است. پیشنهاد گزارش شده از سوی ترامپ در حالی مطرح می‌شود که کنگره بر تلاش‌های چین برای دسترسی غیرقانونی به تراشه‌های پیشرفته انویدیا نظارت بیشتری کرده است. جنسن هوانگ، یکی از بنیانگذاران انویدیا، این ماه توسط قانونگذاران به دلیل دخالت او با آلیس هوانگ، یک جاسوس مظنون چینی و مدیر سابق Megaspeed، یک شرکت سنگاپور که ظاهراً تراشه هایی را برای استفاده توسط مشتریان در چین خریداری کرده بود، مورد انتقاد قرار گرفت. قبل از شام، ترامپ گفته بود که رهبران درباره «نرده‌های محافظ هوش مصنوعی» صحبت خواهند کرد. بازخوانی چینی جلسه هیچ اشاره ای",
-      "source": "Ars Technica",
-      "source_datetime_fa": "۲۵ آذر • ۱۸:۴۴",
-      "source_date_raw": "2026-12-16T15:14:56+00:00",
-      "category": "هوش مصنوعی مولد",
-      "tags": [
-        "هوش مصنوعی",
-        "Nvidia",
-        "تراشه",
-        "روابط بین‌الملل"
-      ],
-      "link": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/"
-    },
-    {
-      "hash": "2daade15d4e33992",
-      "webpage_persian_date": "۲۶ آذر ۱۴۰۵",
-      "webpage_gregorian_date": "۱۷ December ۲۰۲۶",
-      "webpage_publish_time": "۱۸:۵۰",
-      "topic": "مدیا و هنر",
-      "title": "«لینکلن وکیل» تاریخ انتشار فصل پنجم و آخر را در نتفلیکس تعیین می کند",
-      "summary": "The Lincoln Lawyer تاریخ پخش فصل 5 را در نتفلیکس تعیین کرده است. فصل پنجم این سریال درام، که آخرین سریال نیز خواهد بود، قرار است در 11 فوریه 2027 پخش شود. فصل 5 شامل 10 قسمت است و بر اساس کتاب میکی هالر Resurrection Walk اثر نویسنده مایکل کانلی است. [ ] در خلاصه فصل 5 آمده است: داستان های مرتبط Antarctica Romance Shiver، با بازی اولیویا دی جونگ و خاویر ساموئل، اولین نگاه ها را از نتفلیکس «امیلی در پاریس» در تریلر فصل 6: امیلی با گابریل در یونان متحد می شود و شغلش را در سریال Shows the Final Episterso رها می کند. هرگز نمی دانستم وجود دارد، امی (کوبی اسمالدرز) با درخواست کمک به آزادی زنی که به ناحق محکوم شده است، نزد او می آید. در فصلی که با پیوندهای خونی و اسرار مدفون تعریف می‌شود، میکی یک دادخواست طاقت‌فرسا برای براندازی محکومیت قتل شش ساله انجام می‌دهد، اما هر چه عمیق‌تر کند، نیروهایی که علیه او قرار گرفته‌اند بدتر می‌شوند. در همین حال، خطرات برای تیم مورد اعتماد او افزایش می‌یابد، زیرا لورنا (بکی نیوتن)، ایزی (جز رایکول) و سیسکو (آنگوس سامپسون) برای مقابله با چالش‌های برجسته خود قدم برمی‌دارند. میکی که به تازگی خود را از یک محکومیت نادرست در فصل 4 نجات داده است، اکنون مصمم است که یک اشتباه بزرگ در عدالت را اصلاح کند. اما در حالی که او شبکه خطرناکی از فساد و دروغ را باز می کند، باید با میراث از هم پاشیده خانواده اش دست و پنجه نرم کند - هم خانواده انتخابی اش و هم خانواده ای که هرگز نمی دانست که دارد. دیگر بازیگران این فیلم عبارتند از: کریس دیامانتوپولوس، کوربین برنسن، دایان گوئررو، ایکر گارسیا، پتی گوگنهایم، ریچارد کابرال، استیو هوی، ترزا ماریا، نیو کمپبل، کریستا وارنر، آنجلیکا ماریا، جیجی زومبادو، امی آکوینو، آنجلا",
-      "source": "Variety",
-      "source_datetime_fa": "۲۵ آذر • ۱۸:۴۵",
-      "source_date_raw": "2026-12-16T15:15:42+00:00",
-      "category": "هوش مصنوعی مولد",
-      "tags": [
-        "سینما",
-        "نتفلیکس"
-      ],
-      "link": "https://variety.com/2026/tv/news/lincoln-lawyer-final-season-5-release-date-netflix-1236976547/"
-    },
-    {
-      "hash": "567f48f2d6317a56",
-      "webpage_persian_date": "۲۶ آذر ۱۴۰۵",
-      "webpage_gregorian_date": "۱۷ December ۲۰۲۶",
-      "webpage_publish_time": "۱۸:۵۰",
-      "topic": "مدیا و هنر",
-      "title": "«Dunesday» Frenzy: «Avengers: Doomsday» و «Dune 3» طرفدارانی دارد که برای ویژگی‌های مضاعف به کراس کانتری پرواز می‌کنند زیرا ترس از اسپویل‌ها تقاضا را بالا می‌برد",
-      "summary": "روز جمعه، جاش سانچز 25 ساله نیویورکی برای اکران فیلم \"Dune: Part Three\" در ساعت 6 صبح در میدان AMC لینکلن، که بزرگترین صفحه نمایش Imax در کشور را در خود جای داده است، روشن و صبح زود بیدار می شود. پس از خداحافظی با کرم‌های شنی و ادویه‌های موجود در آراکیس، او به خانه می‌رود تا چمدانش را قبل از رفتن به [] بردارد. سانچز می‌گوید: تنها بلیت‌هایی که در Imax 70mm می‌توانستم بگیرم و در ردیف اول نبودند، ساعت 6 صبح بود. «پس اتفاقاً برای کریسمس به خانه پرواز می‌کردم. من همیشه با خواهر کوچکم، مامان و بابام برای دیدن نسخه های بزرگ مارول رفته ام، بنابراین تصمیم گرفتیم برای آن روز بلیط تهیه کنیم. روز طولانی خواهد بود، اما قطعا ارزشش را دارد. داستان‌های مرتبط رازهای نتفلیکس، نویسنده اندونزیایی راوی بهروانی را پس از هشت سال فاصله، وارد قلمروی هیجان‌انگیز می‌کند، کال پن به جی.ای. بایونا، گونیت مونگا کاپور به عنوان تهیه‌کننده اجرایی اسکار هوپفول کوتاه The Dragon Letter (اختصاصی) سانچز یکی از طرفداران بسیاری از فیلم‌هایی است که دیوانگی «Duneday» را می‌پذیرند، نام مستعار دوبار صدور دو فیلم از بزرگترین فیلم‌های سال، که هر دو در 18 دسامبر اکران می‌شوند. AMC Theatres، بزرگترین زنجیره زنجیره ای جهان، گزارش داده است که نزدیک به 250,000 تماشاگر سینما برای هر دو فیلم در آخر هفته افتتاحیه بلیت خریداری کرده اند - و این فقط در یک مدار است. این در حال شکل گیری است که بزرگترین آخر هفته جمعی در تاریخ باکس آفیس باشد. این ترکیب انرژی متفاوتی نسبت به باربنهایمر دارد: کمتر به متمایل شدن به اضداد است - جذب انرژی و بیشتر تلاشی دیوانه وار برای جلوگیری از خرابکاری برای پایان قوس تیموتی شالامه به عنوان فرمانروای مسیحایی تبدیل شده به تراژیک پل آتریدس - و همچنین دیدار مجدد هراسان زمینی که مدت ها در انتظار",
-      "source": "Variety",
-      "source_datetime_fa": "۲۵ آذر • ۱۸:۴۵",
-      "source_date_raw": "2026-12-16T15:15:00+00:00",
-      "category": "هوش مصنوعی مولد",
-      "tags": [
-        "سینما",
-        "نتفلیکس"
-      ],
-      "link": "https://variety.com/2026/film/box-office/dunesday-fans-theaters-avengers-doomsday-dune-3-1236974476/"
-    },
-    {
-      "hash": "35e2499235f4bcf4",
-      "webpage_persian_date": "۲۶ آذر ۱۴۰۵",
-      "webpage_gregorian_date": "۱۷ December ۲۰۲۶",
-      "webpage_publish_time": "۱۸:۵۰",
-      "topic": "مدیا و هنر",
-      "title": "پاسخ Doechii و TDE به شکایت 10 میلیون دلاری Gotye در مورد \"Somebody that I used to Know\" نمونه استفاده شده در \"Anxiety\"",
-      "summary": "دوچی و لیبل او، Top Dawg Entertainment، به شکایت 10 میلیون دلاری گوتی، خواننده و ترانه‌سرا، پاسخ داده‌اند که هفته گذشته در رابطه با حق نسخه‌برداری مطرح شد و در آن او ادعا می‌کند که یک دلار هم برای خواننده رپ که در سال 2011 از آهنگ‌های آهنگش به نام «Somebody That I Used to Know» در فیلم «A» نامیده می‌شود، دریافت نکرده است. شکایت از Doechii، TDE و توزیع کننده آن، یونیورسال [ ] نام می برد. کاپیتول تنها مسئول پرداخت های لازم به گوتی برای صدور مجوز نمونه بود. تنها پس از خواندن شکایت، TDE و Doechii متوجه شدند که کاپیتول در انجام این پرداخت‌ها کوتاهی کرده است. TDE و Doechii از همه طرف‌ها می‌خواهند که موضوع را به سرعت حل کنند.» داستان‌های مرتبط در داخل حماسه باشکوه امپراتور شعله‌های نتفلیکس، جایی که زنان در نبرد برای قدرت از سنت‌ها سرپیچی می‌کنند کال پن به J.A. می‌پیوندد. Bayona، Guneet Monga Kapoor به عنوان تهیه‌کننده اجرایی Oscar Hopeful Short The Dragon Letter (اختصاصی) در پاسخ، یکی از نمایندگان کنگره نوشت: «ما برای Gotye، Doechii و TDE احترام زیادی قائل هستیم و متعهد به دستیابی به یک راه حل دوستانه برای این موضوع هستیم. برخلاف برخی اظهارات عمومی، کاپیتول در حال همکاری با طرف های مربوطه برای رعایت شرایط ترخیص توافق شده است. منابع به Variety می گویند که قلب موضوع در این واقعیت نهفته است که شرایط مالی برای استفاده از نمونه تا زمان انتشار آهنگ قفل نشده بود، اگرچه توافق حداقل تا حدی انجام شده بود - یک وضعیت رایج در مذاکرات نمونه گیری. به طور معمول، زمانی که چنین شرایطی مورد اختلاف باشد، تا زمانی که مشکلات حل نشود، هیچ پرداختی انجام نمی شود.",
-      "source": "Variety",
-      "source_datetime_fa": "۲۵ آذر • ۱۸:۴۴",
-      "source_date_raw": "2026-12-16T15:14:11+00:00",
-      "category": "هوش مصنوعی مولد",
-      "tags": [
-        "عامل‌های هوشمند",
-        "سینما",
-        "موسیقی",
-        "نتفلیکس"
-      ],
-      "link": "https://variety.com/2026/music/news/doechii-tde-respond-gotys-10-million-lawsuit-1236976554/"
-    },
-    {
-      "hash": "7639c77891b488b9",
-      "webpage_persian_date": "۲۶ آذر ۱۴۰۵",
-      "webpage_gregorian_date": "۱۷ December ۲۰۲۶",
-      "webpage_publish_time": "۱۸:۴۰",
-      "topic": "فناوری و هوش مصنوعی",
-      "title": "بازسازی The Legend of Zelda: Ocarina of Time 10 درصد تخفیف دارد",
-      "summary": "بازسازی The Ocarina of Time توسط نینتندو عالی است و احتمالاً پس از Grand Theft Auto VI یکی از محبوب‌ترین بازی‌های ویدیویی برای هدیه دادن در ایام تعطیلات خواهد بود. اگر هنوز آن را نخریده‌اید چون منتظر تخفیف بودید، خب، تخفیف کوچکی در آمازون وجود دارد که با قیمت مخصوص اعضای کاستکو برای نسخه فیزیکی برابر است. قیمت اولیه آن 69.99 دلار بود، اما اکنون به طور انحصاری برای اعضای پرایم و برای مدت محدودی به 62.99 دلار کاهش یافته است. نسخه دیجیتال همچنان با قیمت 54.99 دلار در دسترس است که شامل تخفیف 5 دلاری می‌شود که از قبل از بلک فرایدی در دسترس بوده است. The Legend of Zelda: Ocarina of Time محل خرید: 69 دلار 63 دلار در آمازون (نسخه فیزیکی) 59.99 دلار 54.99 دلار در آمازون (نسخه دیجیتال) 69 دلار 62.99 دلار در Costco (نسخه فیزیکی) Ocarina of Time برای نینتندو سوییچ 2 بازآفرینی وفادارانه بازی محبوب نینتندو 64 در سال 1998 است که دارای گرافیک مدرن‌شده و بهبودهای مربوط به کیفیت زندگی در طرح کنترل است. به‌علاوه، صداگذاری را به برخی از کات‌سین‌ها اضافه می‌کند و مکانیک بازی را شامل می‌شود که به شما می‌گوید چقدر در بازی هستید. کسانی که می‌خواهند برای جمع‌آوری آیتم‌های Skulltula بازی کمک کنند، باید Zelda Notes را که در اپلیکیشن موبایل نینتندو سوییچ موجود است، امتحان کنند. بررسی ما از بازسازی Ocarina of Time را بخوانید. دیگر معاملات بزرگ مورد تایید Verge، Bungie’s Marathon اخیراً به‌روزرسانی بزرگی به نام Symbiosis را راه‌اندازی کرده است که در میان چیزهای دیگر، حالت بازیکن در مقابل دشمن (PvE) را اضافه می‌کند. شوتر استخراج اول شخص صرفاً به عنوان یک تجربه PvPvE راه اندازی شد و با ترکیب بازیکنان واقعی برای حفظ تنش بالا. همه این تنش را دوست ندارند، و به روز رسانی چیزی کمی دشوارتر را اضافه می کند. اگر می‌خواهید",
-      "source": "The Verge",
-      "source_datetime_fa": "۲۵ آذر • ۱۸:۳۹",
-      "source_date_raw": "2026-12-16T15:09:30+00:00",
-      "category": "هوش مصنوعی مولد",
-      "tags": [
-        "فناوری",
-        "نوآوری"
-      ],
-      "link": "https://www.theverge.com/gadgets/1057419/ocarina-of-time-switch-2-marathon-gift-ideas-deal-sale"
-    },
-    {
-      "hash": "aaec9c4ddb1a72fd",
-      "webpage_persian_date": "۲۶ آذر ۱۴۰۵",
-      "webpage_gregorian_date": "۱۷ December ۲۰۲۶",
-      "webpage_publish_time": "۱۸:۴۰",
-      "topic": "فناوری و هوش مصنوعی",
-      "title": "پیشنهاد پلیس برای جریمه ۵۰ میلیونی رانندگی در حالت غیرعادی/ سه خط قرمز جدید در موضوع موتورسواری بانوان مطرح شد",
-      "summary": "پلیس راهور در پیشنهادی به دولت، جریمه ۵۰ میلیون تومانی، توقیف یک‌ماهه‌ی خودرو و ضبط ۶ ماهه‌ی گواهینامه را برای رانندگی غیرعادی مطرح کرد. بوکمارک اشتراک پلیس راهور در پیشنهادی به دولت، جریمه ۵۰ میلیون تومانی، توقیف یک‌ماهه‌ی خودرو و ضبط ۶ ماهه‌ی گواهینامه را برای رانندگی غیرعادی مطرح کرد. رئیس پلیس راهور فراجا از ارائه پیشنهاد تشدید برخورد با رانندگی در حالت غیرعادی به دولت خبر داد. جریمه ۵۰ میلیون تومانی، توقیف یک‌ ماهه خودرو و ضبط ۶ ماهه گواهینامه از موارد این پیشنهاد است. سیدتیمور حسینی، رئیس پلیس راهور فراجا، در گفت‌وگو با خبرگزاری دانشجو، در پاسخ به پرسشی درباره افزایش جرایم رانندگی گفت پیشنهاد پلیس از طریق وزارت دادگستری به دولت ارسال شده و مهم‌ترین بخش آن، رانندگی در حالت غیرطبیعی است. به گفته او، در صورت تشخیص این وضعیت با تجهیزات پلیس، در پیشنهاد ارائه‌شده علاوه بر جریمه، توقیف خودرو و ضبط گواهینامه، معرفی راننده به مرجع قضایی برای رسیدگی و اعمال مجازات‌های بیشتر نیز پیش‌بینی شده است. رئیس پلیس راهور همچنین دست‌کاری و مخدوش‌کردن پلاک را جرم دانست و گفت این اقدام با جریمه و توقیف خودرو همراه است. او افزود سامانه‌های جاده‌ای پلیس با قابلیت‌های نرم‌افزاری جدید می‌توانند پلاک‌های دست‌کاری‌شده، پوشانده‌شده یا جعلی را تشخیص دهند و این قابلیت اکنون در «سامانه سرعت بحرانی» به کار گرفته می‌شود. رئیس پلیس راهور در نشست خبری، درباره ضوابط موتورسواری زنان گفت: «ما باید بپذیریم که به لحاظ فیزیولوژیک، به لحاظ خلقت و همه آنچه در خلقت و وجود بانوان ایجاد شده، رانندگی با یک وسیله پرخطر مثل موتورسیکلت برای خانم‌ها ریسک بالاتری دارد؛ به لحاظ سوانح و اتفاقاتی که می‌تواند بیفتد. ما بر اساس تدبیری که سردار رادان ابلاغ کرده‌اند، باید همه تمهیدات را برای کاهش سوانح به کار ببندیم. یکی از این تمهیدات، محدودیت در قدرت موتور است. نکته بعدی، الزامات و تجهیزاتی است که",
-      "source": "Zoomit",
-      "source_datetime_fa": "۲۵ آذر • ۱۸:۲۰",
-      "source_date_raw": "2026-12-16T14:50:00+00:00",
-      "category": "موسیقی و هنر",
-      "tags": [
-        "فناوری",
-        "نوآوری"
-      ],
-      "link": "https://www.zoomit.ir/iran-news/473283-iran-traffic-police-abnormal-driving-fine-proposal/"
-    },
-    {
-      "hash": "e61dc688d0f7d72c",
-      "webpage_persian_date": "۲۶ آذر ۱۴۰۵",
-      "webpage_gregorian_date": "۱۷ December ۲۰۲۶",
-      "webpage_publish_time": "۱۸:۴۰",
-      "topic": "فناوری و هوش مصنوعی",
-      "title": "پیرمرد ۹۸ ساله ۲۵ بار شنا سوئدی زد و رکورد گینس را به نام خودش ثبت کرد",
-      "summary": "مرد ۹۸ ساله‌ی بریتانیایی با انجام ۲۵ حرکت شنا سوئدی متوالی نام خود را در کتاب رکوردهای گینس ثبت کرد. بوکمارک اشتراک منبع: GWR/PA مرد ۹۸ ساله‌ی بریتانیایی با انجام ۲۵ حرکت شنا سوئدی متوالی نام خود را در کتاب رکوردهای گینس ثبت کرد. مردی ۹۸ ساله اهل بریتانیا با انجام ۲۵ حرکت شنا سوئدی متوالی، نام خود را در کتاب رکوردهای جهانی گینس ثبت کرد. نکته‌ی جالب اینکه او پس از ثبت رکورد گفت انجام این تعداد حرکت برایش آسان بوده است. بیل کوبر ، مهندس بازنشسته‌ی ساکن سافک انگلستان، در سن ۹۸ سال و ۱۶۵ روزگی، عنوان مسن‌ترین مرد جهان را که موفق به انجام ۲۵ حرکت شنا سوئدی متوالی شده است، به‌دست آورد . حاضران هنگام ثبت رکورد چنان بلند او را تشویق می‌کردند که کوبر به‌سختی صدای شمارش حرکات را می‌شنید. کوبر پس از ثبت رکورد گفت: «شاید کمی خودستایانه به‌نظر برسد، اما برایم آسان بود. سخت‌ترین بخش، پنج حرکت آخر بود.» او همچنین با اشاره به اینکه نخستین دارنده‌ی این عنوان در گینس محسوب می‌شود، گفت: «من رکوردی را نشکستم؛ رکوردی به ثبت رساندم.» کوبر به‌شوخی از احتمال شکستن رکورد خودش در ۹۹ سالگی نیز سخن گفت. مسئولان گینس پس از انتشار گزارشی در بی‌بی‌سی درباره‌ی برنامه‌ی ورزشی کوبر، با او تماس گرفتند. برنامه‌ی روزانه‌ی این مرد سالمند شامل ۲۰ حرکت شنا سوئدی و پیاده‌روی‌های مکرر تا مرکز شهر است. کوبر در سال ۱۹۲۸ در شرق لندن متولد شد. او هنگام آغاز جنگ جهانی دوم تنها ۱۱ سال داشت و برای در امان ماندن از خطرات جنگ به منطقه‌ی کاتسولدز منتقل شد. کوبر در ۱۴ سالگی مدرسه را ترک کرد و در کارخانه‌ای مشغول به کار شد. او پس از جنگ، دو سال خدمت سربازی را پشت‌سر گذاشت و سپس به‌عنوان مهندس در حوزه‌ی ماشین‌آلات ساخت چرخ‌دنده‌های دقیق فعالیت کرد. این مرد بریتانیایی از اواخر",
-      "source": "Zoomit",
-      "source_datetime_fa": "۲۵ آذر • ۱۸:۱۹",
-      "source_date_raw": "2026-12-16T14:49:37+00:00",
-      "category": "موسیقی و هنر",
-      "tags": [
-        "فناوری",
-        "نوآوری"
-      ],
-      "link": "https://www.zoomit.ir/zoomplus/473294-98-year-old-man-push-ups-guinness-world-record/"
-    },
-    {
-      "hash": "641653a167cf705d",
-      "webpage_persian_date": "۲۶ آذر ۱۴۰۵",
-      "webpage_gregorian_date": "۱۷ December ۲۰۲۶",
-      "webpage_publish_time": "۱۸:۴۰",
-      "topic": "فناوری و هوش مصنوعی",
-      "title": "بهترین و بدترین ایالت های آمریکا برای زندگی",
-      "summary": "پارک سیتی، یوتا. Sean Pavone/Getty Images US News World Report رتبه تمام 50 ایالت ایالات متحده را بر اساس کیفیت زندگی تعیین کرد. ایالت‌ها در هشت دسته از جمله آموزش، مراقبت‌های بهداشتی و اقتصاد رتبه‌بندی شدند. بهترین ایالت‌ها در چندین دسته رتبه خوبی دارند، نه اینکه فقط در چند دسته رتبه استثنایی داشته باشند. هر ایالتی چیزی برای ارائه دارد، اما به نظر می‌رسد که برخی از آنها واقعاً همه چیز را دارند. US News World Report هر ساله فهرستی از بهترین ایالت‌ها برای زندگی منتشر می‌کند. در آخرین گزارش خود که در ماه جولای منتشر شد، هر ایالت را بر اساس 71 معیار در هشت دسته ارزیابی کرد: آموزش، مراقبت های بهداشتی، اقتصاد، زیرساخت ها، فرصت ها، ثبات مالی، محیط طبیعی، و جرایم و اصلاحات. بر اساس نظرسنجی از هزاران آمریکایی که از آنها پرسیده شد که به چه چیزی بیشتر اهمیت می دهند، وزن بندی این دسته بندی ها متفاوت است. ایوان کومن، سردبیر ارشد داده در US News World Report، به Business Insider گفت که از آنجایی که دسته‌ها به طور مساوی وزن‌بندی نمی‌شوند، ایالتی که در یک دسته برتری دارد، رتبه کلی بالا را تضمین نمی‌کند – و در برخی موارد، موفقیت در یک دسته می‌تواند منجر به فروپاشی دسته دیگر شود. به عنوان مثال، تگزاس علیرغم اینکه رتبه اول را در اقتصاد کسب کرده است، خارج از 25 کشور برتر قرار گرفت. کومن گفت: «طرز ساختاربندی شاخص خود، منعکس کننده برخی از این مبادلات بین دسته‌ها است. \"تگزاس خیر است. رتبه 1 در اقتصاد — بخش بزرگی از این اقتصاد به تولید نفت و گاز وابسته است. اما از سوی دیگر، تگزاس در رده‌بندی محیط زیست طبیعی در رتبه 46 قرار دارد. و دسته محیط زیست طبیعی ما از معیارهایی تشکیل شده است که مربوط به کیفیت هوا و آب و آلودگی هستند.» چندین ایالت",
-      "source": "Business Insider",
-      "source_datetime_fa": "۲۵ آذر • ۱۷:۴۹",
-      "source_date_raw": "2026-12-16T14:19:01+00:00",
-      "category": "هوش مصنوعی مولد",
-      "tags": [
-        "فناوری",
-        "نوآوری"
-      ],
-      "link": "https://www.businessinsider.com/best-us-states-to-live-in-ranked-2026"
-    },
-    {
-      "hash": "e7135770be4debff",
-      "webpage_persian_date": "۲۶ آذر ۱۴۰۵",
-      "webpage_gregorian_date": "۱۷ December ۲۰۲۶",
-      "webpage_publish_time": "۱۸:۴۰",
-      "topic": "فناوری و هوش مصنوعی",
-      "title": "هم‌اکنون آخرین مدل هدفون‌های WH-1000XM4C سونی با 41% تخفیف عرضه می‌شود",
-      "summary": "ممکن است از پیوندهای موجود در این صفحه کمیسیون دریافت کنیم. قیمت قرارداد و در دسترس بودن ممکن است پس از زمان انتشار تغییر کند. جدیدترین نسل دوم هدفون WH-1000XM4C سونی به 178 دلار در آمازون کاهش یافته است که بیش از 120 دلار صرفه جویی و کمترین قیمتی است که برای این جفت گوش دیده ام. حتی بهتر از آن، تخمین زده می‌شود که سفارش‌هایی که امروز ثبت شوند، قبل از کریسمس به دست مشتری برسند؛ بنابراین این هدفون‌ها هدیه‌ای نسبتاً خوب در لحظات آخر برای کسی هستند که زیاد سفر می‌کند، در محیط پر سر و صدا کار می‌کند یا صرفاً از یک جفت هدفون راحت برای استفاده روزمره لذت می‌برد. هدفون نسل دوم WH-1000XM4C سونی ۱۷۸ دلار در آمازون ۲۹۹.۹۹ دلار ۱۲۱.۹۹ دلار صرفه‌جویی استفاده از تخفیف استفاده از تخفیف ۱۷۸ دلار در آمازون ۲۹۹.۹۹ دلار ۱۲۱.۹۹ دلار صرفه‌جویی هر کسی که با XM4 اصلی آشنا باشد، طراحی آن را اطمینان‌بخش خواهد یافت. فریم سبک وزن برای بسته‌بندی راحت‌تر تاشو است، گوشی‌ها قابلیت چرخش دارند و پد نرم زیادی در امتداد هدبند و بالشتک‌ها وجود دارد که آنها را به همراهانی راحت برای پروازهای طولانی و روزهای کامل پشت میز تبدیل می‌کند. نویز کنسلینگ همچنان بزرگترین ویژگی این هدفون است و حتی با وجود مدل‌های جدیدتر سونی در بازار، همچنان چشمگیر است. برای کسب اطلاعات بیشتر در این مورد، بررسی عالی PCMag در مورد XM4C را بخوانید. کیفیت صدای آن غنی و پرمایه است، اما به اندازه مدل جدیدتر XM6 شفاف و ظریف نیست. با این حال، از طریق برنامه Sound Connect سونی که شامل یک اکولایزر 10 بانده، حالت‌های قابل تنظیم کنترل نویز و کنترل‌های قابل شخصی‌سازی است، تا حدودی می‌توانید کیفیت صدا را کنترل کنید. قابلیت اتصال نیز به همین شکل به خوبی پوشش داده شده است و شامل بلوتوث 6.0، جفت‌سازی چند‌نقطه‌ای برای دو",
-      "source": "Lifehacker",
-      "source_datetime_fa": "۲۵ آذر • ۱۸:۳۰",
-      "source_date_raw": "2026-12-16T15:00:44+00:00",
-      "category": "هوش مصنوعی مولد",
-      "tags": [
-        "Google",
-        "Apple"
-      ],
-      "link": "https://lifehacker.com/tech/sony-xm4c-headphone-deal-december-2026?utm_medium=RSS"
-    },
-    {
-      "hash": "d92157d48f86529d",
-      "webpage_persian_date": "۲۶ آذر ۱۴۰۵",
-      "webpage_gregorian_date": "۱۷ December ۲۰۲۶",
-      "webpage_publish_time": "۱۸:۴۰",
-      "topic": "مدیا و هنر",
-      "title": "Popcaan's & Chronixx's Returns، Bad Bunny's Super Bowl Halftime Show و Masicka's Barclays Blowout: 15 لحظه موسیقی کارائیب که سال 2026 را تعریف کرد",
-      "summary": "سال 2026 با ریتم‌های اجتناب‌ناپذیر، دعاوی حقوقی سرنوشت‌ساز و بازگشت‌های مورد انتظار به صحنه، سالی بسیار مهم برای موسیقی کارائیب بوده است. بد بانی سال را با یک پیروزی تاریخی در مراسم گرمی برای کسب جایزه آلبوم سال با آلبوم Debí Tirar Más Fotos که در صدر جدول Billboard 200 قرار گرفت، آغاز کرد و این پیروزی را با یک دور افتخار که به همان اندازه در مسیر حرفه‌ای‌اش تعیین‌کننده بود، در اجرای نیمه‌وقت سوپر‌بول LX یک هفته بعد جشن گرفت. قصیده بنیتو برای پورتوریکو اولین آلبوم اسپانیایی زبان بود که برنده آلبوم سال شد و اولین آلبوم LP بود که برنده جایزه برتر گرمی و گرمی لاتین شد. در همان مراسم گرمی، کزنمدی، نوازنده مستقل رگی، برنده بهترین آلبوم رگی برای Blxxd Fyah شد، یک پروژه شدید پان آفریقایی که همچنین جایزه تاثیر رگی را در جوایز موسیقی کارائیب در ماه سپتامبر به ارمغان آورد. مانند Bad Bunny، Keznamdi پیروزی خود را با مجموعه‌ای از برنامه‌های زنده جشن گرفت، اگرچه توقف‌های او شامل شهرهای ایالات متحده بود. با صحبت از جوایز موسیقی کارائیب، مراسم گسترده چهارمین سال خود را با آوردن این جشن به آکادمی ملی هنرهای نمایشی ترینیداد در پایان تابستان (19 سپتامبر) جشن گرفت. این برنامه با مجری مشترک ماجاه هایپ و نایلا بلکمن، ادای احترامی به کالیپسو رز، پاترا، شاین و آلن کاوه داشت. من یک پخش زنده فرش قرمز را در این رویداد میزبانی کردم، جایی که چندین استعداد برتر، از جمله بزرگترین برنده شب: لیدی لاوا (چهار) حضور داشتند. در رویداد سالانه R B/Hip-Hop Power Players Billboard (9 سپتامبر)، Skippa - رقص‌بازی که به DJ MAC CrashDummy کمک کرد تا WYFL یکی از ویروسی‌ترین بازی‌های سال باشد - برنده Caribbean Rising Star شد. Destin Conrad که امسال با سالن رقص و Roadrunner مملو از رگی به میراث جامائیکایی خود ادای احترام کرد، در همان",
-      "source": "Billboard",
-      "source_datetime_fa": "۲۵ آذر • ۱۸:۳۰",
-      "source_date_raw": "2026-12-16T15:00:00+00:00",
-      "category": "هوش مصنوعی مولد",
-      "tags": [
-        "هوش مصنوعی",
-        "موسیقی"
-      ],
-      "link": "https://www.billboard.com/lists/15-caribbean-music-moments-defined-2026-cardi-bad-bunny/"
-    },
-    {
-      "hash": "10e7923e95d4cd44",
-      "webpage_persian_date": "۲۶ آذر ۱۴۰۵",
-      "webpage_gregorian_date": "۱۷ December ۲۰۲۶",
-      "webpage_publish_time": "۱۸:۴۰",
-      "topic": "مدیا و هنر",
-      "title": "تمدید فصل 3 امتیازات «استیک» اپل تی‌وی",
-      "summary": "اوون ویلسون برای دور سوم گلف بازخواهد گشت. اپل تی وی استیک را برای فصل سوم تمدید کرد. فصل دوم این کمدی هنوز دو قسمت دارد و بعد از یک قسمت جدید امروز منتشر می شود. قسمت‌های جدید فصل 2 تا 30 دسامبر پخش می‌شوند. در قسمت جدید این هفته، پرایس عمیقاً در [ ] خود می‌کاود. اپیزود 207 پس از امتحان کردن آن در اوایل نمایش، شاهد بازگشت او به درمان بود، و ددلاین با ستاره اوون ویلسون درباره آن صحنه پایانی در فرش انتقام‌جویان: روز قیامت در دوشنبه صحبت کرد. ویلسون همچنین نقش موبیوس را در آخرین قسمت مارول بازی خواهد کرد. در ددلاین تماشا کنید مرتبط: موسیقی متن «استیک»: همه آهنگ‌هایی که در سریال گلف اپل تی‌وی خواهید شنید، فصل دوم، سانتیاگو «سانتی» ویلر (پیتر داگر) را تماشا کرده است که گلف حرفه‌ای را دنبال می‌کند و از بازی در کالج برای عقد قرارداد با آژانس و رقابت در لیگ‌های بزرگ چشم پوشی می‌کند. اما این پدیده جوان را به چالش می‌کشد، او متوجه می‌شود که وقتی استعداد و انتظارش به حداقل می‌رسد، همه چیز تغییر می‌کند. در حالی که سانتی به دنبال رویای خود می‌رود، پرایس کیهیل ویلسون متوجه می‌شود که هنوز چه چیزی ممکن است برای او وجود داشته باشد، و رقیب سابقش کلارک راس (تیموتی اولیفانت) از پرایس می‌خواهد که روی خودش شرط‌بندی کند و بازگشتی غیرمحتمل را به امید تبدیل شدن به مسن‌ترین گلف‌بازی که تا به حال در یک تورنمنت بزرگ، U.S. Open برنده شده است، آغاز می‌کند. راه بازگشت به حالت حرفه ای بسیار دشوارتر از آنچه او تصور می کرد ثابت می شود، اگرچه او مربی آماندا لیدکر (ریا سیهورن) را برای کمک به او استخدام کرده است. هرچه پرایس به گلفبازی که زمانی بود نزدیکتر شود، بیشتر مجبور می شود با این موضوع روبرو شود که چرا هرگز به",
-      "source": "Deadline",
-      "source_datetime_fa": "۲۵ آذر • ۱۸:۳۰",
-      "source_date_raw": "2026-12-16T15:00:00+00:00",
-      "category": "هوش مصنوعی مولد",
-      "tags": [
-        "Apple",
-        "موسیقی"
-      ],
-      "link": "https://deadline.com/2026/12/stick-renewed-season-3-apple-tv-owen-wilson-golf-comedy-1237251230/"
-    },
-    {
-      "hash": "80095944d32558ed",
-      "webpage_persian_date": "۲۶ آذر ۱۴۰۵",
-      "webpage_gregorian_date": "۱۷ December ۲۰۲۶",
-      "webpage_publish_time": "۱۸:۴۰",
-      "topic": "مدیا و هنر",
-      "title": "بازی شوتر اول‌شخص «Rivals» از Roblox در جام افتتاحیه ملل ورزش‌های الکترونیکی عربستان سعودی در سال 2027 شرکت خواهد کرد (اختصاصی)",
-      "summary": "بازی تیراندازی اول شخص Roblox، Rivals، از جمله عناوینی است که در مراسم افتتاحیه جام ملت‌های ورزشی سال آینده در ریاض، عربستان سعودی به عنوان بخشی از مشارکت استراتژیک بزرگ‌تر بین پلتفرم بازی و The Esports Foundation به نمایش گذاشته می‌شود. این اولین باری است که یک بازی Roblox در یک رقابت سازمان‌یافته جهانی ورزش‌های الکترونیکی مبتنی بر کشور اجرا می‌شود، با [ ] که قرار است در نوامبر ۲۰۲۷ پس از تاخیر در نوامبر سال جاری برگزار شود، اولین جام ملت‌های ورزشی به بازیکنانی از سراسر جهان اجازه می‌دهد تا برای کشورها و سرزمین‌های خود به جای باشگاه‌های بازی رقابت کنند. امسال، نزدیک به 200000 بازیکن در 210 مسابقه انتخابی منطقه‌ای با 123 کشور و منطقه به رقابت پرداختند و در فینال‌های 2027 برای بازی‌هایی از جمله Counter-Strike 2، League of Legends، EA Sports FC و حتی شطرنج آنلاین، جایگاه کسب کردند. برای جام ملت‌ها، بنیاد مستقر در عربستان سعودی 45 میلیون دلار شامل 20 میلیون دلار جایزه برای بازیکنان و مربیان، 5 میلیون دلار مشوق‌های باشگاهی و 20 میلیون دلار برای توسعه تیم ملی اختصاص داده است. از امروز (دسامبر) 16)، نتایج بازیکنان Rivals در جدول امتیازات ENC Rivals منطقه ای درون بازی Roblox برای احراز صلاحیت محاسبه می شود. بازیکنان همچنین می‌توانند از طریق مقدماتی آنلاین منطقه‌ای که در فوریه 2027 در 9 منطقه میزبانی می‌شوند، واجد شرایط شوند، با دو اسلات باقی‌مانده از طریق دعوت‌نامه منطقه میزبان و مقدماتی نهایی، فیلد 32 را تکمیل می‌کنند. بازیکنان برای شرکت در مسابقات الکترونیکی Robloxs Rivals باید حداقل 13 سال داشته باشند و افراد زیر 18 سال نیاز به رضایت والدین یا قیم قانونی دارند. Rivals که توسط Nosniy Games توسعه یافته است، در سال 2024 راه اندازی شد و از آن زمان تاکنون بیش از 19 میلیارد بازدیدکننده داشته است.",
-      "source": "Variety",
-      "source_datetime_fa": "۲۵ آذر • ۱۸:۳۰",
-      "source_date_raw": "2026-12-16T15:00:00+00:00",
-      "category": "هوش مصنوعی مولد",
-      "tags": [
-        "رسانه",
-        "هنر"
-      ],
-      "link": "https://variety.com/2026/gaming/news/roblox-rivals-esports-nations-cup-2027-1236975749/"
-    },
-    {
-      "hash": "fd967c6227ce957a",
-      "webpage_persian_date": "۲۶ آذر ۱۴۰۵",
-      "webpage_gregorian_date": "۱۷ December ۲۰۲۶",
-      "webpage_publish_time": "۱۸:۴۰",
-      "topic": "مدیا و هنر",
-      "title": "نقد «فریسکو کینگ»: کاریزما بی پایان ساموئل ال جکسون نمی تواند یک اسپین اف گیج کننده «تولس کینگ» را نجات دهد",
-      "summary": "تیلور شریدان، سازنده محبوب پارامونت+ (در حال حاضر)، با بهره‌گیری از هواداران سریال خود به رهبری سیلوستر استالونه، «Tulsa King»، فرنچایز خود را با «فریسکو کینگ»، یک اسپین‌آف تقریباً مشابه با مجموعه استالونه، گسترش داد. اما این بار ساموئل ال جکسون افسانه ای نقش اصلی را بر عهده می گیرد. درام جنایی راسل لی واشنگتن جونیور (جکسون) را دنبال می‌کند، یک سریال قدیمی [ ]. لی که عازم زادگاه محبوبش است، ابتدا در یک کادیلاک به رنگ قهوه‌ای روشن دیده می‌شود که کت و شلوار ابریشمی قهوه‌ای همرنگ آن را پوشیده است. او تا حد ممکن تیزهوش و قدیمی‌گرا است. با این حال، قسمت اول سریال، «زندگی لعنتی است. و اون جنده دندون داره»، بیشتر شبیه یک مقدمه است تا یک معرفی واقعی. همانطور که لی با سرعت به سمت نیواورلئان می‌رود، تماشاگران متوجه می‌شوند که او یک دزد مادرزاد است که هر چه توانسته از لوئیزیانا گرفته است. پس از یک درگیری ناگوار با پلیس نیواورلئان، منابع مالی لی رو به کاهش است و او با د​وایت تماس می‌گیرد. اگرچه لی تمایلی ندارد، اما این دو مرد تصمیم می‌گیرند که او در فریسکو مغازه‌ای راه‌اندازی کند و هر چه در توان دارد از این شهر بگیرد. البته، دوایت نیمی از سود را برمی‌دارد. اینجاست که سریال دیگر جذاب نیست. در پایان قسمت دوم، لی در یک اقامتگاه طولانی‌مدت مستقر شده و همراه با تدی (آسا جِرمَن)، که تحصیلات دانشگاهی‌اش را نیمه‌کاره رها کرده، یک کسب‌و‌کار خشکشویی را راه‌اندازی می‌کند. این مردان، تشویق‌کنندگان دبیرستانی که لباس‌های کمی به تن دارند، لندن (لیلا پیت) و اوری (ساوانا گان) را استخدام می‌کنند تا به عنوان بیلبوردهای متحرک برای کسب‌و‌کارشان عمل کنند. اگرچه درباره استفاده از زنانگی و زیبایی به عنوان ابزار مبادله حرف‌های زیادی برای گفتن وجود دارد، اما این دو زن به سختی می‌توانند شخصیت‌های فیلم باشند و در عوض به",
-      "source": "Variety",
-      "source_datetime_fa": "۲۵ آذر • ۱۸:۳۰",
-      "source_date_raw": "2026-12-16T15:00:00+00:00",
-      "category": "استارتاپ و سرمایه‌گذاری",
-      "tags": [
-        "سینما"
-      ],
-      "link": "https://variety.com/2026/tv/reviews/frisco-king-review-samuel-l-jackson-1236972623/"
-    },
-    {
-      "hash": "c6805b20768cfb51",
-      "webpage_persian_date": "۲۶ آذر ۱۴۰۵",
-      "webpage_gregorian_date": "۱۷ December ۲۰۲۶",
-      "webpage_publish_time": "۱۸:۴۰",
-      "topic": "مدیا و هنر",
-      "title": "کریس جانسینگ پس از سال ها ارائه اخبار به بینندگان، اکنون از MS خارج می شود",
-      "summary": "کریس جانسینگ آواز مریلین هورن را در مراسم تحلیف ریاست‌جمهوری شنیده است، در تلویزیون زنده با هولاهوپ به صدا درآمده، خلبان هلیکوپتر را وادار به فرود گردابی بر روی یک آتشفشان فعال کرده، در بحرانی‌ترین لحظات حملات تروریستی 11 سپتامبر 2001، یک شبکه کابلی برتر را لنگر انداخته است. حدود 50 سال طول کشید، با این حال، یک کار وجود دارد که او انجام نداده است و کنجکاو است که بداند چگونه خواهد بود. او قصد دارد سعی کند اخبار را گزارش نکند. اخبار مرتبط رئیس نتفلیکس منطقه اروپا، خاورمیانه و آفریقا (EMEA) به عدم وجود مقررات برای یوتیوب در اروپا انتقاد می‌کند: شبکه‌های پخش و استریمرها به حق استانداردهای خاصی دارند که باید از آنها پیروی کنیم. «اسرار نتفلیکس» پس از هشت سال وقفه، فیلمساز اندونزیایی راوی بهاروانی را وارد قلمرو فیلم‌های دلهره‌آور می‌کند. جانسینگ که پس از کار در Versant از MS NOW کناره‌گیری می‌کند، می‌گوید: «من به دنبال راه‌اندازی شرکت رسانه‌ای شخصی‌ام نیستم.» «من به دنبال یافتن شغل دیگری در تلویزیون نیستم.» ممکن است باور چنین اظهارنظرهایی از سوی کسی که راه خود را به سمت کنوانسیون های سیاسی سوق داده است و به بیدار شدن در ساعت 4:45 صبح شهرت پیدا کرده است، سخت باشد تا بتواند قبل از شروع برنامه ریزی برای برنامه هایی که او گوینده آن است، در تمام داستان های مهم روز «خوانده شود». اعتقاد بر این است که کریس جانسینگ آخرین حلقه ارتباطی این شبکه با گذشته‌اش است که کار خود را در اولین روزهای فعالیت این شبکه کابلی با نام MSNBC، یک سرمایه‌گذاری مشترک بین NBC News و مایکروسافت، آغاز کرد. او پس از خروج یکی دیگر از افراد باتجربه، الکس ویت، در اوایل امسال و در شرایطی که اقتصاد اخبار تلویزیونی در حال تضعیف است، از این شبکه می‌رود. این امر بسیاری از بازیگران قدیمی را بر آن داشته",
-      "source": "Variety",
-      "source_datetime_fa": "۲۵ آذر • ۱۸:۳۰",
-      "source_date_raw": "2026-12-16T15:00:00+00:00",
-      "category": "هوش مصنوعی مولد",
-      "tags": [
-        "Microsoft",
-        "سینما",
-        "نتفلیکس",
-        "سرمایه‌گذاری"
-      ],
-      "link": "https://variety.com/2026/tv/news/chris-jansing-signs-off-ms-now-1236976280/"
-    },
-    {
-      "hash": "c93a515aec33ed39",
-      "webpage_persian_date": "۲۶ آذر ۱۴۰۵",
-      "webpage_gregorian_date": "۱۷ December ۲۰۲۶",
-      "webpage_publish_time": "۱۸:۴۰",
-      "topic": "مدیا و هنر",
-      "title": "«Stick» برای فصل 3 در Apple TV قبل از پایان فصل 2 تمدید شد",
-      "summary": "Variety دریافت که Stick برای فصل 3 در Apple TV تمدید شده است. اخبار تمدید دو هفته قبل از پایان فصل 2 منتشر می شود که در 30 دسامبر در تلویزیون اپل پخش می شود. اوون ویلسون به همراه پیتر دراگر، مارک مارون، ماریانا تروینو، لیلی کی، جودی گریر و تیموتی اولیفانت در این سریال ایفای نقش می کنند. [ ] خلاصه رسمی فصل 2 بیان می‌کند: داستان‌های مرتبط «مشکلات پدر» سوفیا فرانکلین به فیلم نتفلیکس در اولین قرارداد مایکل د لوکا و پم ابدی در استریمر تبدیل می‌شود بارون سوبتی، آبیشک بانرجی در نقش سازنده پاتال لوک، سودیپ شارما، خشونت را با کمدی سیاه در فیلم نتفلیکس انتخاب شده در IFFI، پوشپاک ویمان، عوض می‌کند در فصل دوم، سانتی (داگر) گام بعدی را در مسیر حرفه‌ای شدن در گلف برمی‌دارد، اما متوجه می‌شود که چقدر سریع بازی تغییر می‌کند در حالی که سانتی به دنبال رویای خود است، پرایس কাহیل (ویلسون) با خود فکر می‌کند که هنوز چه چیزهایی برای او ممکن است. پرایس که توسط رقیب سابقش کلارک راس (الیفانت) تحت فشار قرار گرفته است، کاری می‌کند که هیچ‌کس انتظارش را ندارد: او روی خودش شرط می‌بندد و بازگشتی غیرمحتمل را آغاز می‌کند، به این امید که تبدیل به مسن‌ترین گلف‌بازی شود که تا کنون در یک مسابقه بزرگ برنده شده است. اما مسیر بازگشت بسیار سخت‌تر از آن چیزی است که تصور می‌کرد. و هر چه پرایس به گلفبازی که قبلاً بود نزدیک‌تر می‌شود، بیشتر مجبور می‌شود با این موضوع روبرو شود که چرا هرگز به قولی که همه در او دیده بودند عمل نکرد. پرایس با مربی جدید درخشان آماندا (ریا سیهورن) و کادی میتس (مارون) در گوشه کناری خود، تلاش می کند تا ثابت کند - به دنیای گلف و مهمتر از آن، به خودش - که شاید واقعاً به همان خوبی بود که همه",
-      "source": "Variety",
-      "source_datetime_fa": "۲۵ آذر • ۱۸:۳۰",
-      "source_date_raw": "2026-12-16T15:00:00+00:00",
-      "category": "هوش مصنوعی مولد",
-      "tags": [
-        "Apple",
-        "سینما",
-        "نتفلیکس"
-      ],
-      "link": "https://variety.com/2026/tv/news/stick-renewed-season-3-apple-tv-season-2-finale-1236975817/"
     }
   ]
 }
