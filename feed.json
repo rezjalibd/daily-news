@@ -3,8 +3,77 @@
   "home_page_url": "https://news.recart.ir/",
   "feed_url": "https://news.recart.ir/feed.json",
   "description": "فید یکپارچه اخبار روزانه، فناوری و رسانه",
-  "last_updated": "2026-12-16T13:30:37.164055+00:00",
+  "last_updated": "2026-12-16T13:40:27.238916+00:00",
   "items": [
+    {
+      "hash": "0944bbbf8e680ed5",
+      "webpage_persian_date": "۲۵ آذر ۱۴۰۵",
+      "webpage_gregorian_date": "۱۶ December ۲۰۲۶",
+      "webpage_publish_time": "۱۷:۱۰",
+      "topic": "عمومی و ایران",
+      "title": "تهدید به خونریزی در عراق؛ نیابتی‌های سپاه قدس در برابر دولت",
+      "summary": "کتائب حزب‌الله، از مهم‌ترین گروه‌های نیابتی جمهوری اسلامی در عراق، در واکنش به دستور نخست‌وزیر این کشور برای انحلال سه تیپ نظامی وابسته ... «جعفر الحسینی»، سخنگوی نظامی کتائب حزب‌الله، چهارشنبه ۲۵آذر۱۴۰۵، تصمیم «علی الزیدی»، نخست‌وزیر عراق، را مغایر توافق‌های صورت‌گرفته در نشست اخیر «چارچوب هماهنگی»، ائتلافی از احزاب شیعه عراق، دانست. او خواستار حل اختلافات از طریق کمیته‌ای متشکل از نمایندگان دولت، چارچوب هماهنگی، حشدالشعبی و گروه‌های موسوم به «مقاومت اسلامی» شد و از نیروهای کتائب حزب‌الله خواست خویشتن‌داری کنند. همزمان، «مهدی تقی آمرلی»، رییس فراکسیون پارلمانی سازمان بدر، از نخست‌وزیر عراق خواست در تصمیم خود تجدیدنظر کند و هشدار داد ادامه این روند ممکن است عراق را به سمت «فتنه و خونریزی» سوق دهد. براساس گزارش شبکه عراقی ۹۶۴، این مقام سازمان بدر همچنین آنچه را دخالت خارجی در امور عراق خواند، محکوم کرد. فراکسیون پارلمانی «حقوق»، نزدیک به کتائب حزب‌الله، نیز در بیانیه‌ای هشدار داد که انحلال سه تیپ این گروه بخشی از برنامه‌ای برای تضعیف حشدالشعبی است و در آینده سایر گروه‌های موسوم به مقاومت نیز با تصمیم‌های مشابهی مواجه خواهند شد. ایران‌وایر روز گذشته در خبری از صدور دستور نخست‌وزیر عراق برای انحلال سه تیپ کتائب حزب‌الله، پس از خودداری این گروه از خروج از منطقه جرف‌الصخر، خبر داده بود. خبرگزاری فرانسه به نقل از سه منبع عراقی گزارش داده است که «اسماعیل قاآنی»، فرمانده نیروی قدس سپاه پاسداران، در جریان سفر ماه گذشته خود به بغداد، برای حل پرونده جرف‌الصخر یک ماه از نخست‌وزیر عراق مهلت گرفته بود؛ مهلتی که بدون خروج کامل کتائب حزب‌الله از این منطقه به پایان رسید. جرف‌الصخر؛ از زندان‌های غیرقانونی تا قاچاق نفت جرف‌الصخر در استان بابل، در جنوب غربی بغداد، از سال ۲۰۱۴ و پس از شکست داعش در این منطقه، تحت کنترل کتائب حزب‌الله قرار گرفته است.",
+      "source": "IranWire",
+      "source_datetime_fa": "۲۵ آذر • ۱۶:۰۵",
+      "source_date_raw": "2026-12-16T12:35:18+00:00",
+      "category": "موسیقی و هنر",
+      "tags": [
+        "عامل‌های هوشمند"
+      ],
+      "link": "https://iranwire.com/fa/news-1/161665-%D8%AA%D9%87%D8%AF%DB%8C%D8%AF-%D8%A8%D9%87-%D8%AE%D9%88%D9%86%D8%B1%DB%8C%D8%B2%DB%8C-%D8%AF%D8%B1-%D8%B9%D8%B1%D8%A7%D9%82-%D9%86%DB%8C%D8%A7%D8%A8%D8%AA%DB%8C%D9%87%D8%A7%DB%8C-%D8%B3%D9%BE%D8%A7%D9%87-%D9%82%D8%AF%D8%B3-%D8%AF%D8%B1-%D8%A8%D8%B1%D8%A7%D8%A8%D8%B1-%D8%AF%D9%88%D9%84%D8%AA/"
+    },
+    {
+      "hash": "d5e578880c304d40",
+      "webpage_persian_date": "۲۵ آذر ۱۴۰۵",
+      "webpage_gregorian_date": "۱۶ December ۲۰۲۶",
+      "webpage_publish_time": "۱۷:۱۰",
+      "topic": "عمومی و ایران",
+      "title": "دستور انحلال سه تیپ «حشدالشعبی»؛ وزارتخانه‌های دفاع و کشور عراق به «کتائب حزب‌الله» هشدار دادند",
+      "summary": "وزارتخانه‌های دفاع و کشور عراق پس از آنکه علی الزیدی، نخست‌وزیر این کشور، دستور انحلال سه تیپ حشدالشعبی وابسته به کتائب حزب‌الله عراق را صادر کرد، به نیروهای این یگان‌ها دربارهٔ مقابله مسلحانه با دولت و سرپیچی از تصمیم‌های آن هشدار دادند. وزارت دفاع عراق شامگاه سه‌شنبه از نیروهای تیپ‌های منحل‌شده خواست از تصمیم دولت تبعیت کنند. وزیر دفاع عراق هم هشدار داد که اقدام مسلحانه علیه دولت یا هر اقدام خلاف قانون با برخورد قانونی قاطع روبه‌رو خواهد شد. به گزارش العربیه ، وزارت کشور عراق در بیانیه‌ای، از نیروهای تیپ‌های منحل‌شده خواست معیشت خانواده‌ها و آیندهٔ فرزندانشان را به خطر نیندازند و اجازه ندهند کسی آن‌ها را به درگیری‌هایی بکشاند که مسئولیتی در قبال آن‌ها ندارند. عبدالامیر الشمری، رئیس دفتر فرمانده کل نیروهای مسلح عراق، نیز از نیروهای این یگان‌ها خواست به «سازمان حشد الشعبی» (نهاد دولتی ناظر بر این نیروها) بپیوندند و اجازه ندهند کسی از آن‌ها سوءاستفاده کند یا آن‌ها را به کارهایی بکشاند که مغایر با اعتبار و وجهه آنان است. Read More This section contains relevant reference points, placed in (Inner related node field) بر اساس قانون مصوب سال ۲۰۱۶، حشدالشعبی بخشی از نیروهای مسلح عراق است با این حال، نیروهای برخی از گروه‌های وابسته به آن اگرچه از دولت حقوق می‌گیرند، در عمل خارج از کنترل موثر دولت عمل می‌کنند. در واقع برخی از این گروه‌ها با دولت بغداد هم‌راستا عمل می‌کنند، اما برخی دیگر خود را بخشی از «محور مقاومت» به رهبری تهران می‌دانند و در گذشته هم با راکت و پهپادهای انتحاری به پایگاه‌های آمریکایی در عراق حمله کرده‌اند. دو مقام امنیتی عراقی گفتند تصمیم الزیدی پس از آن گرفته شد که کتائب حزب‌الله با وجود پایان مهلت تعیین‌شده در روز سه‌شنبه، از دستور عقب‌نشینی از مواضعش در منطقهٔ جرف‌الصخر، در جنوب بغداد، سرپیچی کرد. جعفر الحسینی، سخنگوی نظامی کتائب حزب‌الله",
+      "source": "Independent Persian",
+      "source_datetime_fa": "۲۵ آذر • ۱۶:۲۰",
+      "source_date_raw": "2026-12-16T12:50:39+00:00",
+      "category": "هوش مصنوعی مولد",
+      "tags": [
+        "عامل‌های هوشمند"
+      ],
+      "link": "https://www.independentpersian.com/node/423649/%D8%AC%D9%87%D8%A7%D9%86/%D8%AF%D8%B3%D8%AA%D9%88%D8%B1-%D8%A7%D9%86%D8%AD%D9%84%D8%A7%D9%84-%D8%B3%D9%87-%D8%AA%DB%8C%D9%BE-%C2%AB%D8%AD%D8%B4%D8%AF%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%DB%8C%C2%BB%D8%9B-%D9%88%D8%B2%D8%A7%D8%B1%D8%AA%D8%AE%D8%A7%D9%86%D9%87%E2%80%8C%D9%87%D8%A7%DB%8C-%D8%AF%D9%81%D8%A7%D8%B9-%D9%88-%DA%A9%D8%B4%D9%88%D8%B1-%D8%B9%D8%B1%D8%A7%D9%82-%D8%A8%D9%87-%C2%AB%DA%A9%D8%AA%D8%A7%D8%A6%D8%A8-%D8%AD%D8%B2%D8%A8%E2%80%8C%D8%A7%D9%84%D9%84%D9%87%C2%BB"
+    },
+    {
+      "hash": "2147c892b972d516",
+      "webpage_persian_date": "۲۵ آذر ۱۴۰۵",
+      "webpage_gregorian_date": "۱۶ December ۲۰۲۶",
+      "webpage_publish_time": "۱۷:۱۰",
+      "topic": "عمومی و ایران",
+      "title": "قرار است برج مخابراتی «بی‌تی» لندن به‌عنوان هتلی با سکوی دیدبانی گردان بازگشایی شود",
+      "summary": "اتاق‌های هتل بین طبقه هفتم تا بیست‌وسوم قرار خواهند داشت و سکوی دیدبانی در طبقه سی‌وچهارم چشم‌اندازهایی از شهر ارائه خواهد کرد.",
+      "source": "Euronews Persian",
+      "source_datetime_fa": "۲۵ آذر • ۱۷:۰۰",
+      "source_date_raw": "2026-12-16T13:30:20+00:00",
+      "category": "جامعه و رویدادها",
+      "tags": [
+        "رویداد",
+        "گزارش"
+      ],
+      "link": "https://parsi.euronews.com/2026/12/16/londons-iconic-bt-tower-is-set-to-reopen-as-a-hotel-with-a-revolving-observation-deck"
+    },
+    {
+      "hash": "c99d4b9b0ffe7a63",
+      "webpage_persian_date": "۲۵ آذر ۱۴۰۵",
+      "webpage_gregorian_date": "۱۶ December ۲۰۲۶",
+      "webpage_publish_time": "۱۷:۱۰",
+      "topic": "مدیا و هنر",
+      "title": "The Sphere به اورلاندو می آید: مکان برگزاری 18000 صندلی در کنار دنیای حماسی یونیورسال پیشنهاد شده است",
+      "summary": "نسخه جدید Sphere به دیگر توسعه‌های برنامه‌ریزی‌شده در ابوظبی و منطقه مترو واشنگتن دی سی خواهد پیوست. نسخه جدیدی از Sphere برای اورلاندو، فلوریدا در حال برنامه ریزی است، با ایده ساخت آن به عنوان بخشی از استراحتگاه جهانی اورلاندو NBCUniversal در کنار پارک موضوعی Epic Universe. Sphere و NBCUniversal صبح روز چهارشنبه مکان جدید را با Sphere و Vici Properties به توافقی اصولی برای تامین مالی توسعه اعلام کردند. این شرکت جدول زمانی این پروژه را اعلام نکرد، اما گفت که از 2000 شغل در مرحله ساخت و ساز و 3000 شغل دیگر پس از بهره برداری پشتیبانی خواهد کرد. توافقات قطعی برای پروژه هنوز باید مورد مذاکره و امضا قرار گیرد، بنابراین همیشه این احتمال وجود دارد که همه چیز از بین برود. Sphere جدید از نظر مقیاس مشابه مکان اصلی در لاس وگاس خواهد بود، با ظرفیت تقریباً 18000. Orlando Sphere به دو نسخه دیگر از مکان در حال توسعه می پیوندد، یکی در ابوظبی و یک نسخه کوچکتر که درست خارج از واشنگتن دی سی، در بندر ملی ساخته شده است. برای NBCUniversal، Sphere به طور موثر استراحتگاه یونیورسال اورلاندو را گسترش می‌دهد و به بازدیدکنندگان دلیلی برای تمدید اقامت خود می‌دهد. این شرکت پارک Epic Universe خود را سال گذشته افتتاح کرد و بزرگترین گسترش خود را در اورلاندو رقم زد. در همین حال، Sphere مکان دیگری را برای ارائه کنسرت‌ها و تجربیات زنده و همچنین فیلم‌های تجربی خود، مانند نسخه پیشرفته جادوگر اوز که در لاس وگاس تبدیل به یک فیلم فوق‌العاده شده است، پیدا می‌کند. مکان اصلی دارای بزرگترین صفحه نمایش در جهان است، در حالی که اگزوسفر خارجی آن محتوای اصلی و تبلیغات را برنامه ریزی می کند. این مکان به مکانی محبوب برای هنرمندان برای برگزاری اقامتگاه ها (مانند Eagles و Backstreet Boys) تبدیل شده است، با فیلم هایی مانند The",
+      "source": "Hollywood Reporter",
+      "source_datetime_fa": "۲۵ آذر • ۱۶:۳۰",
+      "source_date_raw": "2026-12-16T13:00:00+00:00",
+      "category": "هوش مصنوعی مولد",
+      "tags": [
+        "سینما"
+      ],
+      "link": "https://www.hollywoodreporter.com/business/business-news/new-sphere-orlando-universal-epic-universe-1236777953/"
+    },
     {
       "hash": "e38b117499fdba78",
       "webpage_persian_date": "۲۵ آذر ۱۴۰۵",
@@ -1728,79 +1797,6 @@
         "امنیت سایبری"
       ],
       "link": "https://www.businessinsider.com/auto-industry-ugly-week-gm-volvo-stellantis-2026-12"
-    },
-    {
-      "hash": "27a07aca500dfa07",
-      "webpage_persian_date": "۲۵ آذر ۱۴۰۵",
-      "webpage_gregorian_date": "۱۶ December ۲۰۲۶",
-      "webpage_publish_time": "۱۵:۱۰",
-      "topic": "فناوری و هوش مصنوعی",
-      "title": "موشک را فراموش کنید شرط بزرگ بعدی تسلا در حال حاضر در راه است.",
-      "summary": "Harald Tittel/picture alliance via Getty Images The SpaceX deal is off. Tesla's next pitch to Wall Street is a $99-a-month add-on for cars it's sold. The company is making progress in Europe, but Musk is still about 8 million subscriptions shy of a pay milestone. Sign up for First Trade , Business Insider's daily markets newsletter. Last week, the SpaceX-Tesla merger that briefly captured the imagination (and money) of stock investors unceremoniously fell apart . This week, investors got a glimpse of what Tesla's next act might look like on its own. It costs 99 euros a month (and will run $99 in the US). I'm talking about the price of Tesla's assisted-driving software, which European Union member states backed on Tuesday for a wider rollout. The company's stock rose as much as 4.5% on the day before closing 1% higher. With the SpaceX deal off the table , Tesla has to show investors where its next leg of growth will come from. Europe gives it a chance to see whether it can offset slowing EV sales by making more money from cars it's already sold. As the chart below shows, Tesla's stock could really use a boost. The 5% gain across Monday and Tuesday is a pittance compared to the 25% drop since a record high in December 2025. Can Tesla sell the same car twice? Last quarter offered a glimpse of why the EU Full Self-Driving ( FSD ) rollout is so critical for Tesla's future. Vehicle deliveries fell 2% from a year earlier, while the number of active customers who paid for its driving software jumped 67%. The company is betting that trend will continue. Barron's estimated that every million subscriptions at $99 a month could add about 10 cents to annual earnings per share. Analysts at Morgan Stanley and JPMorgan also see wider adoption of FSD revitalizing EV sales, thereby continuing Tesla's virtuous cycle of recurring revenue. Investors will be watching closely to see how many people initially sign up for FSD in Europe. But the real test will be whether they're still around six months later. How big can this get? Tesla says it expects to offer the software across the EU by the end of January, once regulators publish their formal decision. Stifel values the business at $85 per share, about a fifth of its price target. The firm, which kept its buy rating this week even after lowering its target, still values robotaxis and Optimus humanoid robots as a bigger chunk of Tesla's share price. But don't get it twisted: FSD is still an integral part of the company's valuati",
-      "source": "Business Insider",
-      "source_datetime_fa": "۲۵ آذر • ۱۴:۲۰",
-      "source_date_raw": "2026-12-16T10:50:01+00:00",
-      "category": "فناوری و نوآوری",
-      "tags": [
-        "فناوری",
-        "نوآوری"
-      ],
-      "link": "https://www.businessinsider.com/tesla-self-driving-software-europe-stock-outlook-spacex-merger-collapse-2026-12"
-    },
-    {
-      "hash": "e5ebdbd45ab98f52",
-      "webpage_persian_date": "۲۵ آذر ۱۴۰۵",
-      "webpage_gregorian_date": "۱۶ December ۲۰۲۶",
-      "webpage_publish_time": "۱۵:۱۰",
-      "topic": "فناوری و هوش مصنوعی",
-      "title": "چگونه می توان خستگی هوش مصنوعی را در سال 2027 معامله کرد زیرا کاربران برای \"بازیابی مغز خود\" مبارزه می کنند",
-      "summary": "Kirk Sides/Houston Chronicle از طریق Getty Images AI خستگی می تواند یک استراتژی قابل معامله در سال 2027 باشد. داده ها نشان می دهد که مصرف کنندگان اشتهای فزاینده ای برای دستگاه های آنالوگ مانند دوربین های قدیمی و صفحه های گردان دارند. سرگرمی های حضوری و رسانه های فیزیکی می توانند موضوعات سرمایه گذاری صعودی در سال آینده باشند. RadioShack را به خاطر دارید؟ فروشگاه لوازم الکترونیک مدرسه قدیمی هنوز هم وجود دارد و تقریباً یک سوم کسب و کار آن امروز در دستگاه‌های آنالوگ و سبک قدیمی مانند رادیوهای قدیمی، صفحات گرامافون و سایر فناوری‌هایی است که به دوران ساده‌تر و قبل از هوش مصنوعی بازمی‌گردد. این روند به قدری قوی است که این شرکت مجموعه ای کامل از محصولات الهام گرفته از قدیمی مانند تلفن و رادیو دارد. در پینترست، این سایت شاهد افزایش علاقه به جستجو در مواردی مانند \"زیبایی رسانه فیزیکی\" (+65٪) و \"مجموعه دی وی دی\" (+50٪) بوده است، در حالی که کاربران پست های بیشتری را در ارتباط با سرگرمی های آنالوگ ذخیره می کنند، از جمله \"تنظیم عرشه نوار\" (+65٪) و \"نمایش کارت کلکسیونی\" (+45٪). این شرکت رسانه‌های اجتماعی گفت که زیبایی آنالوگ یک روند برتر برای تماشا در سال آینده است. اشلی استریبلت، محقق سابق گوگل و تبدیل به استراتژیست بینش مصرف کننده، به Business Insider گفت: «مصرف کنندگان جوان به طور فزاینده‌ای نگران پوسیدگی مغزی هوش مصنوعی هستند و احساس می‌کنند بیش از حد برای تلفن خود خرج می‌کنند و این باعث می‌شود که مغز خود را باز پس بگیرند، احساس برده تلفن خود را نداشته باشند و درگیر سرگرمی‌های آنالوگ و رویدادهای IRL شوند. «مصرف‌کنندگان همچنین به طور گسترده‌تری از شرکت‌های فناوری عقب می‌اندازند، زیرا بسیاری از محصولات هوش مصنوعی به آنها تحمیل شده است.» با تضعیف تجارت هوش مصنوعی در بازار با پایان یافتن سال 2026، تغییر ترجیحات",
-      "source": "Business Insider",
-      "source_datetime_fa": "۲۵ آذر • ۱۴:۰۰",
-      "source_date_raw": "2026-12-16T10:30:02+00:00",
-      "category": "هوش مصنوعی مولد",
-      "tags": [
-        "هوش مصنوعی",
-        "Google",
-        "عامل‌های هوشمند"
-      ],
-      "link": "https://www.businessinsider.com/how-to-trade-ai-fatigue-consumers-retro-tech-aent-ebay-2026-12"
-    },
-    {
-      "hash": "3510079f0fba7012",
-      "webpage_persian_date": "۲۵ آذر ۱۴۰۵",
-      "webpage_gregorian_date": "۱۶ December ۲۰۲۶",
-      "webpage_publish_time": "۱۵:۱۰",
-      "topic": "فناوری و هوش مصنوعی",
-      "title": "MrBeast کنترل کولوسئوم در رم را به دست گرفت. مورخان می گویند که او دقیقاً در آن جای می گیرد.",
-      "summary": "مایکل باکنر/گتی ایماژ; Alyssa Powell/BI MrBeast در فصل جدید نمایش آمازون خود، \"Beast Games\"، کولوسئوم رومی را بر عهده می گیرد. استفاده یوتیوبر از یک مکان تاریخی محافظت شده برای مسابقه نمایش واقعیت، انتقاداتی را برانگیخته است. با این حال، MrBeast ممکن است در واقع شخصیت مناسبی برای ادامه دادن به جایی باشد که امپراتوران روم متوقف شدند. اگر کولوسئوم رومی در سال 80 پس از میلاد یک کانال یوتیوب داشت، ممکن است بسیار شبیه به کانال MrBeast باشد. MrBeast - برترین خالق یوتیوب با بیش از 530 میلیون مشترک - هفته گذشته برخی از ناظران رسانه ها و سیاستمداران محلی ایتالیایی را غافلگیر کرد وقتی او اعلام کرد که بخش هایی از فصل جدید برنامه آمازون پرایم ویدیوی او، \"Beast Games\" در کولوسئوم، یک مکان تاریخی حفاظت شده، فیلمبرداری شده است. شاید نباید شوکه می شدند. پس از گپ زدن با اساتید کلاسیک و مورخان رم باستان، یک چیز واضح است: سلیقه و سبک سرگرمی ترجیحی MrBeast با بسیاری از امپراتوران رومی که بر کولوسئوم در دوران اوج آن نظارت داشتند - بدون خونریزی - همسو است. اندرو جی. اسکات، استاد کلاسیک در دانشگاه ویلانوا، گفت: \"مقایسه های خوبی\" در مقایسه MrBeast با اسلاف امپراتوری او وجود دارد. او گفت: «به یک معنا، امپراتور همچنین 500 میلیون مشترک داشت که انتظار این نوع سرگرمی را داشتند. امپراتورها اغلب از محل برگزاری برای شادی توده ها با نمایش های بزرگ استفاده می کردند، خواه نبرد گلادیاتورها یا نبرد دریایی. قاعده کلی: هر چه رویداد بزرگتر باشد، افراد رضایت بیشتری دارند. «بازی‌های جانوران» اولین نبرد «جانوران» نیست که در کولوسئوم رخ می‌دهد. رومی ها حیوانات عجیب و غریب را برای مبارزه با یکدیگر یا کمک به اعدام ها به میدان می فرستادند. مانند MrBeast، برخی از امپراتورها به رقبا و شرکت کنندگان جوایزی می دادند. بری اشتراوس، کارشناس ارشد مؤسسه هوور",
-      "source": "Business Insider",
-      "source_datetime_fa": "۲۵ آذر • ۱۴:۰۰",
-      "source_date_raw": "2026-12-16T10:30:01+00:00",
-      "category": "هوش مصنوعی مولد",
-      "tags": [
-        "فناوری",
-        "نوآوری"
-      ],
-      "link": "https://www.businessinsider.com/mrbeasts-colosseum-takeover-has-ancient-parallels-historians-say-2026-12"
-    },
-    {
-      "hash": "2b17d9e8391b4e45",
-      "webpage_persian_date": "۲۵ آذر ۱۴۰۵",
-      "webpage_gregorian_date": "۱۶ December ۲۰۲۶",
-      "webpage_publish_time": "۱۵:۱۰",
-      "topic": "فناوری و هوش مصنوعی",
-      "title": "یک عمارت عصر طلایی که زمانی متعلق به خانواده کارتیه بود با قیمت 65 میلیون دلار در بازار است. نگاهی به داخل بیندازید.",
-      "summary": "خانه Lucy D. Dahlgren در بازار است. یو ژان هان برای املاک بین المللی ساتبی یک عمارت عصر طلایی که به عنوان خانه پیر کارتیه در نیویورک عمل می کرد برای فروش است. خانه Lucy D. Dahlgren که در سال 1915 ساخته شد، در سال 1984 به یک نقطه عطف در شهر نیویورک تبدیل شد. این خانه 18570 فوت مربعی با قیمت 65 میلیون دلار فهرست شده است و دارای 8 اتاق خواب و 14 حمام است. «عصر طلایی» از HBO Max ممکن است تخیلی باشد، اما خانه‌های باشکوه شخصیت‌ها، زندگی واقعی اوایل قرن بیستم نخبگان شهر نیویورک را به تصویر می‌کشد. اکنون یکی از معروف ترین املاک این دوره با قیمت 65 میلیون دلار در بازار است. خانه تاریخی Lucy Drexel Dahlgren که در سال 1915 ساخته شد، یک غول بزرگ با مساحت بیش از 18000 فوت مربع است. این هتل در قسمت بالایی ایست ساید منهتن در خیابان 15 شرقی 96 قرار دارد و دارای هشت اتاق خواب و 14 حمام در شش طبقه است. دالگرن، یک جامعه اجتماعی، خانه عصر طلاکاری را برای خود ساخت، اما تنها چند سال مالک آن بود و سپس آن را اجاره کرد و در نهایت آن را به جواهرساز مشهور پیر کارتیه در سال 1927 فروخت. کارتیه نزدیک به 20 سال از این عمارت به‌عنوان خانه‌دار خود در شهر استفاده کرد. در اینجا نگاهی دقیق تر به تاریخچه عمارت و آنچه در داخل آن وجود دارد است. Lucy D. Dahlgren تصمیم گرفت این عمارت را در سال 1915 بسازد. یو ژان هان برای املاک بین المللی Sotheby با توجه به کمیسیون حفاظت از مکان های دیدنی (LPC)، لوسی درکسل دالگرن یک فرد اجتماعی اصالتا اهل فیلادلفیا بود، جایی که خانواده اش شهرت داشتند. او از نوادگان اولین فرماندار پنسیلوانیا، توماس وارتون، از طرف مادرش بود. پدرش جوزف درکسل بود. او بانک",
-      "source": "Business Insider",
-      "source_datetime_fa": "۲۵ آذر • ۱۳:۴۰",
-      "source_date_raw": "2026-12-16T10:10:01+00:00",
-      "category": "هوش مصنوعی مولد",
-      "tags": [
-        "فناوری",
-        "نوآوری"
-      ],
-      "link": "https://www.businessinsider.com/see-inside-gilded-age-mansion-for-sale-new-york-2026-12"
     }
   ]
 }
