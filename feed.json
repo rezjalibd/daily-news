@@ -3,8 +3,168 @@
   "home_page_url": "https://news.recart.ir/",
   "feed_url": "https://news.recart.ir/feed.json",
   "description": "فید یکپارچه اخبار روزانه، فناوری و رسانه",
-  "last_updated": "2026-12-17T20:30:20.675521+00:00",
+  "last_updated": "2026-12-17T20:40:22.782018+00:00",
   "items": [
+    {
+      "hash": "7af0715933b09b90",
+      "webpage_persian_date": "۲۷ آذر ۱۴۰۵",
+      "webpage_gregorian_date": "۱۸ December ۲۰۲۶",
+      "webpage_publish_time": "۰۰:۱۰",
+      "topic": "عمومی و ایران",
+      "title": "مرتضی پروین در زندان تهران بزرگ دست به اعتصاب زد",
+      "summary": "کانال تلگرامی «خبرانه‌ها» منتسب به «مهدی محمودیان» خبر داد که «مرتضی پروین»، فعال مدنی و هنرمند محبوس در زندان تهران بزرگ، از روز گذشته ... اثری از مرتضی پروین بر دیوار زندان اوین کانال تلگرامی «خبرانه‌ها» منتسب به «مهدی محمودیان» خبر داد که «مرتضی پروین»، فعال مدنی و هنرمند محبوس در زندان تهران بزرگ، از روز گذشته در اعتراض به انتقال ناگهانی خود از زندان اوین به این زندان و عدم دسترسی به وسایل شخصی‌اش، دست به اعتصاب زده است. بر اساس گزارش‌های منتشر شده این فعال مدنی روز چهارشنبه ۲۵آذرماه، پس از انتقال به زندان تهران بزرگ، در اعتراض به نحوه انتقال خود و ممانعت ماموران زندان از انتقال وسایل شخصی‌اش، دست به اعتصاب زده است. مرتضی پروین در دی ماه ۱۴۰۳ توسط شعبه ۳۶ دادگاه تجدیدنظر استان تهران از بابت اتهام اجتماع و تبانی به پنج سال زندان و از بابت اتهام فعالیت تبلیغی علیه نظام به یک سال حبس محکوم شد. با اعمال ماده ۱۳۴ قانون مجازات اسلامی، از مجموع شش سال حبس، مجازات اشد یعنی پنج سال حبس برای او قابل اجرا خواهد بود. در این بخش ایران وایر می‌توانید با مسوولان تماس بگیرید و کارزار خود را برای مشکلات مختلف راه‌اندازی کنید با ایران‌وایر همکاری کنید ویدیوها و مطالب خود را برای ما بفرستید",
+      "source": "IranWire",
+      "source_datetime_fa": "۲۷ آذر • ۰۰:۰۱",
+      "source_date_raw": "2026-12-17T20:31:17+00:00",
+      "category": "اقتصاد و بازرگانی",
+      "tags": [
+        "رویداد",
+        "گزارش"
+      ],
+      "link": "https://iranwire.com/fa/news-1/161731-%D9%85%D8%B1%D8%AA%D8%B6%DB%8C-%D9%BE%D8%B1%D9%88%DB%8C%D9%86-%D8%AF%D8%B1-%D8%B2%D9%86%D8%AF%D8%A7%D9%86-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%A8%D8%B2%D8%B1%DA%AF-%D8%AF%D8%B3%D8%AA-%D8%A8%D9%87-%D8%A7%D8%B9%D8%AA%D8%B5%D8%A7%D8%A8-%D8%B2%D8%AF/"
+    },
+    {
+      "hash": "f3d475a1d397d947",
+      "webpage_persian_date": "۲۷ آذر ۱۴۰۵",
+      "webpage_gregorian_date": "۱۸ December ۲۰۲۶",
+      "webpage_publish_time": "۰۰:۱۰",
+      "topic": "عمومی و ایران",
+      "title": "عراقچی: مذاکرات جدی با آمریکا در جریان نیست و شروط ما برای پایان جنگ سخت‌گیرانه‌تر می‌شود",
+      "summary": "عباس عراقچی، وزیر امور خارجه جمهوری اسلامی، با تایید ادامه تبادل غیرمستقیم پیام میان تهران و واشینگتن، گفت در حال حاضر مذاکرات جدی میان دو طرف در جریان نیست و جمهوری اسلامی در واکنش به تشدید فشارهای اقتصادی آمریکا، شروط خود را برای پایان جنگ سخت‌گیرانه‌تر خواهد کرد.",
+      "source": "Iran International",
+      "source_datetime_fa": "۲۶ آذر • ۲۳:۴۸",
+      "source_date_raw": "2026-12-17T20:18:37+00:00",
+      "category": "اقتصاد و بازرگانی",
+      "tags": [
+        "روابط بین‌الملل"
+      ],
+      "link": "https://www.iranintl.com/202612175543"
+    },
+    {
+      "hash": "49a86f64c1a2aefb",
+      "webpage_persian_date": "۲۷ آذر ۱۴۰۵",
+      "webpage_gregorian_date": "۱۸ December ۲۰۲۶",
+      "webpage_publish_time": "۰۰:۱۰",
+      "topic": "فناوری و هوش مصنوعی",
+      "title": "با جدیدترین معامله کرانچی رول می‌توانید تا 60 درصد در پخش انیمه صرفه‌جویی کنید",
+      "summary": "اشتراک اصلی طرفداران بدون تبلیغات، دسترسی کامل به کتابخانه Crunchyroll و قسمت‌های جدید بلافاصله پس از پخش در ژاپن ارائه می‌شود.",
+      "source": "Business Insider",
+      "source_datetime_fa": "۲۶ آذر • ۲۳:۵۴",
+      "source_date_raw": "2026-12-17T20:24:05+00:00",
+      "category": "هوش مصنوعی مولد",
+      "tags": [
+        "فناوری",
+        "نوآوری"
+      ],
+      "link": "https://www.businessinsider.com/guides/deals/crunchyroll-deal-2026-12-17"
+    },
+    {
+      "hash": "0a7b66036605308a",
+      "webpage_persian_date": "۲۷ آذر ۱۴۰۵",
+      "webpage_gregorian_date": "۱۸ December ۲۰۲۶",
+      "webpage_publish_time": "۰۰:۱۰",
+      "topic": "فناوری و هوش مصنوعی",
+      "title": "زاکربرگ ها از چهارمین نوزاد خود با نامی دیگر با الهام از رومی استقبال می کنند",
+      "summary": "مارک زاکربرگ و پریسیلا چان تنها یک هفته پس از اعلام بارداری به فرزند چهارم خود لئو خوش آمد گفتند. تیلور هیل/گتی ایماژ مارک زاکربرگ عکسی از نوزاد تازه متولد شده خود با پریسیلا چان، لئو منتشر کرد. این اعلامیه یک هفته پس از آن منتشر شد که این زوج اعلام کردند چان باردار است. لئو چهارمین فرزند خانواده زاکربرگ چان است که نامی با تاریخ روم دارد. خانواده زاکربرگ به تازگی به فرزند چهارم خود خوش آمد گفتند - و این نوزاد نامی الهام گرفته از رومی دارد. مارک زاکربرگ روز پنجشنبه در پستی اینستاگرامی چندین عکس از او و همسرش پریسیلا چان به همراه نوزاد جدیدشان به اشتراک گذاشت. این اعلامیه یک هفته پس از آن منتشر شد که آنها فاش کردند که چان فرزند چهارم خود را باردار است. \"خوش اومدی عزیزم لئو!\" زاکربرگ نوشت. مشاهده این پست در اینستاگرام پست به اشتراک گذاشته شده توسط مارک زاکربرگ (@zuck) لئو چهارمین فرزند این زوج است که به خواهران بزرگتر ماکسیما، آگوست و اورلیا می پیوندد. این نام همچنین پیوندهایی با تاریخ روم دارد که در لاتین به معنای \"شیر\" است. چندین امپراتور روم این نام را داشتند، از جمله لئو یکم، که در قرن پنجم از قسطنطنیه حکومت می کرد. زاکربرگ قبلاً تمایل خود را به امپراتوران روم به اشتراک گذاشته بود. جنسیت لئو مشخص نشد. سخنگوی متا بلافاصله درخواستی برای اظهار نظر نداد. عکس دیگری در پست چرخ فلک اینستاگرام چان را نشان می دهد که لبخند می زند و لئو را در حالی که روی تخت بیمارستان دراز کشیده اند در آغوش گرفته و زاکربرگ در کنار آنها ایستاده است. مقاله اصلی را در Business Insider بخوانید",
+      "source": "Business Insider",
+      "source_datetime_fa": "۲۶ آذر • ۲۳:۴۹",
+      "source_date_raw": "2026-12-17T20:19:06+00:00",
+      "category": "موسیقی و هنر",
+      "tags": [
+        "Meta"
+      ],
+      "link": "https://www.businessinsider.com/mark-zuckerberg-priscilla-chan-fourth-baby-leo-born-name-2026-12"
+    },
+    {
+      "hash": "e0736e801a662a3d",
+      "webpage_persian_date": "۲۷ آذر ۱۴۰۵",
+      "webpage_gregorian_date": "۱۸ December ۲۰۲۶",
+      "webpage_publish_time": "۰۰:۱۰",
+      "topic": "فناوری و هوش مصنوعی",
+      "title": "اندوریل انتظار دارد در دور مالی آتی بیش از 105 میلیارد دلار ارزش داشته باشد",
+      "summary": "Palmer Luckey Adam Gray/Getty Images for The New York Times Founded by Palmer Luckey, Anduril builds AI-powered weapons and defense tech. The company is aiming to raise a new round of funding in 2027, according to sources familiar with the matter. Anduril was last valued at $90 billion in a tender offer last month. Anduril Industries has told some shareholders it expects to raise capital in the first quarter of 2027 in a deal that could value the defense tech company at more than $105 billion, according to two people with direct knowledge of the conversations. This would be a jump from the $90 billion the company was valued at in a tender offer last month. Anduril has discussed a valuation range of $105 billion to $120 billion, the people said, up from the $90 billion valuation it received in a tender offer last month. An Anduril spokesperson said it wouldn't comment on what it called \"rumors.\" \"As a private company, we regularly evaluate opportunities to fund the growth of the business,\" the spokesperson said. It said no decisions had been made about future financing, and called any discussion about it \"speculation.\" The Southern California company built its business selling technology to the US government and allied countries. It now develops AI-enabled drones and other defense systems and said it generated $2.2 billion in revenue last year. The potential deal would test how much i nvestors are willing to pay for the company that helped turn defense tech into a major venture capital category. In October, The Information reported that Anduril was considering a financing round in the new year. Brian Schimpf leads Anduril, which was co-founded by entrepreneur Palmer Luckey. The company has led the charge in turning defense tech into a major area of investment for VCs. Now investors are looking to back the next Anduril, with companies like Helsing and Shield AI among the sector's best-known names. Andreessen Horowitz and General Catalyst, two of Anduril's largest backers, have also invested in other defense startups. Please send along your tips. Email Katie anytime , or contact her on Signal at kroof.26 . Sign up for Business Insider's weekly VC Insider newsletter here. Read the original article on Business Insider",
+      "source": "Business Insider",
+      "source_datetime_fa": "۲۶ آذر • ۲۳:۳۳",
+      "source_date_raw": "2026-12-17T20:03:24+00:00",
+      "category": "اقتصاد و بازرگانی",
+      "tags": [
+        "سرمایه‌گذاری"
+      ],
+      "link": "https://www.businessinsider.com/anduril-valued-above-105-billion-in-upcoming-2027-round-2026-12"
+    },
+    {
+      "hash": "aad536083486cbaa",
+      "webpage_persian_date": "۲۷ آذر ۱۴۰۵",
+      "webpage_gregorian_date": "۱۸ December ۲۰۲۶",
+      "webpage_publish_time": "۰۰:۱۰",
+      "topic": "فناوری و هوش مصنوعی",
+      "title": "X Money ایلان ماسک دیگر نیازی به پرداخت هزینه برای افتتاح حساب ندارد - اما برای نیویورکی‌ها یک مشکل وجود دارد.",
+      "summary": "وو، آمریکا ایکس مانی می گیرد! بو، نیویورک علاقه ای به آن ندارد. Adam Grey/Getty Images X Money اکنون برای هر آمریکایی با حساب X باز است. این حساب تا 6٪ APY ارائه می دهد - اما برای نیویورکی ها یک موضوع وجود دارد. X Money در شرط بندی ماسک که می تواند توییتر را به یک برنامه «همه چیز» تبدیل کند، نقش اساسی دارد. کارت نقدی با نامه مورد علاقه ایلان ماسک بالاخره برای عموم مردمی که پرداخت نمی کنند باز شد. روز چهارشنبه، X Money، محصول مالی مرتبط با پلتفرم رسانه اجتماعی X، اعلام کرد که اکنون برای همه کاربران آمریکایی با حساب X در دسترس است. این توسعه پس از راه اندازی در ماه ژوئیه، این سرویس را برای افرادی که دارای حساب های رایگان هستند، برای مشترکین پولی باز می کند. برای پول به خانه جدید خود خوش آمدید. در قدرتمندترین شبکه جهان پرداخت کنید، درآمد کسب کنید و خرج کنید. اکنون برای همه کاربران ایالات متحده در دسترس است: https://t.co/E5t8cY8GGD https://t.co/H7Panto0YI — X Money (@XMoney) 16 دسامبر 2026 این محصول از نوامبر 2025 در نسخه بتا بوده است، طبق پرونده های SEC اسپیس ایکس، با چند کاربر فعال X (شامل یک بازیگر X Money معروف، از جمله بازیگر معروف ویلیام کیر، از جمله یک بازیگر X Money ویلیامک، بازیگر معروف ویلیام. Trek\") دسترسی عمومی اولیه در حدود فوریه 2026. X Money یک کارت نقدی نقره ای به مصرف کنندگان ارائه می دهد - که با مشارکت Visa و با سپرده های نگهداری شده توسط کراس ریور بانک ساخته شده است - برای استفاده در هر خرده فروشی که Visa debit را می پذیرد. کاربران همچنین می توانند برای سایر کاربران X پول ارسال کنند. کاربران رایگان واجد شرایط سود سالیانه 4٪ هستند و می توانند با دریافت حداقل 1000 دلار سپرده واجد شرایط در یک",
+      "source": "Business Insider",
+      "source_datetime_fa": "۲۶ آذر • ۲۲:۵۹",
+      "source_date_raw": "2026-12-17T19:29:47+00:00",
+      "category": "هوش مصنوعی مولد",
+      "tags": [
+        "فناوری",
+        "نوآوری"
+      ],
+      "link": "https://www.businessinsider.com/elon-musk-x-money-open-new-york-2026-12"
+    },
+    {
+      "hash": "42223d09b592174b",
+      "webpage_persian_date": "۲۷ آذر ۱۴۰۵",
+      "webpage_gregorian_date": "۱۸ December ۲۰۲۶",
+      "webpage_publish_time": "۰۰:۱۰",
+      "topic": "فناوری و هوش مصنوعی",
+      "title": "این افزونه مرورگر مرورهای هوش مصنوعی گوگل را به خوبی مسدود می کند",
+      "summary": "چه آنها را دوست داشته باشید یا نه، احتمالاً تا به حال کاملاً به مرورهای هوش مصنوعی Google عادت کرده اید. این روزها متن تولید شده توسط Gemini در بالای اکثر جستجوها (یا حداقل در بالای صفحه) ظاهر می شود. برخی از مردم آنها را راهی سریع برای دریافت پاسخی که برای آن آمده اند پیدا می کنند. دیگران آنها را هر چیزی از آزاردهنده تا وجودی می دانند. مرورهای هوش مصنوعی تنها نمونه ناامیدکننده دیگری از شرکت‌هایی نیست که ویژگی‌های هوش مصنوعی را در محصولات تا حد ممکن به کار می‌گیرند. آنها تأثیر مخربی بر رسانه های دیجیتال می گذارند، زیرا اکثریت قریب به اتفاق کاربران در وهله اول روی پیوندهایی که خلاصه ها را ارائه می دهند کلیک نمی کنند. مروری بر هوش مصنوعی نیز بدون شک هر روز اطلاعات نادرست را به میلیون‌ها نفر منتشر می‌کند: در حالی که این فناوری به طور قابل توجهی بهتر از زمان راه‌اندازی آن است، هنوز تا کامل شدن فاصله دارد. نیویورک تایمز در اوایل سال جاری گزارش داد که خلاصه‌های هوش مصنوعی گوگل تقریباً 9 برابر از 10 مورد دقیق هستند، که تا زمانی که به یاد بیاورید که جهان بیش از پنج تریلیون جستجو در سال در گوگل جستجو می‌کند خوب به نظر می‌رسد. این بدان معناست که مرورهای هوش مصنوعی ممکن است روزانه ده ها میلیون پاسخ اشتباه دریافت کند. آخرین جستجوی شما در گوگل یکی از آنها بود؟ چه به این دلایل از مرورهای هوش مصنوعی خوشتان نیاید و چه نتایج جستجوی ساده قدیمی را از دست بدهید، به نظر می‌رسد گوگل اهمیتی نمی‌دهد: مرورهای هوش مصنوعی اینجا باقی می‌مانند، و اگر از موتور جستجو استفاده می‌کنید، حداقل باید با آن‌ها مقابله کنید، مگر اینکه از راه‌حلی استفاده کنید. «Just the Links» مرورهای AI در مرورگرهای Google و Bing را مسدود می‌کند این هفته، EFF (Electronic Frontier",
+      "source": "Lifehacker",
+      "source_datetime_fa": "۲۷ آذر • ۰۰:۰۰",
+      "source_date_raw": "2026-12-17T20:30:00+00:00",
+      "category": "هوش مصنوعی مولد",
+      "tags": [
+        "هوش مصنوعی",
+        "Google"
+      ],
+      "link": "https://lifehacker.com/tech/eff-browser-extension-blocks-google-ai-overviews?utm_medium=RSS"
+    },
+    {
+      "hash": "0d79dc180a857d71",
+      "webpage_persian_date": "۲۷ آذر ۱۴۰۵",
+      "webpage_gregorian_date": "۱۸ December ۲۰۲۶",
+      "webpage_publish_time": "۰۰:۱۰",
+      "topic": "مدیا و هنر",
+      "title": "Endeavor، WWE و ESPN Exec سابق استیگر برای رهبری تولید تلویزیون زنده برای X Games League خواهند بود.",
+      "summary": "ویل استیگر، تهیه‌کننده و اجرایی کهنه‌کار که پست‌های کلیدی را در Endeavor Streaming، WWE و ESPN بر عهده داشته است، بر تولید تلویزیون زنده برای مرحله بعدی تکامل X Games نظارت خواهد کرد. در اوایل سال جاری، ستون اصلی ورزش‌های شدید که توسط ESPN در سال 1995 ایجاد شد و اکنون متعلق به سرمایه‌گذاران خصوصی است، MoonPay را تشکیل داد. نقش استیگر به عنوان تهیه کننده اجرایی لیگ X Games از ژانویه آغاز خواهد شد. او به مدیرعامل جرمی بلوم گزارش خواهد داد. آخرین پست رسانه ای Deadline Stager مربوط به مدیر ارشد رسانه LIV Golf بود که پس از راه اندازی آن به آن ملحق شد و در اوایل سال 2025 آن را ترک کرد. او حضور تلویزیونی را هم در کورس و هم در استودیو برای رقیب عربستانی تور PGA ایجاد کرد و همچنین به تنظیم اولین قرارداد تلویزیونی ایالات متحده با The CW کمک کرد. طی بیش از دو دهه، استیگر در نقش‌های ارشد دیگری در نهادهای بزرگی که در دنیای ورزش و سرگرمی حضور دارند، خدمت کرده است. او پس از مدتی به عنوان SVP در IMG Original Content، رئیس ارائه‌دهنده خدمات Endeavor Streaming بود، جایی که او توسعه و تولید برنامه‌های ورزشی و سرگرمی اصلی را رهبری کرد. پیش از این، او EVP تولید تلویزیون در WWE بود و بر تمامی تولیدات تلویزیونی برای لباس کشتی نظارت داشت. به عنوان تهیه کننده اجرایی ESPN Original Entertainment، به توسعه و تولید برنامه های ورزشی اصلی کمک کرد. از طریق Sonoma Sports Entertainment، Staeger همچنین به‌عنوان تهیه‌کننده اجرایی WTA Ventures، بازوی تجاری تور WTA، لیگ برتر حرفه‌ای زنان، خدمت کرده است. او برای بیش از 50 تورنمنت در سال مشاوره و ایجاد عملیات تولیدی کرده است. کار او با X Games به طور مشابه از طریق Sonoma مدیریت خواهد شد.",
+      "source": "Deadline",
+      "source_datetime_fa": "۲۷ آذر • ۰۰:۰۲",
+      "source_date_raw": "2026-12-17T20:32:41+00:00",
+      "category": "هوش مصنوعی مولد",
+      "tags": [
+        "رسانه",
+        "هنر"
+      ],
+      "link": "https://deadline.com/2026/12/x-games-league-img-wwe-espn-will-staeger-live-tv-production-1237253411/"
+    },
+    {
+      "hash": "501f097e926ba0ba",
+      "webpage_persian_date": "۲۷ آذر ۱۴۰۵",
+      "webpage_gregorian_date": "۱۸ December ۲۰۲۶",
+      "webpage_publish_time": "۰۰:۱۰",
+      "topic": "مدیا و هنر",
+      "title": "«قاچاق اتفاق می‌افتد»: لوتنیک در حالی که سناتورها او را در مورد فیاسکوی انویدیا کباب می‌کنند، دستانش را بالا می‌اندازد",
+      "summary": "در مقطعی، مجری سیاست تجاری مبهم دونالد ترامپ شکایت کرد که بازرسان او \"خوب نیستند\" از هر طرف که به آن نگاه کنید، مشکلی در انویدیا و چین پیش آمد. طی چند سال گذشته، اقدامات شخصی و سیاست‌های شرکتی مدیر عامل جنسن هوانگ، جریان ثابتی از ظاهراً محدود شده ایالات متحده را فرستاده است. فناوری در بخش فناوری چین - و اکنون، با آشکار شدن همه چیز، هم دولت و هم مردم به دنبال کسی هستند که مقصر باشند. بر اساس یک سطر جامع از سؤالات کمیته بانکی سنا در روز پنجشنبه، هاوارد لوتنیک، وزیر بازرگانی، مردی که عمدتاً اجازه داد همه این فعالیت های غیرقانونی درست از زیر بینی او عبور کند، وارد شوید. در یک جلسه استماع پر هرج و مرج و چند ساعته، لوتنیک پا به پای سناتورهای دو طرف راهرو رفت و به طور متناوب سعی کرد از هزینه ها عبور کند و اصرار داشت که هیچ اشتباهی انجام نداده است. هدف اصلی جلسه تعیین میزان آگاهی لوتنیک در مورد اقدامات خارق‌العاده جنسن هوانگ، انویدیا، و شرکت یا شرکت‌های وابسته به معشوقه هوانگ، آلیس هوانگ بود که شرکت اصلی آن Megaspeed دسترسی به تراشه‌های محاسباتی هوش مصنوعی پیشرفته را برای شرکت‌های چینی مرتبط با صنعت دفاعی کشور فراهم می‌کرد. لوتنیک، به نوبه خود، به نظر می‌رسید که آگاه بود که او را به عنوان گناه خوار دولت ترامپ معرفی می‌کردند - و آماده بود تا در صورت امکان، پیامدهای خود را انکار کند، مبهم کند، و از عواقب رهایی یابد. (مثلاً در یک مقطع، او ادعا کرد که یک خط سؤال «خوب نیست.») یکی از سطرهای اولیه سؤالات بر گنجاندن Megaspeed در «فهرست موجودیت» متمرکز بود، که گسل اولیه بین Lutnick و وزیر خزانه داری Scott Bessent بود. ادعای کلی این است که Lutnick قرار دادن Megaspeed را در لیست نهادها به تعویق انداخت، که عملاً",
+      "source": "Rolling Stone",
+      "source_datetime_fa": "۲۷ آذر • ۰۰:۰۵",
+      "source_date_raw": "2026-12-17T20:35:03+00:00",
+      "category": "هوش مصنوعی مولد",
+      "tags": [
+        "هوش مصنوعی",
+        "Nvidia",
+        "تراشه"
+      ],
+      "link": "https://www.rollingstone.com/politics/politics-news/howard-lutnick-senate-hearing-nvidia-scandal-1235678462/"
+    },
     {
       "hash": "88d62a17ea47f8fa",
       "webpage_persian_date": "۲۷ آذر ۱۴۰۵",
@@ -1625,166 +1785,6 @@
         "موسیقی"
       ],
       "link": "https://www.billboard.com/music/awards/2026-game-awards-viewership-record-global-livestreams-1236409306/"
-    },
-    {
-      "hash": "5fb88f4251e82f10",
-      "webpage_persian_date": "۲۷ آذر ۱۴۰۵",
-      "webpage_gregorian_date": "۱۸ December ۲۰۲۶",
-      "webpage_publish_time": "۲۲:۱۰",
-      "topic": "مدیا و هنر",
-      "title": "تماشای تسلط فیبی بریجرز بر استودیو الکتریک لیدی برای مجموعه زنده سه آهنگ سینمایی «آخر هفته گمشده»",
-      "summary": "ویدیوهای فیبی بریجرز که آهنگ‌هایی از آلبوم جدیدش، آخر هفته گمشده را اجرا می‌کند، اکنون که تلفن‌های او را در نمایش‌هایش ممنوع کرده است، نادرتر است، اما این هنرمند راک ایندی‌راک فقط سه نفر را پیش از تعطیلات به طرفداران هدیه داد. فیبی بریجرز مرتبط مخفیانه یک آلبوم نمایشی 57 دقیقه‌ای گمشده آخر هفته را به میان طرفداران برده است. سازمان دیده بان بریجرز سه ویدیوی هنرمندانه گرفته شده از خودش را در حال خواندن The Governors Waltz، Bobby و Long Lost Weekend ترکیبی از Lost Weekend و Lost Weekend (تکرار) از LP زنده در استودیو Electric Lady در شهر نیویورک در روز پنجشنبه (دسامبر) رونمایی کرد. 17). او را در اجراها توسط گروه کر جوانان بروکلین همراهی می‌کند که صدای کروبی آن همراه با نورپردازی بد خلق و زوایای دوربین تجربی، مجموعه مینی را به یک تجربه سینمایی ارتقا می‌دهد. ما خوب خواهیم بود، من و تو/ تو من را دوست داری و من هرگز اجازه نخواهم داد فراموش کنی، هنوز، بریجرز در 30 ثانیه پایانی آخرین ویدیو تقریباً زمزمه می کند و در حالی که به گروه کر کودکان نگاه می کند و به آنها در خواندن یک دور آواز می پیوندد، لبخند می زند. این ویدیوها در حالی منتشر می‌شوند که بریجرز در توری برای حمایت از Lost Weekend، که در رتبه دوم بیلبورد 200 قرار گرفت و نامزد دریافت آلبوم سال در گرمی سال آینده شد، در حال برگزاری است. یک روز قبل از به اشتراک گذاشتن اجراهای Electric Lady، او یک مجموعه 47 آهنگی از دموهای ساخت Lost Weekend را آپلود کرد. تور گمشده بریجرز نیز مانند تور نمایش های آکوستیک او در تابستان امسال بدون تلفن همراه است. در گفتگو با لوسی داکوس و جولین بیکر برای مصاحبه منتشر شده در دسامبر. در 8، او به این موضوع فکر کرد که چگونه تجربه نمایش‌های",
-      "source": "Billboard",
-      "source_datetime_fa": "۲۶ آذر • ۲۲:۰۲",
-      "source_date_raw": "2026-12-17T18:32:14+00:00",
-      "category": "سینما و سریال",
-      "tags": [
-        "موسیقی"
-      ],
-      "link": "https://www.billboard.com/music/music-news/phoebe-bridgers-lost-weekend-electric-lady-live-set-videos-1236409295/"
-    },
-    {
-      "hash": "27834e08f2967d2b",
-      "webpage_persian_date": "۲۷ آذر ۱۴۰۵",
-      "webpage_gregorian_date": "۱۸ December ۲۰۲۶",
-      "webpage_publish_time": "۲۲:۱۰",
-      "topic": "مدیا و هنر",
-      "title": "فاکس نیوز با ترکیب آخر هفته، سریال Mysteries After Dark گرگ گاتفلد را راه اندازی خواهد کرد.",
-      "summary": "فاکس نیوز در حال تغییر بخشی از مجموعه آخر هفته خود است و قصد دارد مجموعه جدیدی از گرگ گاتفلد را به عصر شنبه اضافه کند و تری گودی را به صبح های یکشنبه منتقل کند. Greg Gutfeld’s Mysteries After Dark در ساعت 10 شب پخش می شود. اسرار بعد از تاریکی از گرگ گاتفلد در ساعت 10 شب پخش می‌شود. اسلات ET در روزهای شنبه از 16 ژانویه شروع می شود. در مجموعه مصاحبه‌های انفرادی، مجری شب‌های هفته، طنز بی‌احترامی، دیدگاه غیرمتعارف و دوز سالمی از شک و تردید را به موارد مرموز، غیرقابل توضیح و خارق‌العاده در شبکه ارائه می‌کند. این سریال به پدیده هایی مانند بشقاب پرنده ها و برخوردهای ماوراء طبیعی می پردازد. به عنوان بخشی از تغییرات، فاکس نیوز شنبه شب با جیمی فایلا به ساعت 9 بعد از ظهر منتقل می شود. ET و My View با لارا ترامپ به یکشنبه‌ها عصر ساعت 9 شب منتقل می‌شوند. ET. در ددلاین گودی تماشا کنید، برنامه‌ای که نمایشش آن زمان یکشنبه را اشغال کرده است، با تری گودی ساعت 10 صبح به وقت شرقی به صبح یکشنبه در آمریکا خواهد رفت. جایگزین معاملات آتی صبح یکشنبه می شود. ماریا بارتیرومو، مجری قدیمی آن، تابستان گذشته از شبکه خارج شد. فاکس نیوز همچنین وظایف مجری عایشه حسنی، خبرنگار کاخ سفید را به روزهای شنبه و یکشنبه از ظهر تا ساعت 2 بعد از ظهر گسترش خواهد داد. ET با The Live Desk با عایشه حسنی. ابتدا Variety تغییرات را گزارش کرد. هشدارهای اخبار فوری ما را دریافت کنید و صندوق ورودی خود را راضی نگه دارید. نظرات در مورد Deadline هالیوود نظارت می شود. بنابراین از موضوع خارج نشوید، جعل هویت کسی نباشید و حقایق خود را اشتباه نگیرید.",
-      "source": "Deadline",
-      "source_datetime_fa": "۲۶ آذر • ۲۲:۰۵",
-      "source_date_raw": "2026-12-17T18:35:52+00:00",
-      "category": "هوش مصنوعی مولد",
-      "tags": [
-        "رسانه",
-        "هنر"
-      ],
-      "link": "https://deadline.com/2026/12/fox-news-greg-gutfeld-weekend-1237253342/"
-    },
-    {
-      "hash": "714364835a12d728",
-      "webpage_persian_date": "۲۷ آذر ۱۴۰۵",
-      "webpage_gregorian_date": "۱۸ December ۲۰۲۶",
-      "webpage_publish_time": "۲۲:۱۰",
-      "topic": "مدیا و هنر",
-      "title": "فیلم The Thomas Crown Affair مایکل بی جردن در حال انتشار Imax 70MM",
-      "summary": "انحصاری: پس از تجارت عظیم Imax 70MM برای The Odyssey و آینده Dune: Part Three، تریلر عاشقانه مایکل بی جردن از استودیوی آمازون MGM، The Thomas Crown Affair در IMAX 70MM اکران خواهد شد و در تاریخ 5 مارس 2027 در سینماها اکران خواهد شد. ] The Thomas Crown Affair یک محصول Outlier Society، Atlas Entertainment و Toberoff است. Watch on Deadline توسط جوردن و الیزابت راپوسو از Outlier Society، مارک توبروف از Toberoff Productions، پاتریک مک کورمیک، و چارلز روون از Atlas Entertainment، در The Thomas Crown Affair همچنین کنت برانا، آدریا آرجونا، لیلی گلادستون، دانایلو و پیانا در آن ایفای نقش می‌کنند. درو پیرس و لزلی دیکسون کرت ویمر فیلمنامه را نوشته اند. داستان توسط آلن آر تراستمن و متیو مایکل کارناهان است. این فیلم بر اساس آلن آر. فیلمنامه تراستمن برای فیلم اصلی 1968 با بازی استیو مک کوئین. جیسون هال و آلن آر تراستمن تهیه کننده اجرایی هستند. هشدارهای اخبار فوری ما را دریافت کنید و صندوق ورودی خود را راضی نگه دارید. نظرات در مورد Deadline هالیوود نظارت می شود. بنابراین از موضوع خارج نشوید، جعل هویت کسی نباشید و حقایق خود را اشتباه نگیرید.",
-      "source": "Deadline",
-      "source_datetime_fa": "۲۶ آذر • ۲۲:۰۳",
-      "source_date_raw": "2026-12-17T18:33:40+00:00",
-      "category": "هوش مصنوعی مولد",
-      "tags": [
-        "سینما"
-      ],
-      "link": "https://deadline.com/2026/12/michael-b-jordan-thomas-crown-affair-1237253348/"
-    },
-    {
-      "hash": "e5891dd0b85dceee",
-      "webpage_persian_date": "۲۷ آذر ۱۴۰۵",
-      "webpage_gregorian_date": "۱۸ December ۲۰۲۶",
-      "webpage_publish_time": "۲۲:۱۰",
-      "topic": "مدیا و هنر",
-      "title": "دیلن اوبراین دوباره با «ارسال کمک» هلمر سام ریمی در بازسازی «جادویی» خود برای Lionsgate",
-      "summary": "اختصاصی: دیلن او برین در حال مذاکره نهایی برای بازی در جادو است، سام ریمی در حال تخیل دوباره رمان ترسناک روانشناختی ویلیام گلدمن در سال 1976 برای Lionsgate است. پس از اینکه این زوج در فیلم Send Help، کمدی ترسناک بقای اخیر ریمی برای بیستمین بار، با بازی O Brien و Rachel McAdams، O Brien دوباره با Raimi همکاری می کند. فیلم که مورد تحسین منتقدان قرار گرفت [ ] جزئیات مربوط به برداشت ریمی از Magic مخفی نگه داشته شده است. در کتاب گلدمن، یک متخصص بطن‌شناس که وقتی به سمت Catskills عقب‌نشینی می‌کند، خود را تحت کنترل آدمک مخرب و بد دهن خود می‌بیند، جایی که دوباره با شعله‌ای قدیمی وصل می‌شود. داستان های مرتبط بازیگران ایند ناوارت و پل فیگ تیم در تظاهر به انطباق به عنوان Lionsgate Lands Temple Fury Book In Big Pre-Holiday Deal; کریستینا هادسون در حال تطبیق اخبار Skydance، سهام رسانه‌ها از بازار دور می‌شوند چون هوش مصنوعی مخزن فناوری با نرخ بهره پیش می‌رود. پیش از این، این کتاب به عنوان یک فیلم محبوب سال 1978 برای فاکس قرن بیستم به کارگردانی ریچارد آتن‌برو و با بازی آنتونی هاپکینز به‌عنوان دل‌باز اقتباس شده بود. Watch on Deadline در حال حاضر، Raimi در استرالیا در مرحله پیش تولید است. این فیلمساز به ددلاین گفت، من از اینکه یک بار دیگر با دیلن او برین کار می کنم، هیجان زده هستم. او یکی از با استعدادترین بازیگران نسل خود است و من مشتاقانه منتظرم ببینم او با این نقش پیچیده و خوشمزه چه می کند. Magic قرار است در این داستان عاشقانه وحشتناک، مخاطبان را در لبه صندلی خود نگه دارد. رایمی، خالق فرنچایز Evil Dead و کارگردان سه گانه مرد عنکبوتی با بازی توبی مگوایر در دهه 2000، در کنار روی لی این پروژه را تولید می کند، که همانطور که امروز",
-      "source": "Deadline",
-      "source_datetime_fa": "۲۶ آذر • ۲۲:۰۰",
-      "source_date_raw": "2026-12-17T18:30:00+00:00",
-      "category": "هوش مصنوعی مولد",
-      "tags": [
-        "هوش مصنوعی",
-        "سینما",
-        "بورس و طلا"
-      ],
-      "link": "https://deadline.com/2026/12/dylan-obrien-to-star-magic-sam-raimi-lionsgate-1237253247/"
-    },
-    {
-      "hash": "3aadf14227070de4",
-      "webpage_persian_date": "۲۷ آذر ۱۴۰۵",
-      "webpage_gregorian_date": "۱۸ December ۲۰۲۶",
-      "webpage_publish_time": "۲۲:۱۰",
-      "topic": "مدیا و هنر",
-      "title": "به گفته دواین جانسون، «جومانجی: جهان باز» یک فیلم کریسمس است",
-      "summary": "جانسون، کوین هارت، جک بلک و کارن گیلان برای آخرین ماجراجویی دوباره به هم می‌رسند و در عین حال فیلم «دانش‌دی» را برای مدتی شلوغ در گیشه دنبال می‌کنند. Jumanji: Open World فقط در 25 دسامبر اکران نمی شود - این یک فیلم کریسمس نیز است، بنابراین ستاره های آن را بگویید. سومین و آخرین فیلم این فرنچایز، بازی Jumanji را بر خلاف تکرارهای قبلی که بازیکنان را به بازی جذب کرده بودند، به دنیای واقعی رها می کند. دواین جانسون، کوین هارت، جک بلک و کارن گیلان برای آخرین بار، پس از جومانجی: به جنگل خوش آمدید و جومانجی: سطح بعدی 2017، برای آخرین بار بازگشتند. اوپن‌ورلد نیز در آستانه تعطیلات آخر هفته‌ای تاریخی در گیشه قرار می‌گیرد و Avengers: Doomsday و Dune: Part Three هر دو در روز جمعه اکران می‌شوند. داستان‌های مرتبط فیلم‌های انتقام‌جویان ستاره‌های انتقام‌جویان برای گوئینت پالترو (و دیگر طرفداران سردرگم MCU) توضیح‌دهنده روز قیامت می‌دهند. ما روز کریسمس هستیم و این چیز خوبی است. امیدوارم همه این آخر هفته به تئاتر بروند. جانسون روز چهارشنبه در اولین نمایش Open World در لس‌آنجلس به هالیوود ریپورتر گفت که به نظر می‌رسد آخر هفته افتتاحیه رکوردشکنی بزرگی خواهد بود و این یک چیز عالی برای تجارت ما است. وقتی مردم به سینما می روند، و اگر در سینما اوقات خوبی داشته باشند، دوباره برمی گردند. و آنها باز خواهند گشت. امیدوارم آنها فیلم کوچک ما Jumanji را در روز کریسمس ببینند و این چیز خوبی است.",
-      "source": "Hollywood Reporter",
-      "source_datetime_fa": "۲۶ آذر • ۲۲:۰۹",
-      "source_date_raw": "2026-12-17T18:39:02+00:00",
-      "category": "هوش مصنوعی مولد",
-      "tags": [
-        "سینما"
-      ],
-      "link": "https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-christmas-movie-dwayne-johnson-dunesday-1236779354/"
-    },
-    {
-      "hash": "dac9ff2bd2920dd0",
-      "webpage_persian_date": "۲۷ آذر ۱۴۰۵",
-      "webpage_gregorian_date": "۱۸ December ۲۰۲۶",
-      "webpage_publish_time": "۲۲:۱۰",
-      "topic": "مدیا و هنر",
-      "title": "دیلن اوبراین برای به‌روزرسانی مدرن فیلم ترسناک Ventriloquist Dummy «Magic» دوباره با سم ریمی متحد می‌شود.",
-      "summary": "لاینزگیت در حال بازسازی فیلم ترسناک سال 1978 با بازی آنتونی هاپکینز است. متن لوگوی دیلن اوبراین در حال گفتگو است تا برای جادوی ترسناک بیشتر با سام ریمی متحد شود. این بازیگر که در اوایل سال جاری در فیلم بازگشتی کارگردان به نام Send Help بازی کرد، در فیلم Lionsgate که در سال 1978 از فیلم کلاسیک ترسناک Magic ساخته شد، بازی خواهد کرد. رایمی کارگردانی این فیلم را برعهده دارد که بر اساس رمانی از ویلیام گلدمن ساخته شده و فیلمنامه‌ای توسط مارک سوئیفت و دامیان شانون نوشته شده است که نویسنده فیلمنامه Send Help نیز هستند. این پروژه در آستانه آغاز تولید اوایل سال آینده در استرالیا است. مجیک با بازی آنتونی هاپکینز در نقش کورکی، شعبده‌بازی که در کنار آدمک بطن‌لوکیست‌اش، یعنی Fats نفرت‌انگیز و عاقلانه، به شهرت می‌رسد. شعبده باز که با چشم انداز امضای قرارداد شبکه ای برای نمایش خود روبرو می شود، اما از ترس آشکار شدن وضعیت روانی شکننده خود، به سمت Catskills حرکت می کند، جایی که سعی می کند دوباره با عشق دبیرستانی ارتباط برقرار کند، حتی زمانی که Fats شروع به کنترل قتل عام می کند. در این فیلم آن مارگرت و برگس مردیت نیز بازی کردند. داستان‌های مرتبط فیلم‌ها فیلم استیفن کینگ یاس در دست ساخت از فیلم‌های مقصد نهایی، سام ریمی فیلم‌های رید برنی در همه برنامه‌های تلویزیونی مورد علاقه شما بود. سپس تکان دهنده ترین نقش سال آمد این پروژه از دولت استرالیا حمایت اعتبار مالیاتی دریافت می کند. طبق Lionsgate، توسط دولت استرالیای غربی از طریق Screenwest's Western Australian's Production Attraction Incentive و توسط دولت استرالیا از طریق Offset موقعیت مکانی که توسط Screen Australia اداره می شود، پشتیبانی می شود. فیلمبرداری در استودیو فیلم پرث و در منطقه پرث انجام خواهد شد.",
-      "source": "Hollywood Reporter",
-      "source_datetime_fa": "۲۶ آذر • ۲۲:۰۱",
-      "source_date_raw": "2026-12-17T18:31:48+00:00",
-      "category": "هوش مصنوعی مولد",
-      "tags": [
-        "سینما"
-      ],
-      "link": "https://www.hollywoodreporter.com/movies/movie-news/dylan-obrien-to-reunite-with-sam-raimi-magic-1236779395/"
-    },
-    {
-      "hash": "e705fcd62bc80f10",
-      "webpage_persian_date": "۲۷ آذر ۱۴۰۵",
-      "webpage_gregorian_date": "۱۸ December ۲۰۲۶",
-      "webpage_publish_time": "۲۲:۰۰",
-      "topic": "فناوری و هوش مصنوعی",
-      "title": "میسترال با دو مدل جدید تسلط آشکار هوش مصنوعی چین را هدف قرار داده است",
-      "summary": "استارت‌آپ فرانسوی Mistral دو مدل کوچک‌تر و بسیار توانمند با وزن باز منتشر کرده است که با رقبای چینی از نظر عملکرد و کارایی رقابت می‌کنند، زیرا هدف خود را برای پیشروی در مرزهای هوش مصنوعی قرار داده است. Stock به TechCrunch گفت: \"این دو مدل به طور قابل توجهی مرز مدل های وزن باز را پیش می برند.\" سطح هوشی که به دست می آورید برای اندازه مدل ها بی سابقه است. این عرضه تنها چهار ماه پس از عرضه آخرین مدل پرچمدار Mistral Flash 4 انجام می شود و میسترال را با دو مدل ارزان قیمت و توانمندی بسیار بالاتر از رقبای چینی قرار می دهد. استوک گفت: Mistral Nano تنها یک دهم اندازه مدل‌های مرزی استاندارد است، اما با این حال از مدل‌های بزرگ‌تری مانند Inkling 2 Small از Thinking Machines با «حاشیه خوب با شش برابر پارامترهای کمتر» بهتر عمل می‌کند. He also noted that Mistral Nano is on par, performance-wise, with Anthropic’s Claude Haiku 5.5. According to an evaluation from Artificial Analysis, Flash 5 even beats Amazon’s impressive new Ergo model on the intelligence index. As for the Chinese competition, Mistral Flash 5 is on par with DeepSeek’s V4.1 Flash, but not yet as capable as Moonshot’s Kimi K3.1. به گفته Stock، اما در پارامترهای 422B، آخرین مدل Mistral هفت برابر کوچکتر از Kimi است، که ممکن است دلیلی برای تغییر در کسب و کارها ایجاد کند. هر دو مدل از ابتدا با همکاری انویدیا از قبل آموزش داده شده بودند، که استوک می گوید برای معماری جدید ضروری است. مدیر اجرایی گفت Mistral تاکید زیادی بر \"مکانیسم توجه\" مدل‌ها دارد تا آنها را برای سکانس‌های طولانی و عاملی مناسب‌تر کند. استوک می‌گوید که نانو برای کارهای با فرکانس بالا که به توکن‌های زیادی مانند تجزیه و تحلیل اسناد نیاز دارد، مناسب‌تر است. از سوی",
-      "source": "TechCrunch AI",
-      "source_datetime_fa": "۲۶ آذر • ۲۱:۵۹",
-      "source_date_raw": "2026-12-17T18:29:37+00:00",
-      "category": "هوش مصنوعی مولد",
-      "tags": [
-        "هوش مصنوعی",
-        "Anthropic",
-        "Nvidia",
-        "امنیت سایبری"
-      ],
-      "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
-    },
-    {
-      "hash": "3559ce399622126b",
-      "webpage_persian_date": "۲۷ آذر ۱۴۰۵",
-      "webpage_gregorian_date": "۱۸ December ۲۰۲۶",
-      "webpage_publish_time": "۲۲:۰۰",
-      "topic": "فناوری و هوش مصنوعی",
-      "title": "نکاتی از شهادت هاوارد لوتنیک در سنا",
-      "summary": "وزیر بازرگانی به دنبال رد مقصر در بازجویی های دو حزبی بود و گفت که معتقد است آلیس هوانگ، مدیر سابق Megaspeed که با مدیر اجرایی Nvidia رابطه داشته است، به زودی متهم خواهد شد.",
-      "source": "NYT Tech",
-      "source_datetime_fa": "۲۶ آذر • ۲۱:۵۴",
-      "source_date_raw": "2026-12-17T18:24:56+00:00",
-      "category": "هوش مصنوعی مولد",
-      "tags": [
-        "Nvidia"
-      ],
-      "link": "https://www.nytimes.com/2026/12/17/technology/howard-lutnick-megaspeed-nvidia-testimony-takeaways.html"
-    },
-    {
-      "hash": "c04a1d4d4229e618",
-      "webpage_persian_date": "۲۷ آذر ۱۴۰۵",
-      "webpage_gregorian_date": "۱۸ December ۲۰۲۶",
-      "webpage_publish_time": "۲۲:۰۰",
-      "topic": "فناوری و هوش مصنوعی",
-      "title": "رای گیری سنا برای لغو وتوی ترامپ بر لایحه اپشتین پس از تصویب طرح مجلس - زنده",
-      "summary": "If the bill passes in both chambers it will become law despite Trump’s veto Full report: House votes to override Trump’s veto of Epstein Files Transparency Act Sign up for the Breaking News US email The House debate on overriding Donald Trump ’s 11th-hour veto of a bill that would have accelerated the release of additional files held by his administration related to Jeffrey Epstein will kick off at 9am ET . That will be followed by the vote which is scheduled for 10.15am . Under Article 1, Section 7 of the US constitution, Congress can override the president’s veto with a two-thirds vote in both chambers. For 4 years, the Biden Administration did NOTHING on Epstein, primarily because his friends were all Democrats. On the other hand, for the Last 2 years, the DOJ was consumed with Epstein, releasing millions of pages of documents, all on display, and easy to view. The DOJ will again be consumed if my rather courageous VETO of this completely Unconstitutional Bill is overturned - And I will VETO again and again if it is resubmitted. I wanted to hear the alleged victims testify, under oath, but sadly, they refused to do so. Everyone thought that was the end of this years long saga. But apparently, it wasn’t. Our Country has many other things to do, and many crimes to fight. Continue reading...",
-      "source": "The Guardian AI",
-      "source_datetime_fa": "۲۶ آذر • ۲۱:۵۹",
-      "source_date_raw": "2026-12-17T18:29:32+00:00",
-      "category": "سیاست و دیپلماسی",
-      "tags": [
-        "فناوری",
-        "نوآوری"
-      ],
-      "link": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates"
     }
   ]
 }
