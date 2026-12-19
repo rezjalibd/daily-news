@@ -3,8 +3,26 @@
   "home_page_url": "https://news.recart.ir/",
   "feed_url": "https://news.recart.ir/feed.json",
   "description": "فید یکپارچه اخبار روزانه، فناوری و رسانه",
-  "last_updated": "2026-12-19T03:00:45.607177+00:00",
+  "last_updated": "2026-12-19T03:10:32.970493+00:00",
   "items": [
+    {
+      "hash": "aadca3f2c093bbc1",
+      "webpage_persian_date": "۲۸ آذر ۱۴۰۵",
+      "webpage_gregorian_date": "۱۹ December ۲۰۲۶",
+      "webpage_publish_time": "۰۶:۴۰",
+      "topic": "عمومی و ایران",
+      "title": "تابناک: هزینه شب یلدا برای یک خانواده چهارنفره به ۱۱ میلیون تومان رسید",
+      "summary": "سایت تابناک در گزارشی نوشت برگزاری یک شب‌نشینی ساده یلدا برای یک خانواده چهارنفره حدود ۱۱ میلیون تومان هزینه دارد؛ رقمی که به نوشته این رسانه، نزدیک به نیمی از حقوق ماهانه یک کارگر است.",
+      "source": "Iran International",
+      "source_datetime_fa": "۲۸ آذر • ۰۶:۲۴",
+      "source_date_raw": "2026-12-19T02:54:44+00:00",
+      "category": "جامعه و رویدادها",
+      "tags": [
+        "رویداد",
+        "گزارش"
+      ],
+      "link": "https://www.iranintl.com/202612196764"
+    },
     {
       "hash": "16fd3a9d092ebae0",
       "webpage_persian_date": "۲۸ آذر ۱۴۰۵",
@@ -1763,23 +1781,6 @@
         "گزارش"
       ],
       "link": "https://www.iranintl.com/202612186258"
-    },
-    {
-      "hash": "754e8c85e4b30365",
-      "webpage_persian_date": "۲۸ آذر ۱۴۰۵",
-      "webpage_gregorian_date": "۱۹ December ۲۰۲۶",
-      "webpage_publish_time": "۰۱:۱۰",
-      "topic": "عمومی و ایران",
-      "title": "جهانبخش پازوکی، ترانه‌سرا و آهنگساز سرشناس موسیقی ایران درگذشت",
-      "summary": "جهانبخش پازوکی شاعر، ترانه‌سرا، آهنگساز، تنظیم‌کننده و نوازنده چندین ساز، در ۸۹ سالگی درگذشت. جهانبخش پازوکی که پس از انقلاب ۵۷ مانند بسیاری از هنرمندان مجبور به ترک ایران شد، در لس‌آنجلس در ایالات متحده زندگی می‌کرد و همانجا نیز درگذشت.",
-      "source": "Iran International",
-      "source_datetime_fa": "۲۷ آذر • ۲۲:۳۲",
-      "source_date_raw": "2026-12-18T19:02:53+00:00",
-      "category": "موسیقی و هنر",
-      "tags": [
-        "موسیقی"
-      ],
-      "link": "https://www.iranintl.com/202612186737"
     }
   ]
 }
