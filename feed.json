@@ -3,8 +3,26 @@
   "home_page_url": "https://news.recart.ir/",
   "feed_url": "https://news.recart.ir/feed.json",
   "description": "فید یکپارچه اخبار روزانه، فناوری و رسانه",
-  "last_updated": "2026-12-19T22:50:34.996766+00:00",
+  "last_updated": "2026-12-19T23:00:37.883217+00:00",
   "items": [
+    {
+      "hash": "8637aefbdfd9a986",
+      "webpage_persian_date": "۲۹ آذر ۱۴۰۵",
+      "webpage_gregorian_date": "۲۰ December ۲۰۲۶",
+      "webpage_publish_time": "۰۲:۳۰",
+      "topic": "مدیا و هنر",
+      "title": "کجا می توان قسمت کریسمس 2026 Timothée Chalamet 'SNL' را به صورت زنده به صورت آنلاین پخش کرد",
+      "summary": "مهمان موزیکال Charli xcx به چهارمین مجری در آخرین قسمت \"Saturday Night Live\" سال پیوست. اگر محصول یا خدماتی را که به طور مستقل بررسی شده را از طریق پیوندی در وب سایت ما خریداری کنید، هالیوود ریپورتر ممکن است کمیسیون وابسته دریافت کند. بین اکران سینمایی Dune: Part Three در روز جمعه و چهارمین کنسرت میزبانی SNL او در روز شنبه، Timothée Chalamet آخر هفته را سپری می کند. مهمان چهار بار چارلی xcx به او برای قسمت سالانه کریسمس می پیوندد. مثل همیشه، قسمت 19 دسامبر - فینال 2026 - ساعت 20:30 پخش خواهد شد. PT/11:30 pm ET در NBC، برای پخش مستقیم از طریق DirecTV (با یک دوره آزمایشی رایگان پنج روزه)، Fubo (با یک دوره آزمایشی رایگان پنج روزه)، Sling یا Hulu + Live TV در دسترس است. این قسمت همچنین به صورت زنده در Peacock پخش خواهد شد، و در حالی که این سرویس به تنهایی یک آزمایش رایگان ارائه نمی‌دهد، مشتریان می‌توانند دو ماه رایگان از Peacock را با هر یک از بسته‌های امضای DirecTV که نسخه آزمایشی رایگان فوق‌الذکر را ارائه می‌کنند، درخواست کنند. داستان های مرتبط بعدی چیز بزرگ گریس ریتر قبلاً اینترنت دارد می خندد. اکنون او تلویزیون SNL را بر عهده می گیرد. Jackson At a Glance: How to Watch Timothée Chalamet Host Saturday Night Live اپیزود Chalamet از Saturday Night Live در 19 دسامبر ساعت 8:30 بعد از ظهر اولین نمایش را دارد. PT/11:30 بعد از ظهر ET در NBC. از آنجایی که SNL در NBC پخش می‌شود، قسمت‌ها نیز برای تماشای زنده در هر سرویس پخشی که شبکه مذکور را ارائه می‌کند، از جمله DirecTV (با یک دوره آزمایشی رایگان پنج روزه)، Fubo (با پنج روز آزمایشی رایگان)، Sling و Hulu + Live TV در دسترس است.",
+      "source": "Hollywood Reporter",
+      "source_datetime_fa": "۲۹ آذر • ۰۲:۳۰",
+      "source_date_raw": "2026-12-19T23:00:00+00:00",
+      "category": "هوش مصنوعی مولد",
+      "tags": [
+        "رسانه",
+        "هنر"
+      ],
+      "link": "https://www.hollywoodreporter.com/tv/tv-news/watch-timothee-chalamet-snl-christmas-episode-dec-2026-free-1236780502/"
+    },
     {
       "hash": "d51f982023927014",
       "webpage_persian_date": "۲۹ آذر ۱۴۰۵",
@@ -1758,23 +1776,6 @@
         "سینما"
       ],
       "link": "https://variety.com/2026/film/features/curry-barker-chris-rock-obsession-movies-sex-1236976868/"
-    },
-    {
-      "hash": "5174d76faa3b5e48",
-      "webpage_persian_date": "۲۹ آذر ۱۴۰۵",
-      "webpage_gregorian_date": "۲۰ December ۲۰۲۶",
-      "webpage_publish_time": "۲۰:۲۰",
-      "topic": "عمومی و ایران",
-      "title": "«رالی بابانوئل»؛ چرا بازارهای سهام اوایل سال نو میلادی رشد می‌کنند؟",
-      "summary": "بررسی یورونیوز از داده‌های ۲۰ سال گذشته بازارهای سهام نشان می‌دهد که شاخص‌های اصلی بورس اروپا در فصل تعطیلات پایان سال میلادی، به‌طور متوسط بازده بالاتری نسبت به همتایان آمریکایی خود داشته‌اند.",
-      "source": "Euronews Persian",
-      "source_datetime_fa": "۲۸ آذر • ۲۰:۱۶",
-      "source_date_raw": "2026-12-19T16:46:01+00:00",
-      "category": "استارتاپ و سرمایه‌گذاری",
-      "tags": [
-        "بورس و طلا"
-      ],
-      "link": "https://parsi.euronews.com/2026/12/19/santa-claus-rally-european-stock-markets-outperform-wall-street"
     }
   ]
 }
