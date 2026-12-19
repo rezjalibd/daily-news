@@ -3,8 +3,43 @@
   "home_page_url": "https://news.recart.ir/",
   "feed_url": "https://news.recart.ir/feed.json",
   "description": "فید یکپارچه اخبار روزانه، فناوری و رسانه",
-  "last_updated": "2026-12-19T12:10:35.259360+00:00",
+  "last_updated": "2026-12-19T12:20:32.853101+00:00",
   "items": [
+    {
+      "hash": "bb09912f55b353e0",
+      "webpage_persian_date": "۲۸ آذر ۱۴۰۵",
+      "webpage_gregorian_date": "۱۹ December ۲۰۲۶",
+      "webpage_publish_time": "۱۵:۵۰",
+      "topic": "عمومی و ایران",
+      "title": "«اروپا امشب»؛ جمع‌بندی سال ۲۰۲۶ اروپا، گسترش به شرق، چرخش به راست و نگاهی دوباره به بریتانیا",
+      "summary": "نگاهی به رویدادهای سرنوشت‌ساز اروپا در ۲۰۲۶: دور نهایی مذاکرات عضویت اوکراین در اتحادیه، چارچوب تازه پناهندگی amid عبورهای مرگبار دریایی، انتخابات اسپانیا، اوج‌گیری AfD، المپیک ایتالیا و گرایش اروپایی نخست‌وزیر بریتانیا، اندی برنهام. از بروکسل کریسمس‌تان مبارک؛ تا ۱۱ ژانویه ۲۰۲۷.",
+      "source": "Euronews Persian",
+      "source_datetime_fa": "۲۸ آذر • ۱۵:۴۴",
+      "source_date_raw": "2026-12-19T12:14:58+00:00",
+      "category": "سیاست و دیپلماسی",
+      "tags": [
+        "روابط بین‌الملل"
+      ],
+      "link": "https://parsi.euronews.com/2026/12/19/europe-tonight-europes-defining-2026-in-review-expanding-east-shifting-right-and-glancing"
+    },
+    {
+      "hash": "c64074dc602da282",
+      "webpage_persian_date": "۲۸ آذر ۱۴۰۵",
+      "webpage_gregorian_date": "۱۹ December ۲۰۲۶",
+      "webpage_publish_time": "۱۵:۵۰",
+      "topic": "عمومی و ایران",
+      "title": "«به من دست نزن»؛ ۷ سال پس از خودسوزی دختر آبی، جیمی‌جامپ زن به سلامت از استادیوم خارج شد",
+      "summary": "ویدیوهای منتشر شده در فضای مجازی از لحظه ورود تماشاگر زن در جریان بازی استقلال و فجرسپاسی، در آغوش گرفتن یاسر آسانی و در ادامه برخورد نیروهای انتظامی با این دختر جیمی‌جامپ، با واکنش‌های مختلفی مواجه شده است.",
+      "source": "Iran International",
+      "source_datetime_fa": "۲۸ آذر • ۱۵:۳۳",
+      "source_date_raw": "2026-12-19T12:03:39+00:00",
+      "category": "جامعه و رویدادها",
+      "tags": [
+        "رویداد",
+        "گزارش"
+      ],
+      "link": "https://www.iranintl.com/202612197174"
+    },
     {
       "hash": "0df97c38b67c593c",
       "webpage_persian_date": "۲۸ آذر ۱۴۰۵",
@@ -1752,41 +1787,6 @@
         "نوآوری"
       ],
       "link": "https://digiato.com/car-news/mansorys-black-and-gold-lamborghini-revuelto-outpowers-the-sv"
-    },
-    {
-      "hash": "e51f97fa2695851e",
-      "webpage_persian_date": "۲۸ آذر ۱۴۰۵",
-      "webpage_gregorian_date": "۱۹ December ۲۰۲۶",
-      "webpage_publish_time": "۱۲:۵۰",
-      "topic": "فناوری و هوش مصنوعی",
-      "title": "محقق گوگل دیپ‌مایند پس از استعفا، درباره وقوع چرنوبیل هوش مصنوعی هشدار داد",
-      "summary": "منظور او وقوع فاجعه‌ای است که می‌تواند نظر عموم مردم و سیاست‌مداران را درباره هوش مصنوعی به‌کلی متحول کند. The post محقق گوگل دیپ‌مایند پس از استعفا، درباره وقوع چرنوبیل هوش مصنوعی هشدار داد appeared first on دیجیاتو .",
-      "source": "Digiato",
-      "source_datetime_fa": "۲۸ آذر • ۱۱:۵۹",
-      "source_date_raw": "2026-12-19T08:29:23+00:00",
-      "category": "هوش مصنوعی مولد",
-      "tags": [
-        "هوش مصنوعی",
-        "Google"
-      ],
-      "link": "https://digiato.com/artificial-intelligence/google-deepmind-safety-researcher-resigns"
-    },
-    {
-      "hash": "11faa9e95787c4e2",
-      "webpage_persian_date": "۲۸ آذر ۱۴۰۵",
-      "webpage_gregorian_date": "۱۹ December ۲۰۲۶",
-      "webpage_publish_time": "۱۲:۵۰",
-      "topic": "فناوری و هوش مصنوعی",
-      "title": "انویدیا با RTX Mega Geometry دموی یک جنگل با ۶۰ میلیون گیاه متحرک را منتشر کرد",
-      "summary": "فناوری جدید انویدیا جنگلی عظیم را با رهگیری پرتو مسیر و نرخ فریم بالا ولی VRAM کمتر رندر می‌کند. The post انویدیا با RTX Mega Geometry دموی یک جنگل با ۶۰ میلیون گیاه متحرک را منتشر کرد appeared first on دیجیاتو .",
-      "source": "Digiato",
-      "source_datetime_fa": "۲۸ آذر • ۱۱:۴۵",
-      "source_date_raw": "2026-12-19T08:15:00+00:00",
-      "category": "فناوری و نوآوری",
-      "tags": [
-        "Nvidia"
-      ],
-      "link": "https://digiato.com/computers-hardware/nvidia-rtx-mega-geometry-forest-demo"
     }
   ]
 }
