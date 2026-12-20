@@ -3,8 +3,25 @@
   "home_page_url": "https://news.recart.ir/",
   "feed_url": "https://news.recart.ir/feed.json",
   "description": "فید یکپارچه اخبار روزانه، فناوری و رسانه",
-  "last_updated": "2026-12-20T18:00:56.180818+00:00",
+  "last_updated": "2026-12-20T18:10:48.110313+00:00",
   "items": [
+    {
+      "hash": "99b4156862f489ce",
+      "webpage_persian_date": "۳۰ آذر ۱۴۰۵",
+      "webpage_gregorian_date": "۲۱ December ۲۰۲۶",
+      "webpage_publish_time": "۲۱:۴۰",
+      "topic": "عمومی و ایران",
+      "title": "دولت عراق و اقلیم کردستان درباره تامین امنیت مرزها به توافق رسیدند",
+      "summary": "دولت عراق و دولت اقلیم کردستان بر سر تامین امنیت مرزهای بین‌المللی این کشور به توافق رسیدند. این توافق پس از آن حاصل شد که نخست‌وزیر عراق، به اعزام نیروهای نظامی برای در دست گرفتن کنترل میدان‌های نفتی تحت اداره کردها تهدید کرد.",
+      "source": "Iran International",
+      "source_datetime_fa": "۲۹ آذر • ۲۱:۲۸",
+      "source_date_raw": "2026-12-20T17:58:41+00:00",
+      "category": "امنیت سایبری و شبکه",
+      "tags": [
+        "امنیت سایبری"
+      ],
+      "link": "https://www.iranintl.com/202612201997"
+    },
     {
       "hash": "4b824f9e519f8094",
       "webpage_persian_date": "۳۰ آذر ۱۴۰۵",
@@ -1768,24 +1785,6 @@
         "Microsoft"
       ],
       "link": "https://www.engadget.com/2345397/change-these-outlook-settings-make-more-like-gmail/"
-    },
-    {
-      "hash": "b16b5f467a0588af",
-      "webpage_persian_date": "۲۹ آذر ۱۴۰۵",
-      "webpage_gregorian_date": "۲۰ December ۲۰۲۶",
-      "webpage_publish_time": "۱۷:۵۰",
-      "topic": "عمومی و ایران",
-      "title": "فرانسه از مسافران فرودگاه شارل دوگل برای تامین هزینه قطار سریع‌السیر مالیات می‌گیرد",
-      "summary": "مسافران پروازهای ورودی و خروجی فرودگاه شارل دوگل پاریس از آوریل ۲۰۲۷ مشمول پرداخت مالیات جدیدی به مبلغ یک یورو و هفت سنت خواهند شد؛ درآمدی که به تأمین هزینه احداث خط آهن جدید میان این فرودگاه و مرکز پایتخت فرانسه اختصاص خواهد یافت.",
-      "source": "Euronews Persian",
-      "source_datetime_fa": "۲۹ آذر • ۱۷:۴۹",
-      "source_date_raw": "2026-12-20T14:19:02+00:00",
-      "category": "جامعه و رویدادها",
-      "tags": [
-        "رویداد",
-        "گزارش"
-      ],
-      "link": "https://parsi.euronews.com/2026/12/20/france-new-air-passenger-tax-to-fund-paris-cdg-express-train"
     }
   ]
 }
