@@ -3,8 +3,63 @@
   "home_page_url": "https://news.recart.ir/",
   "feed_url": "https://news.recart.ir/feed.json",
   "description": "فید یکپارچه اخبار روزانه، فناوری و رسانه",
-  "last_updated": "2026-12-20T22:00:52.410426+00:00",
+  "last_updated": "2026-12-20T22:10:51.226095+00:00",
   "items": [
+    {
+      "hash": "b66e360a9346a8a7",
+      "webpage_persian_date": "۳۰ آذر ۱۴۰۵",
+      "webpage_gregorian_date": "۲۱ December ۲۰۲۶",
+      "webpage_publish_time": "۰۱:۴۰",
+      "topic": "عمومی و ایران",
+      "title": "دپورتیوو لاکرونیا ۰-۳ رئال مادرید؛ با دبل امباپه، رئال هم برد و به تعطیلات رفت",
+      "summary": "تیم فوتبال رئال مادرید هم مانند بارسلونا سال ۲۰۲۶ را با پیروزی به پایان رساند؛ شاگردان مورینیو در هفته هفدهم لالیگا با دبل امباپه و گل بلینگام، ۳ بر صفر دپورتیوو لاکرونیا را در خانه‌اش شکست دادند. دپورتیوو مقابل حریفی به‌مراتب برتر کار چندانی از پیش نبرد.",
+      "source": "Iran International",
+      "source_datetime_fa": "۳۰ آذر • ۰۱:۳۱",
+      "source_date_raw": "2026-12-20T22:01:21+00:00",
+      "category": "جامعه و رویدادها",
+      "tags": [
+        "رویداد",
+        "گزارش"
+      ],
+      "link": "https://www.iranintl.com/202612207237"
+    },
+    {
+      "hash": "9c0fbd1e016bbcaa",
+      "webpage_persian_date": "۳۰ آذر ۱۴۰۵",
+      "webpage_gregorian_date": "۲۱ December ۲۰۲۶",
+      "webpage_publish_time": "۰۱:۴۰",
+      "topic": "فناوری و هوش مصنوعی",
+      "title": "به \"Vulnpocalypse\" خوش آمدید، جایی که همه چیز آنلاین - که همه چیز است - می تواند به طور مخرب از راه دور کنترل شود | آنا اسپارگو رایان",
+      "summary": "Imagine how much it’s worth to hold an entire country’s food supply hostage. Can you see where this is going? They’re calling it the “Vulnpocalypse”. Driven by AI, designed to find and exploit vulnerabilities, it’s an unpronounceable word that’s here to take your morning coffee and your Sunday roast. This sounds like a joke and it is, but only because if I don’t make one I will have a panic attack. This is very, very serious. In the old days (2025), hackers were mostly interested in stealing data. With only a few key details, digital criminals could withdraw your money, take out loans in your name and steal your identity. Sign up for a weekly email featuring our best reads Anna Spargo-Ryan is the author of A Kind of Magic, The Gulf and The Paper House, and a winner of the Horne prize Continue reading...",
+      "source": "The Guardian AI",
+      "source_datetime_fa": "۳۰ آذر • ۰۱:۳۳",
+      "source_date_raw": "2026-12-20T22:03:31+00:00",
+      "category": "فناوری و نوآوری",
+      "tags": [
+        "فناوری",
+        "نوآوری"
+      ],
+      "link": "https://www.theguardian.com/technology/commentisfree/2026/dec/21/welcome-to-the-vulnpocalypse-ai-australia-cyber-attacks"
+    },
+    {
+      "hash": "61d86be8b2123b6c",
+      "webpage_persian_date": "۳۰ آذر ۱۴۰۵",
+      "webpage_gregorian_date": "۲۱ December ۲۰۲۶",
+      "webpage_publish_time": "۰۱:۴۰",
+      "topic": "فناوری و هوش مصنوعی",
+      "title": "Meta’s Muse Glimmer 1.5 عامل های کدنویسی هوش مصنوعی آفلاین را به مک بوک پرو 32 گیگابایتی و رایانه های شخصی ویندوزی پیشرفته می آورد.",
+      "summary": "یکی از جزئیات آشکارتر در نمایش متا از آخرین مدل هوش مصنوعی خود، در نوار منوی یک مک بوک پرو است. وای فای خاموش است. ادامه مطلب",
+      "source": "VentureBeat Tech",
+      "source_datetime_fa": "۳۰ آذر • ۰۱:۳۶",
+      "source_date_raw": "2026-12-20T22:06:47+00:00",
+      "category": "هوش مصنوعی مولد",
+      "tags": [
+        "هوش مصنوعی",
+        "Meta",
+        "عامل‌های هوشمند"
+      ],
+      "link": "https://venturebeat.com/technology/metas-muse-glimmer-1-5-brings-offline-ai-coding-agents-to-a-32gb-macbook-pro-and-high-end-windows-pcs"
+    },
     {
       "hash": "c559d6ed2fe7c31d",
       "webpage_persian_date": "۳۰ آذر ۱۴۰۵",
@@ -1730,61 +1785,6 @@
         "گزارش"
       ],
       "link": "https://www.bbc.com/persian/articles/cvwyy5pr4ky9o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "hash": "09d4fb3dc2e26f01",
-      "webpage_persian_date": "۳۰ آذر ۱۴۰۵",
-      "webpage_gregorian_date": "۲۱ December ۲۰۲۶",
-      "webpage_publish_time": "۲۰:۴۰",
-      "topic": "عمومی و ایران",
-      "title": "پاکستان از کشته شدن ۴ شهروند خود در حمله‌ای در سیستان و بلوچستان خبر داد",
-      "summary": "وزارت خارجه پاکستان از کشته شدن چهار شهروند این کشور و جراحت شدید دو نفر دیگر در حمله‌ای در سیستان و بلوچستان خبر داد و خواستار تحقیقات جامع و محاکمه عاملان آن شد. منابع محلی گزارش دادند این حمله مسلحانه در روستای درگس شهرستان دشتیاری رخ داده است.",
-      "source": "Iran International",
-      "source_datetime_fa": "۲۹ آذر • ۲۰:۰۵",
-      "source_date_raw": "2026-12-20T16:35:40+00:00",
-      "category": "هوش مصنوعی مولد",
-      "tags": [
-        "رویداد",
-        "گزارش"
-      ],
-      "link": "https://www.iranintl.com/202612209129"
-    },
-    {
-      "hash": "3c9cd8e1c3df86b8",
-      "webpage_persian_date": "۳۰ آذر ۱۴۰۵",
-      "webpage_gregorian_date": "۲۱ December ۲۰۲۶",
-      "webpage_publish_time": "۲۰:۴۰",
-      "topic": "فناوری و هوش مصنوعی",
-      "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
-      "summary": "به TechCrunch Mobility، مرکز شما برای آینده حمل و نقل و اکنون بیش از هر زمان دیگری، نقشی که هوش مصنوعی در آن ایفا می کند، خوش آمدید. هوش مصنوعی کودیاک در این ماه به نقطه عطف مهمی دست یافت، زمانی که راننده ایمنی انسانی را از کابین کامیون خودران خود بیرون کشید و تحویل بار تجاری بدون راننده برای ایکیا را تکمیل کرد. می‌خواستم برخی از افکار بنیان‌گذار و مدیرعامل Don Burnette را در مورد شرکت، برنامه‌های آتی و صنعتی که به مقاله من وارد نشد به اشتراک بگذارم. به عنوان مثال، وقتی از Burnette پرسیدم که آیا او تا به حال به این فکر کرده که آیا کودیاک به این هدف بدون راننده می‌رسد یا خیر، او در مورد اینکه چگونه یکی از چالش‌های بزرگ اثبات ایمنی کافی فناوری است صحبت کرد. من نقل قول او را در مورد آن در مقاله خود قرار دادم. اما سپس ادامه داد: «تیم تلاش قهرمانانه ای انجام داد، به خصوص برای اینکه در ضرب الاجلی که برای خود تعیین کرده بودیم، که چالش بزرگ و بزرگی بود، به نتیجه برسند. But yeah, I mean, for me, this is 18 years in the making, you know the culmination of my entire life s work. It’s still kind of soaking in a little bit.” Here are a few more nuggets, which I edited for clarity and brevity. Burnette on his interest in self-driving trucks: “I didn t really start thinking hard about trucks until 2015, the year before Otto. Most people forget or never knew, I was not an entrepreneur. I was not one of these people who are like, ‘I m gonna go and disrupt industries’ and all this stuff. I was like a tech nerd, a professor in the making, and I didn t really know what I wanted to do",
-      "source": "TechCrunch Main",
-      "source_datetime_fa": "۲۹ آذر • ۲۰:۳۵",
-      "source_date_raw": "2026-12-20T17:05:00+00:00",
-      "category": "هوش مصنوعی مولد",
-      "tags": [
-        "هوش مصنوعی"
-      ],
-      "link": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/"
-    },
-    {
-      "hash": "6546099d53835c3d",
-      "webpage_persian_date": "۳۰ آذر ۱۴۰۵",
-      "webpage_gregorian_date": "۲۱ December ۲۰۲۶",
-      "webpage_publish_time": "۲۰:۴۰",
-      "topic": "فناوری و هوش مصنوعی",
-      "title": "سقوط تاریخی انویدیا؛ ۲٫۹ تریلیون دلار از ارزش غول تراشه‌ساز جهان دود شد",
-      "summary": "ارزش سهام انویدیا در پی رسوایی مدیریتی و تحقیقات امنیت ملی در کمتر از دو ماه ۵۰ درصد کاهش یافت. بوکمارک اشتراک منبع: Bloomberg ارزش سهام انویدیا در پی رسوایی مدیریتی و تحقیقات امنیت ملی در کمتر از دو ماه ۵۰ درصد کاهش یافت. ارزش بازار انویدیا در مدت اندکی بیش از دو ماه به نصف کاهش یافت. غول طراحی تراشه که به بانک مرکزی هوش مصنوعی شهرت دارد، پس از اوج‌گیری تا نرخ ۲۴۳ دلار برای هر سهم در اوایل اکتبر (مهر و آبان)، اکنون حدود ۲٫۹ تریلیون دلار از ارزش بازار خود را از دست داد. بهای هر سهم روز سه‌شنبه با افت ۳٫۶ درصدی در سطح ۱۱۹٫۲۲ دلار بسته شد و روز چهارشنبه رشد اندک ۰٫۶ درصدی را ثبت کرد. به گزارش فایننشال تایمز ، افت ارزش سهام با تشدید نظارت‌ها بر هزینه‌کردهای حوزه‌ی هوش مصنوعی و یک رسوایی امنیتی هم‌زمان شده است. جنسن هوانگ هفته گذشته بابت رابطه‌ای خارج از چارچوب کاری با یکی از مدیران شرکتی مستقر در سنگاپور پوزش خواست. این شرکت سنگاپوری مظنون به قاچاق تراشه‌های هوش مصنوعی به چین است. مقام‌های ایالات متحده اکنون در حال بررسی نقش شرکت سنگاپوری مگاسپید در قاچاق پردازنده‌های گرافیکی انویدیا به چین هستند. تحقیقات روی احتمال ارتباط فردی به نام آلیس هوانگ با سرویس‌های اطلاعاتی چین متمرکز است. بروز بحران در ساختار مدیریتی این سازنده‌ی بزرگ تراشه، اعتماد سرمایه‌گذاران را نسبت به توانایی ادامه سرمایه‌گذاری‌های سنگین در زیرساخت‌های هوش مصنوعی متزلزل ساخت. راهبرد فروش پردازنده که در نهایت صرف آموزش مدل‌های رقیب چینی در داخل آن کشور یا در دیتاسنترها دیگر کشورها می‌شود، زیر ذره‌بین قرار دارد. واحد سنگاپور در سال ۲۰۲۵ درآمدی معادل ۱۰۴ میلیارد دلار ثبت کرد که رشد ۷۲ درصدی نسبت‌به سال قبل نشان می‌دهد. کاهش ۱۲۰ دلاری قیمت هر سهم در حالی رخ می‌دهد که شاخص S P 500 در سال جاری",
-      "source": "Zoomit",
-      "source_datetime_fa": "۲۹ آذر • ۲۰:۳۰",
-      "source_date_raw": "2026-12-20T17:00:00+00:00",
-      "category": "هوش مصنوعی مولد",
-      "tags": [
-        "هوش مصنوعی",
-        "Nvidia",
-        "امنیت سایبری",
-        "تراشه"
-      ],
-      "link": "https://www.zoomit.ir/economics/473458-nvidia-shares-halve-security-scandal/"
     }
   ]
 }
