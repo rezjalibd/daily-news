@@ -3,8 +3,26 @@
   "home_page_url": "https://news.recart.ir/",
   "feed_url": "https://news.recart.ir/feed.json",
   "description": "فید یکپارچه اخبار روزانه، فناوری و رسانه",
-  "last_updated": "2026-12-20T12:40:50.930617+00:00",
+  "last_updated": "2026-12-20T12:50:48.182020+00:00",
   "items": [
+    {
+      "hash": "f57076b8721b94ec",
+      "webpage_persian_date": "۲۹ آذر ۱۴۰۵",
+      "webpage_gregorian_date": "۲۰ December ۲۰۲۶",
+      "webpage_publish_time": "۱۶:۲۰",
+      "topic": "عمومی و ایران",
+      "title": "سخنگوی کمیسیون انرژی مجلس: خاموشی‌ها در ایران تا پایان سال ادامه خواهد یافت",
+      "summary": "رضا سپهوند، سخنگوی کمیسیون انرژی مجلس، هم‌زمان با تشدید بحران انرژی و افزایش نارضایتی‌های عمومی در ایران اعلام کرد به‌دلیل کمبود گاز مورد نیاز نیروگاه‌ها، قطع برق در کشور تا پایان سال ادامه خواهد یافت.",
+      "source": "Iran International",
+      "source_datetime_fa": "۲۹ آذر • ۱۶:۱۲",
+      "source_date_raw": "2026-12-20T12:42:21+00:00",
+      "category": "سیاست و دیپلماسی",
+      "tags": [
+        "رویداد",
+        "گزارش"
+      ],
+      "link": "https://www.iranintl.com/202612203398"
+    },
     {
       "hash": "90611de29d97cfa7",
       "webpage_persian_date": "۲۹ آذر ۱۴۰۵",
@@ -1771,24 +1789,6 @@
         "نوآوری"
       ],
       "link": "https://www.zoomit.ir/iran-news/473509-sheikhi-iran-space-research-institute-head/"
-    },
-    {
-      "hash": "309e01b16a656864",
-      "webpage_persian_date": "۲۹ آذر ۱۴۰۵",
-      "webpage_gregorian_date": "۲۰ December ۲۰۲۶",
-      "webpage_publish_time": "۱۱:۲۰",
-      "topic": "عمومی و ایران",
-      "title": "حمید بورد وزیر نفت ایران شد؛ آیا وزیر تحریم‌شده می‌تواند محاصره نفتی آمریکا را بشکند؟",
-      "summary": "نمایندگان مجلس شورای اسلامی روز یکشنبه ۲۹ آذر (۲۰ دسامبر) به حمید بورد، گزینه پیشنهادی مسعود پزشکیان برای تصدی وزارت نفت ایران رای اعتماد دادند؛ مدیری که خود در فهرست تحریم‌های آمریکا قرار گرفته و در یکی از دشوارترین مقاطع تاریخ صنعت نفت ایران، هدایت این وزارتخانه را بر عهده می‌گیرد.",
-      "source": "Euronews Persian",
-      "source_datetime_fa": "۲۹ آذر • ۱۱:۱۶",
-      "source_date_raw": "2026-12-20T07:46:06+00:00",
-      "category": "سیاست و دیپلماسی",
-      "tags": [
-        "عامل‌های هوشمند",
-        "روابط بین‌الملل"
-      ],
-      "link": "https://parsi.euronews.com/2026/12/20/iran-new-oil-minister-hamid-bovard-us-sanctions-oil-blockade"
     }
   ]
 }
