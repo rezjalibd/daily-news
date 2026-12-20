@@ -3,8 +3,26 @@
   "home_page_url": "https://news.recart.ir/",
   "feed_url": "https://news.recart.ir/feed.json",
   "description": "فید یکپارچه اخبار روزانه، فناوری و رسانه",
-  "last_updated": "2026-12-20T00:42:35.014382+00:00",
+  "last_updated": "2026-12-20T00:50:30.217091+00:00",
   "items": [
+    {
+      "hash": "f71e99ee6fa34246",
+      "webpage_persian_date": "۲۹ آذر ۱۴۰۵",
+      "webpage_gregorian_date": "۲۰ December ۲۰۲۶",
+      "webpage_publish_time": "۰۴:۲۰",
+      "topic": "عمومی و ایران",
+      "title": "تظاهرات حامیان نتانیاهو به خشونت کشیده شد؛ ده‌ها نفر مجروح شدند",
+      "summary": "تجمع هزاران معترض راست‌گرا در تل‌آویو به دعوت بنیامین نتانیاهو، رهبر اپوزیسیون اسرائیل، به خشونت کشیده شد. در جریان این ناآرامی‌ها دست‌کم ۳۴ نفر به بیمارستان منتقل و بیش از ۲۰ نفر بازداشت شدند.",
+      "source": "Iran International",
+      "source_datetime_fa": "۲۹ آذر • ۰۴:۰۷",
+      "source_date_raw": "2026-12-20T00:37:21+00:00",
+      "category": "جامعه و رویدادها",
+      "tags": [
+        "رویداد",
+        "گزارش"
+      ],
+      "link": "https://www.iranintl.com/202612202717"
+    },
     {
       "hash": "f776a7d23f756c34",
       "webpage_persian_date": "۲۹ آذر ۱۴۰۵",
@@ -1756,23 +1774,6 @@
         "گزارش"
       ],
       "link": "https://parsi.euronews.com/2026/12/19/getty-images-2026-entertainment-photography-zendaya-analog-revival"
-    },
-    {
-      "hash": "03560cdf4385cc68",
-      "webpage_persian_date": "۲۹ آذر ۱۴۰۵",
-      "webpage_gregorian_date": "۲۰ December ۲۰۲۶",
-      "webpage_publish_time": "۲۱:۱۰",
-      "topic": "فناوری و هوش مصنوعی",
-      "title": "3 under-the-radar Roku features you should know about",
-      "summary": "Roku does more than play your shows. Here are three easy-to-miss features that can make streaming simpler for you and your household, plus how to use them. Most people never find these three Roku tools, but they can change how you watch, share and protect your streaming setup. If you're curious about extra features available through your Roku, there are a few to shout out. For example, if you have friends, family or a house sitter staying over, you can keep them out of your virtual space. همچنین می‌توانید برای دفعه بعد که در جریان پخش جریانی قرار گرفتید، فهرست تماشا ایجاد کنید. و اگر نمی توانید کنترل از راه دور Roku خود را پیدا کنید، هنوز راهی برای پیمایش Roku خود دارید. هر سه در منوهای تنظیمات، در صفحات عنوان یا داخل اپلیکیشن موبایل قرار دارند، بنابراین به راحتی می‌توان سال‌ها را بدون توجه به آن‌ها سپری کرد. قاب استوک فوتیج/Shutterstock بعضی روزها به نظر می رسد که حجم نامحدودی از محتوا برای پخش جریانی در دسترس است، اما چیزی برای تماشا وجود ندارد. To save yourself the experience of scrolling into oblivion, Roku lets you add movies and TV shows to a Save List, which should make it a little easier (and faster) to make a decision. To create one, search for a movie or TV show, open its details screen and select Add to Save List . The first time you do this, Roku creates a new Save List under the What to Watch section. There can only be one list per device. خوشبختانه، ویژگی Save List از طریق اولین به‌روزرسانی رابط کاربری Roku در یک دهه گذشته، جایی که اکنون در ردیف میان‌برها قرار دارد، انجام شد. در صورتی که بخواهید چیزی از تلفن خود اضافه کنید، با برنامه موبایل Roku نیز کار می کند. اگر",
-      "source": "Engadget",
-      "source_datetime_fa": "۲۸ آذر • ۲۱:۰۰",
-      "source_date_raw": "2026-12-19T17:30:00+00:00",
-      "category": "هوش مصنوعی مولد",
-      "tags": [
-        "سینما"
-      ],
-      "link": "https://www.engadget.com/2345254/overlooked-roku-features-to-know/"
     }
   ]
 }
