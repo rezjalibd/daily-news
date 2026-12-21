@@ -3,8 +3,26 @@
   "home_page_url": "https://news.recart.ir/",
   "feed_url": "https://news.recart.ir/feed.json",
   "description": "فید یکپارچه اخبار روزانه، فناوری و رسانه",
-  "last_updated": "2026-12-21T08:50:22.788103+00:00",
+  "last_updated": "2026-12-21T09:00:34.011492+00:00",
   "items": [
+    {
+      "hash": "17e9940115244ee8",
+      "webpage_persian_date": "۳۰ آذر ۱۴۰۵",
+      "webpage_gregorian_date": "۲۱ December ۲۰۲۶",
+      "webpage_publish_time": "۱۲:۳۰",
+      "topic": "عمومی و ایران",
+      "title": "بادبزنِ پرِ شترمرغ توت‌عنخ‌آمون، تنها نمونه باقی‌مانده و بسیار شکننده، در مصر به نمایش درآمد",
+      "summary": "از میان هشت بادبزنی که حدود ۳۳۰۰ سال پیش همراه توت‌عنخ‌آمون دفن شد، تنها یکی با پرهای سالم پیدا شد. این بادبزن که برای خودِ پادشاه جوان ساخته شده بود، پس از یک سال مرمت اکنون در موزه بزرگ مصر در جیزه به نمایش گذاشته شده است.",
+      "source": "Euronews Persian",
+      "source_datetime_fa": "۳۰ آذر • ۱۲:۰۲",
+      "source_date_raw": "2026-12-21T08:32:00+00:00",
+      "category": "جامعه و رویدادها",
+      "tags": [
+        "رویداد",
+        "گزارش"
+      ],
+      "link": "https://parsi.euronews.com/2026/12/21/once-considered-too-fragile-to-move-tutankhamuns-only-surviving-ostrich-feather-fan-is-now"
+    },
     {
       "hash": "5e736343352f29a6",
       "webpage_persian_date": "۳۰ آذر ۱۴۰۵",
@@ -1771,24 +1789,6 @@
         "سینما"
       ],
       "link": "https://deadline.com/2026/12/kat-dennings-studio-executive-too-fat-1237255381/"
-    },
-    {
-      "hash": "2d75c26d8ffbf0e2",
-      "webpage_persian_date": "۳۰ آذر ۱۴۰۵",
-      "webpage_gregorian_date": "۲۱ December ۲۰۲۶",
-      "webpage_publish_time": "۰۵:۲۰",
-      "topic": "عمومی و ایران",
-      "title": "وزیر دفاع اسرائیل به حماس سه ماه برای خلع سلاح مهلت داد",
-      "summary": "آویگدور لیبرمن، وزیر دفاع دولت اسرائیل، اعلام کرد حماس باید ظرف سه ماه خلع سلاح شود و هشدار داد در صورت ناکامی تلاش‌های شورای صلح برای تحقق این هدف، اسرائیل با استفاده از تمامی امکانات خود وارد عمل خواهد شد.",
-      "source": "Iran International",
-      "source_datetime_fa": "۳۰ آذر • ۰۵:۰۹",
-      "source_date_raw": "2026-12-21T01:39:42+00:00",
-      "category": "سیاست و دیپلماسی",
-      "tags": [
-        "رویداد",
-        "گزارش"
-      ],
-      "link": "https://www.iranintl.com/202612212303"
     }
   ]
 }
