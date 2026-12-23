@@ -3,8 +3,26 @@
   "home_page_url": "https://news.recart.ir/",
   "feed_url": "https://news.recart.ir/feed.json",
   "description": "فید یکپارچه اخبار روزانه، فناوری و رسانه",
-  "last_updated": "2026-12-23T23:21:28.792314+00:00",
+  "last_updated": "2026-12-23T23:31:31.968296+00:00",
   "items": [
+    {
+      "hash": "7c53f172248b0154",
+      "webpage_persian_date": "۳ دی ۱۴۰۵",
+      "webpage_gregorian_date": "۲۴ December ۲۰۲۶",
+      "webpage_publish_time": "۰۳:۰۱",
+      "topic": "عمومی و ایران",
+      "title": "دست‌کم ۱۸۷ نفر در مراسم اعتکاف در مساجد ۷ استان ایران مسموم شدند",
+      "summary": "بر اساس مجموع آمار اعلام‌شده از سوی مقام‌های محلی و اورژانس، دست‌کم ۱۸۷ نفر در جریان برگزاری مراسم اعتکاف در مساجد ۷ استان ایران دچار مسمومیت شدند. در پی این حوادث، برگزاری مراسم در شماری از مساجد متوقف شد.",
+      "source": "Iran International",
+      "source_datetime_fa": "۳ دی • ۰۲:۳۳",
+      "source_date_raw": "2026-12-23T23:03:18+00:00",
+      "category": "جامعه و رویدادها",
+      "tags": [
+        "رویداد",
+        "گزارش"
+      ],
+      "link": "https://www.iranintl.com/202612234078"
+    },
     {
       "hash": "97ef2eae0048e402",
       "webpage_persian_date": "۳ دی ۱۴۰۵",
@@ -1758,24 +1776,6 @@
         "سینما"
       ],
       "link": "https://www.hollywoodreporter.com/news/politics-news/president-trump-clint-eastwood-death-2012-rnc-speech-1236783291/"
-    },
-    {
-      "hash": "d88831f956205e59",
-      "webpage_persian_date": "۳ دی ۱۴۰۵",
-      "webpage_gregorian_date": "۲۴ December ۲۰۲۶",
-      "webpage_publish_time": "۲۲:۵۰",
-      "topic": "عمومی و ایران",
-      "title": "بهترین مقاصد جهان برای سفر «سم‌زدایی دیجیتال» کدام‌اند؟",
-      "summary": "بر اساس یک پژوهش تازه، هشت مورد از ۱۰ مقصد برتر جهان برای سفرهای «سم‌زدایی دیجیتال» در اروپا قرار دارند و ایسلند در صدر این رده‌بندی جهانی ایستاده است.",
-      "source": "Euronews Persian",
-      "source_datetime_fa": "۲ دی • ۲۲:۵۰",
-      "source_date_raw": "2026-12-23T19:20:11+00:00",
-      "category": "جامعه و رویدادها",
-      "tags": [
-        "رویداد",
-        "گزارش"
-      ],
-      "link": "https://parsi.euronews.com/2026/12/23/what-are-the-best-destinations-in-the-world-for-a-digital-detox-trip"
     }
   ]
 }
