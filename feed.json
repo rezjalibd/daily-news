@@ -3,8 +3,26 @@
   "home_page_url": "https://news.recart.ir/",
   "feed_url": "https://news.recart.ir/feed.json",
   "description": "فید یکپارچه اخبار روزانه، فناوری و رسانه",
-  "last_updated": "2026-12-23T23:01:46.796494+00:00",
+  "last_updated": "2026-12-23T23:11:15.148975+00:00",
   "items": [
+    {
+      "hash": "d206e3023bb7f9d2",
+      "webpage_persian_date": "۳ دی ۱۴۰۵",
+      "webpage_gregorian_date": "۲۴ December ۲۰۲۶",
+      "webpage_publish_time": "۰۲:۴۱",
+      "topic": "عمومی و ایران",
+      "title": "فاطمه سپهری پس از ۲۶ روز تاخیر تحت عمل جراحی دست قرار گرفت",
+      "summary": "سایت هرانا گزارش داد فاطمه سپهری، زندانی سیاسی، پس از جراحی دست راست به زندان وکیل‌آباد مشهد بازگردانده شد. به گفته برادرش، این عمل با ۲۶ روز تاخیر انجام شد، زیرا مسوولان زندان پیش‌تر شرایط انجام جراحی را فراهم نکرده بودند.",
+      "source": "Iran International",
+      "source_datetime_fa": "۳ دی • ۰۲:۱۲",
+      "source_date_raw": "2026-12-23T22:42:41+00:00",
+      "category": "جامعه و رویدادها",
+      "tags": [
+        "رویداد",
+        "گزارش"
+      ],
+      "link": "https://www.iranintl.com/202612237371"
+    },
     {
       "hash": "137c2f44d757e7b1",
       "webpage_persian_date": "۳ دی ۱۴۰۵",
@@ -1759,23 +1777,6 @@
         "نوآوری"
       ],
       "link": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/"
-    },
-    {
-      "hash": "d77ca5435cd34fc7",
-      "webpage_persian_date": "۳ دی ۱۴۰۵",
-      "webpage_gregorian_date": "۲۴ December ۲۰۲۶",
-      "webpage_publish_time": "۲۲:۵۰",
-      "topic": "مدیا و هنر",
-      "title": "شمارش معکوس 10 آهنگ برتر لاتین بیلبورد برای 26 دسامبر 2026 | بیلبورد لاتین",
-      "summary": "عمر کاماچو دو جایگاه در بین 10 رتبه برتر را به خود اختصاص داده است و فوئرزا رگیدا، کارول جی و بد بانی همچنان در سه جایگاه برتر قرار دارند. گوینده: در اینجا 10 آهنگ برتر لاتین بیلبورد برای هفته مورخ 26 دسامبر آمده است! \"Te Estoy Correteando\" از شماره 10 شروع می شود. آنوئل به شماره 9 صعود می کند، عمر کاماچو در شماره 8 قرار می گیرد و همکاری او با بارباس به شماره 7 می رسد. \"La Noche Perfecta\" به شماره 6 می رسد، \"Olimpo\" در شماره 5، Aúdame قوی، 4. سوزوکی همچنان به شماره شماره خود ادامه می دهد. 3، \"DTMF\" در شماره 2 پارک شده است و \"Bby WOW\" برای هجدهمین هفته در شماره 1 بر جایگاه برتر حکومت می کند! یک گزارش روزانه در مورد آنچه در صنعت موسیقی مهم است",
-      "source": "Billboard",
-      "source_datetime_fa": "۲ دی • ۲۲:۴۵",
-      "source_date_raw": "2026-12-23T19:15:43+00:00",
-      "category": "هوش مصنوعی مولد",
-      "tags": [
-        "موسیقی"
-      ],
-      "link": "https://www.billboard.com/video/billboard-hot-latin-songs-top-10-countdown-december-26-2026/"
     }
   ]
 }
