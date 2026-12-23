@@ -3,8 +3,26 @@
   "home_page_url": "https://news.recart.ir/",
   "feed_url": "https://news.recart.ir/feed.json",
   "description": "فید یکپارچه اخبار روزانه، فناوری و رسانه",
-  "last_updated": "2026-12-23T01:01:11.577719+00:00",
+  "last_updated": "2026-12-23T01:11:02.200550+00:00",
   "items": [
+    {
+      "hash": "50b4a7f194eee578",
+      "webpage_persian_date": "۲ دی ۱۴۰۵",
+      "webpage_gregorian_date": "۲۳ December ۲۰۲۶",
+      "webpage_publish_time": "۰۴:۴۰",
+      "topic": "فناوری و هوش مصنوعی",
+      "title": "ترامپ پس از دیدار خصوصی با گادی آیزنکوت، نخست‌وزیر جدید رژیم صهیونیستی، گفت: برنامه فوری ایران وجود ندارد - همانطور که اتفاق افتاد",
+      "summary": "This live blog is now closed. Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot Sign up for the Breaking News US email Another incoming committee chair, Jamie Raskin , has written to Donald Trump requesting information from the White House on whether the G20 summit , which Trump hosted at his Doral resort in Florida, violated the emoluments clause of the US Constitution, Punchbowl News reports . “This month, you decided to host the Group of 20 (G20) summit at your resort, the Trump National Doral Miami (Doral), in order to pocket payments from federal agencies, foreign governments, and perhaps even state and local authorities ,” Raskin, who will chair the House judiciary panel, wrote to the president. “Each of these payments represents a clear and blatant violation of either the Foreign or Domestic Emoluments Clause of the U.S. Constitution. Taxpayers will be footing these outrageous bills to benefit your pocketbook. This boondoggle will also cost taxpayers $14 million in local security expenses . You hosted 34 foreign delegations at your golf resort—including foreign heads of states with up to 100 staff members each—all paying for lodging, purchasing food, beverages, and other services. You have made no effort to obtain the constitutionally required congressional consent for these payments from foreign governments to yourself. Continue reading...",
+      "source": "The Guardian AI",
+      "source_datetime_fa": "۲ دی • ۰۴:۲۹",
+      "source_date_raw": "2026-12-23T00:59:26+00:00",
+      "category": "فناوری و نوآوری",
+      "tags": [
+        "فناوری",
+        "نوآوری"
+      ],
+      "link": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates"
+    },
     {
       "hash": "80774999e22e4730",
       "webpage_persian_date": "۲ دی ۱۴۰۵",
@@ -1778,25 +1796,6 @@
         "نوآوری"
       ],
       "link": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates"
-    },
-    {
-      "hash": "7471369ad7079c9d",
-      "webpage_persian_date": "۲ دی ۱۴۰۵",
-      "webpage_gregorian_date": "۲۳ December ۲۰۲۶",
-      "webpage_publish_time": "۲۳:۵۰",
-      "topic": "فناوری و هوش مصنوعی",
-      "title": "بدترین فناوری‌های سال ۲۰۲۶؛ از دستکش‌های شوک الکتریکی تا کلون‌های بدون مغز",
-      "summary": "در این مطلب به شش فناوری بحث‌برانگیز سال ۲۰۲۶ می‌پردازیم. The post بدترین فناوری‌های سال ۲۰۲۶؛ از دستکش‌های شوک الکتریکی تا کلون‌های بدون مغز appeared first on دیجیاتو . دیجیاتو را در گوگل بیشتر ببینید کپی لینک 0 در دیجیاتو ثبت‌نام کنید جهت بهره‌مندی و دسترسی به امکانات ویژه و بخش‌های مختلف در دیجیاتو عضو ویژه دیجیاتو شوید. نشریه MIT Technology Review شش فناوری و روند تکنولوژیک نگران‌کننده سال ۲۰۲۶ را معرفی کرده است. از پهپادهای تحویل کالا و دیتاسنترهای گازسوز گرفته تا هوش مصنوعی یاغی و ایده ساخت انسان‌های کلون‌شده بدون مغز برای تأمین اعضای بدن، این فهرست به فناوری‌هایی می‌پردازد که پیامدهای نگران‌کننده‌ای برای جامعه، محیط‌زیست و حقوق انسان‌ها دارند. گسترش پهپادهای تحویل کالا در آمریکا باعث اعتراض برخی ساکنان مناطق مسکونی شده است. آمازون قصد دارد سرویس Prime Air را در شهرها و مناطق بیشتری توسعه دهد و برنامه‌هایی برای ارائه خدمات در ۵۰۰ شهر و منطقه در سال جاری دارد. بااین‌حال، صدای پهپادهای این شرکت به یکی از دلایل نارضایتی ساکنان تبدیل شده است. یکی از زنان پس از فیلم‌برداری از پهپاد بزرگی که بسته‌ای را در حیاط خانه‌اش تحویل می‌داد، از صدای بلند آن ابراز تعجب کرد. این پهپاد با طول حدود ۱.۵ متر و وزن ۳۵ کیلوگرم، در ارتفاع زیاد صدایی شبیه وزوز زنبورها و در فاصله نزدیک صدایی مشابه ماشین چمن‌زنی دارد. «جف بزوس»، بنیان‌گذار آمازون، نخستین بار در سال ۲۰۱۳ اعلام کرده بود که تحویل کالا با پهپاد عملی خواهد شد. اکنون این طرح درحال گسترش است، اما برخی ساکنان مناطق تحت پوشش آن را مزاحمتی دائمی توصیف می‌کنند. پهپادها می‌توانند بسته‌های کوچک را سریع‌تر و کارآمدتر از کامیون‌ها تحویل دهند. آمازون نیز صدای آن‌ها را کوتاه‌مدت و در حد صدای عبور یک خودرو توصیف می‌کند. بااین‌حال، منتقدان معتقدند هزینه این سرویس به شکل آلودگی صوتی بر دوش ساکنان مناطق مسکونی قرار",
-      "source": "Digiato",
-      "source_datetime_fa": "۱ دی • ۲۳:۰۰",
-      "source_date_raw": "2026-12-22T19:30:00+00:00",
-      "category": "هوش مصنوعی مولد",
-      "tags": [
-        "هوش مصنوعی",
-        "Google",
-        "سینما"
-      ],
-      "link": "https://digiato.com/artificial-intelligence/worst-technologies-of-2026"
     }
   ]
 }
