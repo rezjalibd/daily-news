@@ -3,8 +3,27 @@
   "home_page_url": "https://news.recart.ir/",
   "feed_url": "https://news.recart.ir/feed.json",
   "description": "فید یکپارچه اخبار روزانه، فناوری و رسانه",
-  "last_updated": "2026-12-23T01:11:02.200550+00:00",
+  "last_updated": "2026-12-23T01:31:00.998950+00:00",
   "items": [
+    {
+      "hash": "7eb7bb4c3c4c049a",
+      "webpage_persian_date": "۲ دی ۱۴۰۵",
+      "webpage_gregorian_date": "۲۳ December ۲۰۲۶",
+      "webpage_publish_time": "۰۵:۰۰",
+      "topic": "فناوری و هوش مصنوعی",
+      "title": "تیم سوئینی، مدیر عامل Epic، تعطیلات کریسمس خود را با شیرجه زدن در ریاضیات هوش مصنوعی سپری می کند",
+      "summary": "تیم سوئینی، مدیرعامل اپیک گیمز، در حال گذراندن تعطیلات کریسمس خود، سئونگ جون چو/ بلومبرگ از طریق Getty Images اپیک گیمز، تیم سوئینی، تعطیلات تعطیلات را صرف انجام کاری می کند که او آن را «ریاضی پرشور» می نامد. این پروژه شامل استفاده از آخرین مدل های OpenAI و گوگل بود. سوینی گفت که از زمان ساخت اولین موتور Unreal تا این حد \"انرژی\" نداشته است. در حالی که در جشن کریسمس خود هستید، مدیر عامل Epic Games مشغول مطالعه بر روی تیغه هوش مصنوعی است. تیم سوئینی، بنیانگذار و مدیر عامل شرکت پشتیبان \"Fortnite\" در پست دوشنبه ای در X گفت که تعطیلات تعطیلات را با بازی با هوش مصنوعی سپری می کند تا مشکل ریاضی را حل کند. او آن را \"ریاضی پرنیان\" می نامد. او نوشت: «Epic در تعطیلات کریسمس است و من عمیقاً در ریاضیات پرشور غرق شده‌ام به این امید که به نتیجه‌ای برسم و آن را کدنویسی کنم. او گفت: «من از زمان نوشتن Unreal Engine 1 تا این حد در مورد آنچه که خودم توانسته ام بسازم، انرژی نداشته ام. Unreal Engine یک پلت فرم نرم افزاری برای ساخت جهان های تعاملی سه بعدی است. اولین نسخه با تیراندازی \"Unreal\" در سال 1988 عرضه شد. نسخه‌های بعدی موتور کمک کرد تا «Fortnite»، یک بازی رایانه‌ای محبوب بتل رویال، زنده شود. سوئینی در یک پست جداگانه X گفت که پروژه او شامل Verse، زبان برنامه نویسی Epic برای ساخت گیم پلی سفارشی در \"Fortnite\" است. مدیرعامل گفت که از ریاضیات استفاده می کند تا مشخص کند که یک کد Verse باید چه کاری انجام دهد. مدل‌های هوش مصنوعی اخیراً به حل مشکلاتی می‌پردازند که دهه‌ها ریاضیدانان را سرگردان کرده است. روز شنبه، OpenAI گفت که حدس توس و سوینرتون-دایر را ثابت کرده است، یکی از هفت مشکل بسیار دشوار با جایزه 1 میلیون دلاری.",
+      "source": "Business Insider",
+      "source_datetime_fa": "۲ دی • ۰۴:۴۵",
+      "source_date_raw": "2026-12-23T01:15:29+00:00",
+      "category": "هوش مصنوعی مولد",
+      "tags": [
+        "هوش مصنوعی",
+        "OpenAI",
+        "Google"
+      ],
+      "link": "https://www.businessinsider.com/epic-ceo-tim-sweeney-christmas-break-vibe-math-ai-2026-12"
+    },
     {
       "hash": "50b4a7f194eee578",
       "webpage_persian_date": "۲ دی ۱۴۰۵",
@@ -1778,24 +1797,6 @@
         "تراشه"
       ],
       "link": "https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222"
-    },
-    {
-      "hash": "27f019d2dd5ade76",
-      "webpage_persian_date": "۲ دی ۱۴۰۵",
-      "webpage_gregorian_date": "۲۳ December ۲۰۲۶",
-      "webpage_publish_time": "۲۳:۵۰",
-      "topic": "فناوری و هوش مصنوعی",
-      "title": "\"خودفروشی بی شرمانه\": سناتورهای دموکرات از اقدام ترامپ برای تصرف مقر صلیب سرخ انتقاد کردند",
-      "summary": "Trump said contract ⁠was signed by his library foundation ⁠for purchase of Red ⁠Cross headquarters, near White ‌House Sign up for the Breaking News US email Another incoming committee chair, Jamie Raskin , has written to Donald Trump requesting information from the White House on whether the G20 summit , which Trump hosted at his Doral resort in Florida, violated the emoluments clause of the US Constitution, Punchbowl News reports . “This month, you decided to host the Group of 20 (G20) summit at your resort, the Trump National Doral Miami (Doral), in order to pocket payments from federal agencies, foreign governments, and perhaps even state and local authorities ,” Raskin, who will chair the House judiciary panel, wrote to the president. “Each of these payments represents a clear and blatant violation of either the Foreign or Domestic Emoluments Clause of the U.S. Constitution. Taxpayers will be footing these outrageous bills to benefit your pocketbook. This boondoggle will also cost taxpayers $14 million in local security expenses . You hosted 34 foreign delegations at your golf resort—including foreign heads of states with up to 100 staff members each—all paying for lodging, purchasing food, beverages, and other services. You have made no effort to obtain the constitutionally required congressional consent for these payments from foreign governments to yourself. Continue reading...",
-      "source": "The Guardian AI",
-      "source_datetime_fa": "۱ دی • ۲۳:۱۸",
-      "source_date_raw": "2026-12-22T19:48:52+00:00",
-      "category": "فناوری و نوآوری",
-      "tags": [
-        "فناوری",
-        "نوآوری"
-      ],
-      "link": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates"
     }
   ]
 }
