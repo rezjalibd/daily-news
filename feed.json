@@ -3,8 +3,62 @@
   "home_page_url": "https://news.recart.ir/",
   "feed_url": "https://news.recart.ir/feed.json",
   "description": "فید یکپارچه اخبار روزانه، فناوری و رسانه",
-  "last_updated": "2026-12-24T09:10:15.197627+00:00",
+  "last_updated": "2026-12-24T09:20:13.222548+00:00",
   "items": [
+    {
+      "hash": "962f8d022714ab07",
+      "webpage_persian_date": "۳ دی ۱۴۰۵",
+      "webpage_gregorian_date": "۲۴ December ۲۰۲۶",
+      "webpage_publish_time": "۱۲:۵۰",
+      "topic": "عمومی و ایران",
+      "title": "تهدید فزاینده مسکو؛ آیا اروپا از عهده حفاظت از صنایع دفاعی خود در برابر خرابکاری روسیه بر‌می‌آید؟",
+      "summary": "موجی از حملات خرابکارانه مشکوک به روسیه، آسیب‌پذیری تولیدکنندگان تسلیحات و تجهیزات دفاعی اروپا را آشکار کرده است؛ آن هم در شرایطی که کشورهای این قاره در حال افزایش هزینه‌های نظامی خود هستند. دولت‌ها و شرکت‌ها برای حفاظت از این صنعت چه اقداماتی می‌توانند انجام دهند؟",
+      "source": "Euronews Persian",
+      "source_datetime_fa": "۳ دی • ۱۲:۳۹",
+      "source_date_raw": "2026-12-24T09:09:41+00:00",
+      "category": "سیاست و دیپلماسی",
+      "tags": [
+        "رویداد",
+        "گزارش"
+      ],
+      "link": "https://parsi.euronews.com/2026/12/24/can-europe-manage-to-protect-its-defense-industries-against-russian-sabotage"
+    },
+    {
+      "hash": "67d74f84961af136",
+      "webpage_persian_date": "۳ دی ۱۴۰۵",
+      "webpage_gregorian_date": "۲۴ December ۲۰۲۶",
+      "webpage_publish_time": "۱۲:۵۰",
+      "topic": "عمومی و ایران",
+      "title": "برخورد چندین نفتکش با مین در تنگه هرمز؛ حملات پهپادی مانع از صادرات نفت عراق در روز چهارشنبه شد",
+      "summary": "«مؤسسه مطالعات جنگ» در گزارشی می‌نویسد که ایران تهدید کرده است اگر علی الزیدی، نخست‌وزیر عراق، به محدود کردن نفوذ ایران و شبه‌نظامیان عراقیِ تحت حمایت آن ادامه دهد، تهران به حملاتش به کشتی‌های حامل نفت عراق ادامه خواهد داد.",
+      "source": "Euronews Persian",
+      "source_datetime_fa": "۳ دی • ۱۰:۲۴",
+      "source_date_raw": "2026-12-24T06:54:36+00:00",
+      "category": "امنیت سایبری و شبکه",
+      "tags": [
+        "رویداد",
+        "گزارش"
+      ],
+      "link": "https://parsi.euronews.com/2026/12/24/four-oil-tankers-hit-by-mines-strait-of-hormuz-drone-attacks-disrupt-iraqi-oil-exports-on"
+    },
+    {
+      "hash": "8165a0d9b062ad72",
+      "webpage_persian_date": "۳ دی ۱۴۰۵",
+      "webpage_gregorian_date": "۲۴ December ۲۰۲۶",
+      "webpage_publish_time": "۱۲:۵۰",
+      "topic": "عمومی و ایران",
+      "title": "سعید اخباری، سرمربی چادرملو: پرسپولیس کامل‌ترین تیم ایران و مدعی اصلی قهرمانی است",
+      "summary": "سعید اخباری، سرمربی چادرملو، پیش از دیدار مقابل پرسپولیس گفت تیمش با وجود مصدومیت چند بازیکن اصلی، برای کسب حداکثر امتیاز به میدان می‌رود.",
+      "source": "Iran International",
+      "source_datetime_fa": "۳ دی • ۱۲:۳۹",
+      "source_date_raw": "2026-12-24T09:09:37+00:00",
+      "category": "جامعه و رویدادها",
+      "tags": [
+        "رویداد",
+        "گزارش"
+      ],
+      "link": "https://www.iranintl.com/202612240561"
+    },
     {
       "hash": "61b7ebc2c75b6e11",
       "webpage_persian_date": "۳ دی ۱۴۰۵",
@@ -1733,59 +1787,6 @@
         "گزارش"
       ],
       "link": "https://www.iranintl.com/202612234403"
-    },
-    {
-      "hash": "919b612d5ab58633",
-      "webpage_persian_date": "۳ دی ۱۴۰۵",
-      "webpage_gregorian_date": "۲۴ December ۲۰۲۶",
-      "webpage_publish_time": "۰۳:۳۱",
-      "topic": "عمومی و ایران",
-      "title": "حکم حبس بازیکن پیشین آژاکس، در پرونده قاچاق یک تن کوکائین افزایش یافت",
-      "summary": "دادگاه تجدیدنظر آمستردام مجموع حکم حبس کوئینسی پرومس، بازیکن پیشین تیم ملی هلند، را در پرونده‌های قاچاق کوکائین و حمله با چاقو به هشت سال افزایش داد. دادگاه اعتراض او به محکومیت در پرونده حمله به پسرعمویش را نیز رد کرد.",
-      "source": "Iran International",
-      "source_datetime_fa": "۳ دی • ۰۳:۲۳",
-      "source_date_raw": "2026-12-23T23:53:02+00:00",
-      "category": "جامعه و رویدادها",
-      "tags": [
-        "رویداد",
-        "گزارش"
-      ],
-      "link": "https://www.iranintl.com/202612230405"
-    },
-    {
-      "hash": "edc69294589cffbc",
-      "webpage_persian_date": "۳ دی ۱۴۰۵",
-      "webpage_gregorian_date": "۲۴ December ۲۰۲۶",
-      "webpage_publish_time": "۰۳:۳۱",
-      "topic": "عمومی و ایران",
-      "title": "کاترین پولارد دیپلمات اهل گویان، دبیرکل موقت سازمان ملل شد",
-      "summary": "به گزارش رویترز، مجمع عمومی سازمان ملل پس از بن‌بست در شورای امنیت بر سر انتخاب جانشین آنتونیو گوترش، کاترین پولارد را به‌عنوان دبیرکل موقت این سازمان منصوب کرد. پولارد از اول ژانویه تا پایان فوریه ۲۰۲۷ این سمت را بر عهده خواهد داشت.",
-      "source": "Iran International",
-      "source_datetime_fa": "۳ دی • ۰۳:۰۳",
-      "source_date_raw": "2026-12-23T23:33:22+00:00",
-      "category": "امنیت سایبری و شبکه",
-      "tags": [
-        "امنیت سایبری"
-      ],
-      "link": "https://www.iranintl.com/202612236266"
-    },
-    {
-      "hash": "e9e0ef344c641ccf",
-      "webpage_persian_date": "۳ دی ۱۴۰۵",
-      "webpage_gregorian_date": "۲۴ December ۲۰۲۶",
-      "webpage_publish_time": "۰۳:۲۱",
-      "topic": "عمومی و ایران",
-      "title": "آتش‌بس کریسمس پس از حملات مرگبار روسیه به اوکراین آغاز شد",
-      "summary": "روسیه از آغاز آتش‌بس ۴۸ ساعته کریسمس با اوکراین خبر داد. این آتش‌بس در حالی اجرایی شد که موج تازه حملات موشکی و پهپادی روسیه دست‌کم ۲۰ کشته و ده‌ها مجروح بر جای گذاشت و به زیرساخت‌های حیاتی اوکراین آسیب رساند.",
-      "source": "Iran International",
-      "source_datetime_fa": "۳ دی • ۰۳:۰۸",
-      "source_date_raw": "2026-12-23T23:38:36+00:00",
-      "category": "جامعه و رویدادها",
-      "tags": [
-        "رویداد",
-        "گزارش"
-      ],
-      "link": "https://www.iranintl.com/202612234946"
     }
   ]
 }
