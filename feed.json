@@ -3,8 +3,26 @@
   "home_page_url": "https://news.recart.ir/",
   "feed_url": "https://news.recart.ir/feed.json",
   "description": "فید یکپارچه اخبار روزانه، فناوری و رسانه",
-  "last_updated": "2026-12-25T19:00:16.983411+00:00",
+  "last_updated": "2026-12-25T19:10:28.254947+00:00",
   "items": [
+    {
+      "hash": "09785543086d40ec",
+      "webpage_persian_date": "۵ دی ۱۴۰۵",
+      "webpage_gregorian_date": "۲۶ December ۲۰۲۶",
+      "webpage_publish_time": "۲۲:۴۰",
+      "topic": "عمومی و ایران",
+      "title": "برای پنجم و ششم دی؛ آلودگی هوا تمرین‌ها و مسابقات فوتبال تهران را تعطیل کرد",
+      "summary": "هیات فوتبال استان تهران خبر داده که به دلیل تشدید آلودگی هوا، تمامی فعالیت‌های فوتبالی در استان تهران، شامل تمرین و مسابقه، در روزهای شنبه پنجم و یکشنبه ششم دی‌ماه تعطیل شد.",
+      "source": "Iran International",
+      "source_datetime_fa": "۴ دی • ۲۲:۲۵",
+      "source_date_raw": "2026-12-25T18:55:39+00:00",
+      "category": "جامعه و رویدادها",
+      "tags": [
+        "رویداد",
+        "گزارش"
+      ],
+      "link": "https://www.iranintl.com/202612250732"
+    },
     {
       "hash": "e60d95013e7eec51",
       "webpage_persian_date": "۵ دی ۱۴۰۵",
@@ -1754,24 +1772,6 @@
         "روابط بین‌الملل"
       ],
       "link": "https://iranwire.com/fa/news-1/162048-%D8%AF%D9%81%D8%AA%D8%B1-%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C%D8%A7%D9%86-%DA%A9%D8%A7%D8%AE-%D8%A7%D9%84%DB%8C%D8%B2%D9%87-%D8%B1%D8%A7-%D8%A8%D9%87-%D8%AA%D8%AD%D8%B1%DB%8C%D9%81-%D8%B1%D9%88%D8%A7%DB%8C%D8%AA-%D9%85%DA%A9%D8%A7%D9%84%D9%85%D9%87-%D8%B1%D9%88%D8%B3%D8%A7%DB%8C%D8%AC%D9%85%D9%87%D9%88%D8%B1-%D9%85%D8%AA%D9%87%D9%85-%DA%A9%D8%B1%D8%AF/"
-    },
-    {
-      "hash": "9398c6652e1e9adf",
-      "webpage_persian_date": "۴ دی ۱۴۰۵",
-      "webpage_gregorian_date": "۲۵ December ۲۰۲۶",
-      "webpage_publish_time": "۱۷:۳۰",
-      "topic": "عمومی و ایران",
-      "title": "ارتش اسرائیل: ۵ مسیر زیرزمینی حزب‌الله در جنوب لبنان را منهدم کردیم",
-      "summary": "ارتش اسرائیل اعلام کرد زیرساختی نظامی شامل پنج مسیر زیرزمینی حزب‌الله را در منطقه‌ای حفاظت‌شده در جنوب لبنان منهدم کرده است. به‌گفته این ارتش، مسیرهای زیرزمینی برای استقرار طولانی‌مدت نیروهای حزب‌الله تجهیز شده بودند و ده‌ها سلاح نیز در این منطقه کشف شد.",
-      "source": "Iran International",
-      "source_datetime_fa": "۴ دی • ۱۷:۱۹",
-      "source_date_raw": "2026-12-25T13:49:36+00:00",
-      "category": "جامعه و رویدادها",
-      "tags": [
-        "رویداد",
-        "گزارش"
-      ],
-      "link": "https://www.iranintl.com/202612257386"
     }
   ]
 }
