@@ -3,8 +3,25 @@
   "home_page_url": "https://news.recart.ir/",
   "feed_url": "https://news.recart.ir/feed.json",
   "description": "فید یکپارچه اخبار روزانه، فناوری و رسانه",
-  "last_updated": "2026-12-25T03:00:22.413758+00:00",
+  "last_updated": "2026-12-25T04:00:15.794163+00:00",
   "items": [
+    {
+      "hash": "e013c03c208d0b91",
+      "webpage_persian_date": "۴ دی ۱۴۰۵",
+      "webpage_gregorian_date": "۲۵ December ۲۰۲۶",
+      "webpage_publish_time": "۰۷:۳۰",
+      "topic": "عمومی و ایران",
+      "title": "هزینه‌های درمان معیشت بازنشستگان و بحران انرژی اشتغال کارگران را تهدید می‌کند",
+      "summary": "دو فعال کارگری در گفت‌وگو با ایلنا درباره افزایش هزینه‌های درمان بازنشستگان و تهدید امنیت شغلی کارگران هشدار دادند. هم‌زمان با کسر بیش از پنج و نیم میلیون تومان بابت بیمه از حقوق یک زوج بازنشسته، قطعی برق و کمبود سوخت، ادامه فعالیت کارخانه‌ها را با خطر مواجه کرده است.",
+      "source": "Iran International",
+      "source_datetime_fa": "۴ دی • ۰۷:۱۴",
+      "source_date_raw": "2026-12-25T03:44:56+00:00",
+      "category": "امنیت سایبری و شبکه",
+      "tags": [
+        "امنیت سایبری"
+      ],
+      "link": "https://www.iranintl.com/202612253488"
+    },
     {
       "hash": "81eb0b3050e29829",
       "webpage_persian_date": "۴ دی ۱۴۰۵",
@@ -1762,24 +1779,6 @@
         "سینما"
       ],
       "link": "https://variety.com/2026/film/features/werwulf-robert-eggers-transformation-christmas-release-date-1236976810/"
-    },
-    {
-      "hash": "af09e7225c2019af",
-      "webpage_persian_date": "۴ دی ۱۴۰۵",
-      "webpage_gregorian_date": "۲۵ December ۲۰۲۶",
-      "webpage_publish_time": "۲۱:۳۰",
-      "topic": "عمومی و ایران",
-      "title": "بیفوما در پاسخ به تارتار: کوتاهی کردم، قول می‌دهم جبران کنم",
-      "summary": "تیوی بیفوما، مهاجم پرسپولیس در واکنش به گلایه مهدی تارتار در صفحه اینستاگرام خود نوشت: «تارتار یکی از بهترین مربیانی است که با ایشان کار کرده‌ام. ناراحتی او برای من بسیار سنگین است و اصلا دوست ندارم تصور کند که نسبت به تیم یا مسئولیت حرفه‌ای خودم بی‌تفاوت بوده‌ام.»",
-      "source": "Iran International",
-      "source_datetime_fa": "۳ دی • ۲۰:۵۸",
-      "source_date_raw": "2026-12-24T17:28:10+00:00",
-      "category": "جامعه و رویدادها",
-      "tags": [
-        "رویداد",
-        "گزارش"
-      ],
-      "link": "https://www.iranintl.com/202612247326"
     }
   ]
 }
