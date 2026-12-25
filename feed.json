@@ -3,8 +3,26 @@
   "home_page_url": "https://news.recart.ir/",
   "feed_url": "https://news.recart.ir/feed.json",
   "description": "فید یکپارچه اخبار روزانه، فناوری و رسانه",
-  "last_updated": "2026-12-25T22:50:38.055315+00:00",
+  "last_updated": "2026-12-25T23:10:35.476716+00:00",
   "items": [
+    {
+      "hash": "462b6574f2f8732a",
+      "webpage_persian_date": "۵ دی ۱۴۰۵",
+      "webpage_gregorian_date": "۲۶ December ۲۰۲۶",
+      "webpage_publish_time": "۰۲:۴۰",
+      "topic": "عمومی و ایران",
+      "title": "دو حادثه در آسمان فنلاند به فاصله دو روز به نگرانی‌ها از تشدید تنش با روسیه دامن زد",
+      "summary": "فنلاند از دو حادثه جداگانه در حریم هوایی خود به فاصله دو روز خبر داد. در حادثه نخست، نیروی هوایی این کشور شیئی را سرنگون کرد که «به احتمال بسیار زیاد» یک موشک کروز روسی بود و در حادثه دوم، احتمال می‌رود یک هواپیمای نظامی روسیه حریم هوایی فنلاند را نقض کرده باشد.",
+      "source": "Iran International",
+      "source_datetime_fa": "۵ دی • ۰۲:۱۱",
+      "source_date_raw": "2026-12-25T22:41:10+00:00",
+      "category": "جامعه و رویدادها",
+      "tags": [
+        "رویداد",
+        "گزارش"
+      ],
+      "link": "https://www.iranintl.com/202612253593"
+    },
     {
       "hash": "f53802f2b1510089",
       "webpage_persian_date": "۵ دی ۱۴۰۵",
@@ -1749,24 +1767,6 @@
         "سینما"
       ],
       "link": "https://www.hollywoodreporter.com/tv/tv-features/how-the-grinch-stole-christmas-tv-special-60th-anniversary-1236781434/"
-    },
-    {
-      "hash": "576d757701bbb246",
-      "webpage_persian_date": "۵ دی ۱۴۰۵",
-      "webpage_gregorian_date": "۲۶ December ۲۰۲۶",
-      "webpage_publish_time": "۱۹:۱۰",
-      "topic": "عمومی و ایران",
-      "title": "نقض حریم هوایی فنلاند؛ اتحادیه اروپا و ناتو محکوم کردند؛ سفیر روسیه احضار شد",
-      "summary": "الکساندر استوب، رئیس‌جمهوری فنلاند، اعلام کرد شیئی که جنگنده‌های این کشور روز چهارشنبه در حریم هوایی فنلاند سرنگون کردند، به احتمال بسیار زیاد یک موشک کروز روسی حامل مواد منفجره بوده است.",
-      "source": "Euronews Persian",
-      "source_datetime_fa": "۴ دی • ۱۹:۰۰",
-      "source_date_raw": "2026-12-25T15:30:03+00:00",
-      "category": "سیاست و دیپلماسی",
-      "tags": [
-        "رویداد",
-        "گزارش"
-      ],
-      "link": "https://parsi.euronews.com/2026/12/25/violation-of-finnish-airspace-eu-and-nato-condemn-russian-ambassador-summoned"
     }
   ]
 }
