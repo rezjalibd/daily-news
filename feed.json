@@ -3,8 +3,26 @@
   "home_page_url": "https://news.recart.ir/",
   "feed_url": "https://news.recart.ir/feed.json",
   "description": "فید یکپارچه اخبار روزانه، فناوری و رسانه",
-  "last_updated": "2026-12-25T00:20:13.681386+00:00",
+  "last_updated": "2026-12-25T00:43:25.016334+00:00",
   "items": [
+    {
+      "hash": "2f898fe2297a112f",
+      "webpage_persian_date": "۴ دی ۱۴۰۵",
+      "webpage_gregorian_date": "۲۵ December ۲۰۲۶",
+      "webpage_publish_time": "۰۴:۱۳",
+      "topic": "عمومی و ایران",
+      "title": "اوکراین و روسیه با آغاز آتش‌بس کریسمس یکدیگر را به نقض آن متهم کردند",
+      "summary": "اوکراین و روسیه پنج‌شنبه سوم دی نخستین مرحله از سه آتش‌بس برنامه‌ریزی‌شده برای تعطیلات پایان سال را آغاز کردند. با وجود کاهش شدت درگیری‌ها، دو کشور یکدیگر را به نقض آتش‌بس متهم کردند و مسکو پیشنهاد کی‌یف برای تمدید آن را نپذیرفت.",
+      "source": "Iran International",
+      "source_datetime_fa": "۴ دی • ۰۳:۴۹",
+      "source_date_raw": "2026-12-25T00:19:04+00:00",
+      "category": "جامعه و رویدادها",
+      "tags": [
+        "رویداد",
+        "گزارش"
+      ],
+      "link": "https://www.iranintl.com/202612259752"
+    },
     {
       "hash": "a7568c71132a10ca",
       "webpage_persian_date": "۴ دی ۱۴۰۵",
@@ -1768,24 +1786,6 @@
         "هنر"
       ],
       "link": "https://deadline.com/2026/12/the-gilded-age-season-4-finale-viewership-hbo-1237258147/"
-    },
-    {
-      "hash": "e5906577591bffb2",
-      "webpage_persian_date": "۴ دی ۱۴۰۵",
-      "webpage_gregorian_date": "۲۵ December ۲۰۲۶",
-      "webpage_publish_time": "۲۱:۱۰",
-      "topic": "عمومی و ایران",
-      "title": "سرطان لوزالمعده؛ مکرون در مناقشه بر سر دسترسی به درمانی امیدبخش وارد شد",
-      "summary": "داروی جدید «راسونک» که از نوامبر در اتحادیه اروپا مجاز است، در قالب پوشش بیمه درمانی برای بیماران فرانسوی در دسترس نبود. پس از پیگیری‌های والری پِشت، مبتلا به سرطان پانکراس، اکنون این وضعیت برطرف شده است.",
-      "source": "Euronews Persian",
-      "source_datetime_fa": "۳ دی • ۲۱:۰۳",
-      "source_date_raw": "2026-12-24T17:33:08+00:00",
-      "category": "جامعه و رویدادها",
-      "tags": [
-        "رویداد",
-        "گزارش"
-      ],
-      "link": "https://parsi.euronews.com/2026/12/24/pancreatic-cancer-emmanuel-macron-intervenes-in-the-battle-for-access-to-a-promising-treat"
     }
   ]
 }
