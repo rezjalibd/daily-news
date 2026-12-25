@@ -3,8 +3,43 @@
   "home_page_url": "https://news.recart.ir/",
   "feed_url": "https://news.recart.ir/feed.json",
   "description": "فید یکپارچه اخبار روزانه، فناوری و رسانه",
-  "last_updated": "2026-12-25T17:50:19.837266+00:00",
+  "last_updated": "2026-12-25T18:00:25.344073+00:00",
   "items": [
+    {
+      "hash": "7290631bc3111d59",
+      "webpage_persian_date": "۵ دی ۱۴۰۵",
+      "webpage_gregorian_date": "۲۶ December ۲۰۲۶",
+      "webpage_publish_time": "۲۱:۳۰",
+      "topic": "عمومی و ایران",
+      "title": "شانس استقلال برای صدرنشینی در نیم‌فصل اول لیگ برتر",
+      "summary": "در پایان هفته هفدهم لیگ برتر فوتبال ایران، پرسپولیس با ۳۶ امتیاز، صدرنشین شد. استقلال با یک بازی کمتر، ۳۴ امتیازی است. استقلال در صورت پیروزی در بازی باقیمانده خود که ۸ دی در برابر خیبر خرم‌آباد برگزار می‌شود، صدرنشین لیگ در نیم‌فصل خواهد شد.",
+      "source": "Iran International",
+      "source_datetime_fa": "۴ دی • ۲۱:۱۹",
+      "source_date_raw": "2026-12-25T17:49:53+00:00",
+      "category": "جامعه و رویدادها",
+      "tags": [
+        "رویداد",
+        "گزارش"
+      ],
+      "link": "https://www.iranintl.com/202612254984"
+    },
+    {
+      "hash": "4ad23d1b773b749b",
+      "webpage_persian_date": "۵ دی ۱۴۰۵",
+      "webpage_gregorian_date": "۲۶ December ۲۰۲۶",
+      "webpage_publish_time": "۲۱:۳۰",
+      "topic": "فناوری و هوش مصنوعی",
+      "title": "تویوتا برای تولید ۱۰ میلیون خودرو در سال ۲۰۲۷ برنامه دارد",
+      "summary": "تویوتا قصد دارد با افزایش سه درصدی ظرفیت تولید، در سال آینده ۱۰ میلیون دستگاه خودرو به بازار جهانی عرضه کند. بوکمارک اشتراک بعدی عکاس: کیوان هندی / © زومیت تویوتا قصد دارد با افزایش سه درصدی ظرفیت تولید، در سال آینده ۱۰ میلیون دستگاه خودرو به بازار جهانی عرضه کند. تویوتا با تکیه بر استراتژی چندگانه، قصد دارد بیش از نیمی از تولیدات خود را به مدل‌های هیبریدی اختصاص دهد . این خودروساز بزرگ ژاپنی پیش‌بینی می‌کند که در سال ۲۰۲۷، ۵٫۳ میلیون دستگاه خودروی هیبریدی تولید کند که رشدی قابل‌توجه نسبت به آمار ۵٫۰۵ میلیون دستگاهی سال ۲۰۲۶ محسوب می‌شود. برنامه‌های توسعه‌ای این برند تنها به افزایش تیراژ محدود نمی‌شود. تویوتا در حال تقویت حضور خود در بازارهای نوظهور مانند برزیل و هند است و قصد دارد با معرفی مدل‌های هیبریدی و برقی جدید در چین، رقابت جدی‌تری با تولیدکنندگان داخلی این کشور داشته باشد. با وجود این گسترش جهانی، ژاپن همچنان با تولید ۳.۴ میلیون دستگاه، قطب اصلی تولیدات این شرکت باقی خواهد ماند. کپی لینک نوسازی زیرساخت‌های تولید در کنار اهداف کمی، تویوتا از برنامه‌ای برای بازسازی اساسی کارخانه‌ی Motomachi خبر داد. این مرکز که از سال ۱۹۵۹ فعالیت می‌کند، در سال ۲۰۲۹ خطوط تولید انبوه خود را برای نوسازی متوقف خواهد کرد تا در سال ۲۰۳۳ با بهره‌گیری از هوش مصنوعی و رباتیک به چرخه‌ی تولید بازگردد. مدیران این شرکت تأکید دارند که سایر کارخانه‌های داخلی در طول این دوره‌ی چهارساله، کمبود عرضه را جبران خواهند کرد. این اقدام نشان‌دهنده‌ی عزم جدی تویوتا برای مدرن‌سازی زیرساخت‌های قدیمی در عین حفظ تداوم تولید است. آره نه نظر بوکمارک اشتراک چی کم داشت؟ (اختیاری)",
+      "source": "Zoomit",
+      "source_datetime_fa": "۴ دی • ۲۱:۱۵",
+      "source_date_raw": "2026-12-25T17:45:00+00:00",
+      "category": "هوش مصنوعی مولد",
+      "tags": [
+        "هوش مصنوعی"
+      ],
+      "link": "https://www.zoomit.ir/car/473724-toyota-production-target-2027/"
+    },
     {
       "hash": "3fb9c0970a643e40",
       "webpage_persian_date": "۵ دی ۱۴۰۵",
@@ -1738,42 +1773,6 @@
         "هنر"
       ],
       "link": "https://www.billboard.com/culture/product-recommendations/disney-parks-magical-christmas-day-parade-2026-watch-free-1236413003/"
-    },
-    {
-      "hash": "a5aff77dd6a709d9",
-      "webpage_persian_date": "۴ دی ۱۴۰۵",
-      "webpage_gregorian_date": "۲۵ December ۲۰۲۶",
-      "webpage_publish_time": "۱۶:۳۰",
-      "topic": "مدیا و هنر",
-      "title": "‘Bridgerton’ Season 5 Sets Premiere Date On Netflix",
-      "summary": "Bridgerton fans have one more gift this Christmas Day. Netflix has set the release date for the show’s upcoming fifth season. Season 4 of the Shondaland regency era series — starring Hannah Dodd as Francesca Bridgerton and Masali Baduza as Michaela Stirling — will debut all eight of its episodes on May 13, 2027. این [ ] «فصل جدیدی در راه است، و با آن، باید برای آن مناسبت لباس بپوشید»، جولی اندروز بانوی ویستلداون - که در این فصل هویت جدیدی دارد - در یک تیزر تریلر در حالی که فرانچسکا و میکایلا لباس‌ها را در مودیست می‌پوشند، می‌گوید. \"اگرچه گاهی اوقات تناسب کامل ممکن است نزدیکتر از چیزی باشد که فکر می کنیم.\" فرانچسکا، دختر وسطی درونگرا لیدی ویولت بریجرتون (روث جمل) و ویسکونت ادموند بریگرتون، اولین عشق خود، جان استرلینگ (ویکتور علی) را در فصل 3 ملاقات کرد و با او ازدواج کرد، اما درگذشت غم انگیز او از سردرد مرگبار در فصل 4 او را به سوگ واداشت. فصل 5 فرانچسکا و مایکلا را وارد فصل‌های جدیدی از عشق و امید می‌کند و فرانچسکا دوباره وارد بازار ازدواج می‌شود و مایکلا شانسی را که قبلاً فکرش را نمی‌کردند، می‌برد. در ددلاین تماشا کنید وقتی این زوج برای اولین بار در پایان فصل 3 با هم ملاقات کردند، فرانچسکا بسیار شبیه یک گوزن در چراغ‌های جلو واکنش نشان داد، و افشای جنسیت‌برانگیز مایکلا باعث شد که داستان عشق تلویزیونی آنها در مقایسه با همتای ادبی آنها در فیلم «وقتی او شرور بود» جولیا کوین، چگونه پیش می‌رود. این اکشن دو سال پس از مرگ جان آغاز می‌شود، زمانی که فرن تصمیم می‌گیرد عملاً دوباره وارد عرصه ازدواج شود.",
-      "source": "Deadline",
-      "source_datetime_fa": "۴ دی • ۱۶:۳۰",
-      "source_date_raw": "2026-12-25T13:00:00+00:00",
-      "category": "هوش مصنوعی مولد",
-      "tags": [
-        "سینما",
-        "نتفلیکس"
-      ],
-      "link": "https://deadline.com/2026/12/bridgerton-season-5-release-date-netflix-1237257502/"
-    },
-    {
-      "hash": "a459c757412085fb",
-      "webpage_persian_date": "۴ دی ۱۴۰۵",
-      "webpage_gregorian_date": "۲۵ December ۲۰۲۶",
-      "webpage_publish_time": "۱۶:۳۰",
-      "topic": "مدیا و هنر",
-      "title": "‘Tis the Season: Where to Stream NBA Christmas Day Games",
-      "summary": "Some of the big matchups include a finals rematch between the Spurs and Knicks and the 76ers visiting the Lakers If you purchase an independently reviewed product or service through a link on our website, Rolling Stone may receive an affiliate commission. NBA s Christmas Day games are a time-honored tradition, and the league has given basketball fans a big present this year. As usual, there will be five matchups total. The marquee matchup is a finals rematch between the New York Knicks and the San Antonio Spurs. LeBron James will visit his old stomping ground when the Philadelphia 76ers visit the Los Angeles Lakers in what will be another can t-miss game. The Heat will visit the Celtics, who are on a hot streak in the Eastern Conference. The Thunder will play the Timberwolves, while the Nuggets will visit the Warriors. All five games will air on ABC and ESPN and be available to stream on ESPN Unlimited. NBA همچنین پخش متناوب Dunk the Halls خود را برای سومین سال بازمی گرداند. استریم Disney+ یک نسخه زنده و متحرک از بازی Knicks vs. Spurs را در زمان واقعی با شخصیت‌های دیزنی ارائه خواهد کرد. اگر به‌دنبال پخش زنده بازی‌ها هستید، می‌توانید ABC را به صورت رایگان از طریق آنتن یا با استفاده آزمایشی رایگان از سرویس پخش زنده تلویزیونی مانند DirecTV یا Fubo دریافت کنید. ESPN همچنین با یک سرویس پخش زنده تلویزیونی در دسترس است. در اینجا چند گزینه وجود دارد. DirecTV is available with a five-day free trial, and it carries ABC, ESPN, and ESPN Unlimited in the Entertainment package tier and above. It also offers customizable plans. Fubo is available with a five-day free trial. You can get ESPN Unlimited and ABC in Fubo s two main plans.",
-      "source": "Rolling Stone",
-      "source_datetime_fa": "۴ دی • ۱۶:۳۰",
-      "source_date_raw": "2026-12-25T13:00:00+00:00",
-      "category": "هوش مصنوعی مولد",
-      "tags": [
-        "رسانه",
-        "هنر"
-      ],
-      "link": "https://www.rollingstone.com/tv-movies/tv-movie-news/stream-nba-christmas-games-lakers-76ers-knicks-spurs-online-1235682460/"
     }
   ]
 }
