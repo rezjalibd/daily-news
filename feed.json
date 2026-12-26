@@ -3,8 +3,26 @@
   "home_page_url": "https://news.recart.ir/",
   "feed_url": "https://news.recart.ir/feed.json",
   "description": "فید یکپارچه اخبار روزانه، فناوری و رسانه",
-  "last_updated": "2026-12-26T22:40:26.256379+00:00",
+  "last_updated": "2026-12-26T22:50:22.824515+00:00",
   "items": [
+    {
+      "hash": "2f0f2361bd1454e4",
+      "webpage_persian_date": "۶ دی ۱۴۰۵",
+      "webpage_gregorian_date": "۲۷ December ۲۰۲۶",
+      "webpage_publish_time": "۰۲:۲۰",
+      "topic": "عمومی و ایران",
+      "title": "ارتش آمریکا در بحبوحه افزایش تنش با کوبا ۱۹ هواپیمای سوخت‌رسان را به فلوریدا منتقل کرد",
+      "summary": "خبرگزاری فرانسه با بررسی داده‌های پروازی گزارش داد ارتش آمریکا طی ۲۴ ساعت، ۱۹ هواپیمای سوخت‌رسان را به ایالت فلوریدا منتقل کرده است. این تحرکات در بحبوحه افزایش گمانه‌زنی‌ها درباره احتمال اقدام نظامی واشینگتن علیه کوبا صورت گرفته است.",
+      "source": "Iran International",
+      "source_datetime_fa": "۶ دی • ۰۲:۰۲",
+      "source_date_raw": "2026-12-26T22:32:35+00:00",
+      "category": "جامعه و رویدادها",
+      "tags": [
+        "رویداد",
+        "گزارش"
+      ],
+      "link": "https://www.iranintl.com/202612266202"
+    },
     {
       "hash": "685aec3cd664b9a3",
       "webpage_persian_date": "۶ دی ۱۴۰۵",
@@ -1783,24 +1801,6 @@
         "گزارش"
       ],
       "link": "https://parsi.euronews.com/video/2026/12/26/mglh-khbri-di-dsambr-shamgahi"
-    },
-    {
-      "hash": "72d7d39fe0decb79",
-      "webpage_persian_date": "۶ دی ۱۴۰۵",
-      "webpage_gregorian_date": "۲۷ December ۲۰۲۶",
-      "webpage_publish_time": "۲۰:۴۰",
-      "topic": "عمومی و ایران",
-      "title": "سیل و رانش زمین در اکوادور دست‌کم ۱۷ کشته بر جای گذاشت",
-      "summary": "سیل و رانش زمین ناشی از بارندگی‌های شدید مرتبط با ال‌نینو در اکوادور دست‌کم ۱۷ کشته بر جای گذاشت و فعالیت بزرگ‌ترین پالایشگاه نفت این کشور را متوقف کرد. هم‌زمان، پرو و پاراگوئه نیز با سیلاب‌های مرگبار روبه‌رو شده‌اند؛ ال‌نینوی امسال شدیدترین دوره ثبت‌شده از سال ۱۹۵۰ توصیف شده است.",
-      "source": "Euronews Persian",
-      "source_datetime_fa": "۵ دی • ۲۰:۳۰",
-      "source_date_raw": "2026-12-26T17:00:18+00:00",
-      "category": "جامعه و رویدادها",
-      "tags": [
-        "رویداد",
-        "گزارش"
-      ],
-      "link": "https://parsi.euronews.com/2026/12/26/ecuador-floods-landslides-el-nino-17-dead-refinery-shutdown-2026"
     }
   ]
 }
