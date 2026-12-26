@@ -3,8 +3,44 @@
   "home_page_url": "https://news.recart.ir/",
   "feed_url": "https://news.recart.ir/feed.json",
   "description": "فید یکپارچه اخبار روزانه، فناوری و رسانه",
-  "last_updated": "2026-12-26T08:41:30.809685+00:00",
+  "last_updated": "2026-12-26T08:51:12.366726+00:00",
   "items": [
+    {
+      "hash": "f1d8568962618d8d",
+      "webpage_persian_date": "۵ دی ۱۴۰۵",
+      "webpage_gregorian_date": "۲۶ December ۲۰۲۶",
+      "webpage_publish_time": "۱۲:۲۱",
+      "topic": "عمومی و ایران",
+      "title": "اندونزی گزارش‌ها را درباره خرید سامانه‌های اس‌۴۰۰ از ترکیه تکذیب کرد",
+      "summary": "وزارت دفاع اندونزی اعلام کرد این کشور برنامه‌ای برای خرید سامانه‌های پدافند هوایی اس‌۴۰۰ ساخت روسیه از ترکیه ندارد و انتقال این سامانه‌ها به اندونزی در جریان نیست. واگذاری اس‌۴۰۰ می‌تواند راه را برای خرید جنگنده‌های اف‌۳۵ آمریکایی از سوی آنکارا باز کند.",
+      "source": "Iran International",
+      "source_datetime_fa": "۵ دی • ۱۲:۰۰",
+      "source_date_raw": "2026-12-26T08:30:00+00:00",
+      "category": "سیاست و دیپلماسی",
+      "tags": [
+        "رویداد",
+        "گزارش"
+      ],
+      "link": "https://www.iranintl.com/2026122697400"
+    },
+    {
+      "hash": "76b4bff4a97d9485",
+      "webpage_persian_date": "۵ دی ۱۴۰۵",
+      "webpage_gregorian_date": "۲۶ December ۲۰۲۶",
+      "webpage_publish_time": "۱۲:۲۱",
+      "topic": "عمومی و ایران",
+      "title": "جواد داوری رئیس فدراسیون بسکتبال ماند",
+      "summary": "جواد داوری با کسب ۴۰ رای از مجموع ۵۱ رای ریخته شده، برای یک دوره چهار ساله دیگر در سمت ریاست فدراسیون بسکتبال ابقا شد.",
+      "source": "Iran International",
+      "source_datetime_fa": "۵ دی • ۱۱:۴۹",
+      "source_date_raw": "2026-12-26T08:19:22+00:00",
+      "category": "جامعه و رویدادها",
+      "tags": [
+        "رویداد",
+        "گزارش"
+      ],
+      "link": "https://www.iranintl.com/202612262973"
+    },
     {
       "hash": "2d14551ae237a165",
       "webpage_persian_date": "۵ دی ۱۴۰۵",
@@ -1740,41 +1776,6 @@
         "گزارش"
       ],
       "link": "https://parsi.euronews.com/2026/12/25/winter-swim-in-lake-berlin-sydney-experiences-one-of-its-coldest-christmases"
-    },
-    {
-      "hash": "71ff86b609a280fc",
-      "webpage_persian_date": "۵ دی ۱۴۰۵",
-      "webpage_gregorian_date": "۲۶ December ۲۰۲۶",
-      "webpage_publish_time": "۲۳:۱۰",
-      "topic": "عمومی و ایران",
-      "title": "نخست‌وزیر و وزیر دفاع اسرائیل ۲۶ فروردین را آخرین مهلت خلع سلاح حماس تعیین کردند",
-      "summary": "کانال ۱۳ اسرائیل جمعه چهارم دی گزارش داد گادی آیزنکوت، نخست‌وزیر اسرائیل، و آویگدور لیبرمن، وزیر دفاع این کشور ۲۶ فروردین ۱۴۰۶ را آخرین مهلت خلع سلاح حماس تعیین کردند.",
-      "source": "Iran International",
-      "source_datetime_fa": "۴ دی • ۲۲:۴۴",
-      "source_date_raw": "2026-12-25T19:14:07+00:00",
-      "category": "جامعه و رویدادها",
-      "tags": [
-        "رویداد",
-        "گزارش"
-      ],
-      "link": "https://www.iranintl.com/202612256953"
-    },
-    {
-      "hash": "f69181b2542b3002",
-      "webpage_persian_date": "۵ دی ۱۴۰۵",
-      "webpage_gregorian_date": "۲۶ December ۲۰۲۶",
-      "webpage_publish_time": "۲۳:۰۰",
-      "topic": "عمومی و ایران",
-      "title": "پژوهش تازه: حدود یک‌سوم افراد پس از ۵ دقیقه گفت‌وگو با هوش مصنوعی تغییر عقیده دادند",
-      "summary": "پژوهشی تازه نشان می‌دهد نزدیک به یک‌سوم شرکت‌کنندگان در یک آزمایش علمی پس از تنها پنج دقیقه گفت‌وگو با هوش مصنوعی، از باورهای نادرست یا فاقد پشتوانه کافی خود دست کشیدند. این فناوری زمانی بیشترین قدرت اقناع را داشت که افراد تصور می‌کردند با یک متخصص گفت‌وگو می‌کنند.",
-      "source": "Iran International",
-      "source_datetime_fa": "۴ دی • ۲۲:۵۷",
-      "source_date_raw": "2026-12-25T19:27:32+00:00",
-      "category": "هوش مصنوعی مولد",
-      "tags": [
-        "هوش مصنوعی"
-      ],
-      "link": "https://www.iranintl.com/202612258588"
     }
   ]
 }
