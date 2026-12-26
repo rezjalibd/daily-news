@@ -3,8 +3,26 @@
   "home_page_url": "https://news.recart.ir/",
   "feed_url": "https://news.recart.ir/feed.json",
   "description": "فید یکپارچه اخبار روزانه، فناوری و رسانه",
-  "last_updated": "2026-12-26T00:10:38.789497+00:00",
+  "last_updated": "2026-12-26T01:01:07.872487+00:00",
   "items": [
+    {
+      "hash": "af1c762d7be66d7e",
+      "webpage_persian_date": "۵ دی ۱۴۰۵",
+      "webpage_gregorian_date": "۲۶ December ۲۰۲۶",
+      "webpage_publish_time": "۰۴:۳۰",
+      "topic": "عمومی و ایران",
+      "title": "سفیر کوبا: خواهان مذاکره با واشینگتن هستیم، اما در برابر تهاجم خواهیم ایستاد",
+      "summary": "هم‌زمان با بررسی گزینه‌های نظامی علیه هاوانا در پنتاگون، ارنستو سوبرون گوسمان، سفیر کوبا در سازمان ملل متحد، درباره پیامدهای حمله احتمالی آمریکا به این کشور هشدار داد و ضمن تاکید بر آمادگی کوبا برای دفاع از خود، خواستار گفت‌وگو با واشینگتن شد.",
+      "source": "Iran International",
+      "source_datetime_fa": "۵ دی • ۰۳:۵۰",
+      "source_date_raw": "2026-12-26T00:20:12+00:00",
+      "category": "جامعه و رویدادها",
+      "tags": [
+        "رویداد",
+        "گزارش"
+      ],
+      "link": "https://www.iranintl.com/202612268997"
+    },
     {
       "hash": "a62834c7d597ba47",
       "webpage_persian_date": "۵ دی ۱۴۰۵",
@@ -1756,24 +1774,6 @@
         "هوش مصنوعی"
       ],
       "link": "https://www.zoomit.ir/car/473785-peugeot-207-elit-specs-design/"
-    },
-    {
-      "hash": "7efce6d02b9e0a37",
-      "webpage_persian_date": "۵ دی ۱۴۰۵",
-      "webpage_gregorian_date": "۲۶ December ۲۰۲۶",
-      "webpage_publish_time": "۱۹:۴۰",
-      "topic": "عمومی و ایران",
-      "title": "در پرتغال شمار افراد تنها بیشتر و خانواده‌های دارای فرزند کمتر می‌شود",
-      "summary": "تازه‌ترین داده‌های آماری نشان می‌دهد که ساختار خانواده‌ها در پرتغال در حال تغییر است؛ شمار افرادی که به‌تنهایی زندگی می‌کنند افزایش یافته و خانوارهای دارای فرزند کاهش پیدا کرده‌اند.",
-      "source": "Euronews Persian",
-      "source_datetime_fa": "۴ دی • ۱۹:۳۵",
-      "source_date_raw": "2026-12-25T16:05:23+00:00",
-      "category": "جامعه و رویدادها",
-      "tags": [
-        "رویداد",
-        "گزارش"
-      ],
-      "link": "https://parsi.euronews.com/2026/12/25/in-portugal-the-number-of-single-people-is-increasing"
     }
   ]
 }
