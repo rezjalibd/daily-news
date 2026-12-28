@@ -3,8 +3,26 @@
   "home_page_url": "https://news.recart.ir/",
   "feed_url": "https://news.recart.ir/feed.json",
   "description": "فید یکپارچه اخبار روزانه، فناوری و رسانه",
-  "last_updated": "2026-12-28T18:00:56.191116+00:00",
+  "last_updated": "2026-12-28T18:10:53.567749+00:00",
   "items": [
+    {
+      "hash": "83c3cf08f1b2e9e2",
+      "webpage_persian_date": "۸ دی ۱۴۰۵",
+      "webpage_gregorian_date": "۲۹ December ۲۰۲۶",
+      "webpage_publish_time": "۲۱:۴۰",
+      "topic": "عمومی و ایران",
+      "title": "سهراب بختیاری‌زاده،سرمربی استقلال: با حفظ آرامش می‌توانیم خیبر را شکست دهیم",
+      "summary": "سهراب بختیاری‌زاده، سرمربی استقلال، دیدار این تیم مقابل خیبر خرم‌آباد را برای هر دو تیم مهم دانست و گفت استقلال با حفظ آرامش و تمرکز می‌تواند حریف خود را شکست دهد.",
+      "source": "Iran International",
+      "source_datetime_fa": "۷ دی • ۲۱:۰۴",
+      "source_date_raw": "2026-12-28T17:34:36+00:00",
+      "category": "جامعه و رویدادها",
+      "tags": [
+        "رویداد",
+        "گزارش"
+      ],
+      "link": "https://www.iranintl.com/202612287540"
+    },
     {
       "hash": "5b17e08b18b41da2",
       "webpage_persian_date": "۸ دی ۱۴۰۵",
@@ -1760,24 +1778,6 @@
         "سینما"
       ],
       "link": "https://www.rollingstone.com/tv-movies/tv-movie-news/willem-dafoe-rolling-stone-interview-1235683940/"
-    },
-    {
-      "hash": "19d8a9047deca8d3",
-      "webpage_persian_date": "۸ دی ۱۴۰۵",
-      "webpage_gregorian_date": "۲۹ December ۲۰۲۶",
-      "webpage_publish_time": "۱۸:۵۰",
-      "topic": "عمومی و ایران",
-      "title": "وداع ایتالیا با جنگنده‌های تورنادو؛ اف‌۳۵ جایگزین هواپیمای اروپایی می‌شود",
-      "summary": "نیروی هوایی ایتالیا پس از حدود ۲۹ سال فعالیت عملیاتی، جنگنده‌های تورنادو مدل ECR را از خدمت خارج کرد. ماموریت‌های این هواپیما که برای شناسایی و خنثی‌سازی سامانه‌های پدافند هوایی دشمن طراحی شده بود، به جنگنده‌های نسل پنجم اف‌۳۵ واگذار می‌شود.",
-      "source": "Euronews Persian",
-      "source_datetime_fa": "۷ دی • ۱۸:۴۶",
-      "source_date_raw": "2026-12-28T15:16:27+00:00",
-      "category": "جامعه و رویدادها",
-      "tags": [
-        "رویداد",
-        "گزارش"
-      ],
-      "link": "https://parsi.euronews.com/2026/12/28/italy-retires-tornado-ecr-fighter-jets-replaced-by-f35a"
     }
   ]
 }
