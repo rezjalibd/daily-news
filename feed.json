@@ -3,8 +3,26 @@
   "home_page_url": "https://news.recart.ir/",
   "feed_url": "https://news.recart.ir/feed.json",
   "description": "فید یکپارچه اخبار روزانه، فناوری و رسانه",
-  "last_updated": "2026-12-29T00:10:59.500094+00:00",
+  "last_updated": "2026-12-29T00:20:53.585171+00:00",
   "items": [
+    {
+      "hash": "fec0ce9f0e788a10",
+      "webpage_persian_date": "۸ دی ۱۴۰۵",
+      "webpage_gregorian_date": "۲۹ December ۲۰۲۶",
+      "webpage_publish_time": "۰۳:۵۰",
+      "topic": "عمومی و ایران",
+      "title": "کانادا، آلمان یا فرانسه؛ زندگی در کدام‌یک به‌صرفه‌تر است؟",
+      "summary": "کانادا، آلمان و فرانسه از مقاصد مهاجرت ایرانیان هستند و آلمان و کانادا پس از آمریکا میزبان بزرگ‌ترین جمعیت‌های مهاجران متولد ایران در جهان به شمار می‌روند. اما هزینه زندگی در این سه کشور چقدر است و مردم کدام‌یک پس از پرداخت مالیات، اجاره خانه و سایر هزینه‌های ضروری، قدرت خرید بیشتری دارند؟",
+      "source": "Euronews Persian",
+      "source_datetime_fa": "۸ دی • ۰۳:۴۲",
+      "source_date_raw": "2026-12-29T00:12:45+00:00",
+      "category": "جامعه و رویدادها",
+      "tags": [
+        "رویداد",
+        "گزارش"
+      ],
+      "link": "https://parsi.euronews.com/2026/12/29/canada-germany-france-which-country-is-more-affordable-to-live-in"
+    },
     {
       "hash": "52f5709dbdef494f",
       "webpage_persian_date": "۸ دی ۱۴۰۵",
@@ -1767,24 +1785,6 @@
         "سینما"
       ],
       "link": "https://deadline.com/2026/12/emily-deschanel-james-roday-rodriguez-thoughts-and-prayers-1237259268/"
-    },
-    {
-      "hash": "46d2e05ccc3a09ea",
-      "webpage_persian_date": "۸ دی ۱۴۰۵",
-      "webpage_gregorian_date": "۲۹ December ۲۰۲۶",
-      "webpage_publish_time": "۲۲:۵۰",
-      "topic": "عمومی و ایران",
-      "title": "اعتراض‌ها در رم و برلین در پی حملات آمریکا به کوبا برپا شد",
-      "summary": "معترضان روز دوشنبه ۲۸ دسامبر ۲۰۲۶ در برابر سفارت‌های ایالات متحده در رم و برلین گرد آمدند تا به حملات هوایی آمریکا به کوبا اعتراض کنند. این تجمع‌ها در بحبوحه قطع روابط دیپلماتیک میان واشنگتن و هاوانا صورت می‌گیرد.",
-      "source": "Euronews Persian",
-      "source_datetime_fa": "۷ دی • ۲۲:۴۱",
-      "source_date_raw": "2026-12-28T19:11:27+00:00",
-      "category": "سیاست و دیپلماسی",
-      "tags": [
-        "رویداد",
-        "گزارش"
-      ],
-      "link": "https://parsi.euronews.com/video/2026/12/28/protests-erupt-in-rome-and-berlin-over-us-strikes-on-cuba"
     }
   ]
 }
