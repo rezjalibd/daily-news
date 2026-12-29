@@ -3,8 +3,26 @@
   "home_page_url": "https://news.recart.ir/",
   "feed_url": "https://news.recart.ir/feed.json",
   "description": "فید یکپارچه اخبار روزانه، فناوری و رسانه",
-  "last_updated": "2026-12-29T05:51:06.522499+00:00",
+  "last_updated": "2026-12-29T06:01:04.921667+00:00",
   "items": [
+    {
+      "hash": "b3627203f5323463",
+      "webpage_persian_date": "۸ دی ۱۴۰۵",
+      "webpage_gregorian_date": "۲۹ December ۲۰۲۶",
+      "webpage_publish_time": "۰۹:۳۰",
+      "topic": "عمومی و ایران",
+      "title": "وزیر خارجه چین حمله آمریکا به کوبا را استفاده «خودسرانه» از زور دانست",
+      "summary": "وانگ یی، وزیر خارجه چین روز سه‌شنبه حمله نظامی آمریکا به کوبا را محکوم کرد و آن را استفاده‌ای «خودسرانه» از زور خواند.",
+      "source": "Euronews Persian",
+      "source_datetime_fa": "۸ دی • ۰۹:۳۰",
+      "source_date_raw": "2026-12-29T06:00:11+00:00",
+      "category": "جامعه و رویدادها",
+      "tags": [
+        "رویداد",
+        "گزارش"
+      ],
+      "link": "https://parsi.euronews.com/2026/12/29/chinas-foreign-minister-described-the-us-attack-on-cuba-as-an-arbitrary-use-of-force"
+    },
     {
       "hash": "2fee9f478ba9c72e",
       "webpage_persian_date": "۸ دی ۱۴۰۵",
@@ -1772,25 +1790,6 @@
         "نتفلیکس"
       ],
       "link": "https://www.rollingstone.com/product-recommendations/lifestyle/netflix-free-subscription-hack-1235553467/"
-    },
-    {
-      "hash": "90ddeff60fb34742",
-      "webpage_persian_date": "۸ دی ۱۴۰۵",
-      "webpage_gregorian_date": "۲۹ December ۲۰۲۶",
-      "webpage_publish_time": "۰۰:۱۰",
-      "topic": "مدیا و هنر",
-      "title": "امید اسکار نتفلیکس، «La Bola Negra» به مجموعه معیارها (انحصاری) بپیوندد",
-      "summary": "این فیلم که داستان سه مرد همجنس‌باز را دنبال می‌کند که زندگی‌شان در طول نسل‌ها توسط فدریکو گارسیا لورکا به هم پیوند خورده است، در سال 2027 بر روی بلو-ری و 4K منتشر خواهد شد. La Bola Negra، خاویر آمبروسی و حماسه اسپانیایی زبان خاویر کالوو که در حال حاضر در حال تولید انحصاری اسکار است. گزارش دهید. این فیلم که سه مرد همجنس‌باز را دنبال می‌کند که زندگی‌شان در نسل‌ها توسط فدریکو گارسیا لورکا به هم مرتبط است، در سال 2027 روی بلو-ری و 4K منتشر می‌شود. Criterion هر سال تنها تعداد انگشت شماری از عناوین برجسته هنری - کلاسیک و معاصر - را برای پیوستن به مجموعه‌اش انتخاب می‌کند و سپس آنها را با بالاترین کیفیت فنی و مکمل‌های اصلی منتشر می‌کند. انتخاب شدن به عنوان یک نشان افتخار بزرگ در جامعه جهانی سینماست. داستان های مرتبط کسب و کار قرارداد نتفلیکس در جام جهانی وارد عرصه سیاسی شد تلویزیون هون لی نماینده یا مدیری نداشت. سپس او برای پخش‌کننده East of Eden La Bola Negra، نت‌فلیکس، تست شد، در همین حال، تعداد بسیار کمی از فیلم‌های خود را خارج از پلتفرم پخش خود در دسترس قرار داده است. اما زمانی که فیلم‌هایش توسط مجموعه معیار مورد استفاده قرار می‌گیرد استثنا قائل می‌شود. Criterion قبلا 12 عنوان دیگر از استریمر منتشر کرده است: Cary Fukunaga's Beasts of No Nation، Alfonso Cuaron's Roma، مارتین اسکورسیزی Rolling Thunder Revue: A Bob Dylan Story، Scorsese The Irishman، Noah Baumbachs's Marriage John Boumbach, Marriage Johnson Dinsonry. جون هو اوکجا، جین کمپیون، قدرت سگ، گیرمو دل تورو پینوکیو، دی ریس مادباوند، ریچارد لینکلیتر نوول وگ، دل تورو فرانکنشتاین و کریس آپلهانس و مگی کانگ از کیپاپ دمون شکارچیان.",
-      "source": "Hollywood Reporter",
-      "source_datetime_fa": "۸ دی • ۰۰:۰۶",
-      "source_date_raw": "2026-12-28T20:36:06+00:00",
-      "category": "هوش مصنوعی مولد",
-      "tags": [
-        "عامل‌های هوشمند",
-        "سینما",
-        "نتفلیکس"
-      ],
-      "link": "https://www.hollywoodreporter.com/movies/movie-news/la-bola-criterion-collection-1236781032/"
     }
   ]
 }
