@@ -3,8 +3,26 @@
   "home_page_url": "https://news.recart.ir/",
   "feed_url": "https://news.recart.ir/feed.json",
   "description": "فید یکپارچه اخبار روزانه، فناوری و رسانه",
-  "last_updated": "2026-12-29T04:51:11.746891+00:00",
+  "last_updated": "2026-12-29T05:01:05.178784+00:00",
   "items": [
+    {
+      "hash": "d1305014e22c232a",
+      "webpage_persian_date": "۸ دی ۱۴۰۵",
+      "webpage_gregorian_date": "۲۹ December ۲۰۲۶",
+      "webpage_publish_time": "۰۸:۳۰",
+      "topic": "عمومی و ایران",
+      "title": "سریال «هری پاتر» رکورد پربیننده‌ترین آغاز پخش در تاریخ اچ‌بی‌او را شکست",
+      "summary": "نخستین قسمت سریال «هری پاتر و سنگ جادو» در سه روز اول پخش ۴۶ میلیون و ۸۰۰ هزار بیننده در سراسر جهان داشت و رکوردی تازه در تاریخ شبکه اچ‌بی‌او و سرویس پخش آنلاین آن، اچ‌بی‌او مکس، ثبت کرد. این سریال همچنین رکورد ثبت‌نام کاربران جدید در اچ‌بی‌او مکس در یک بازه ۲۴ ساعته را شکست.",
+      "source": "Iran International",
+      "source_datetime_fa": "۸ دی • ۰۸:۲۰",
+      "source_date_raw": "2026-12-29T04:50:07+00:00",
+      "category": "سینما و سریال",
+      "tags": [
+        "رویداد",
+        "گزارش"
+      ],
+      "link": "https://www.iranintl.com/202612290711"
+    },
     {
       "hash": "8a177d66266752ef",
       "webpage_persian_date": "۸ دی ۱۴۰۵",
@@ -1773,24 +1791,6 @@
         "هنر"
       ],
       "link": "https://www.hollywoodreporter.com/tv/tv-news/harry-potter-premiere-hbo-max-ratings-1236786380/"
-    },
-    {
-      "hash": "26ca3729ea80be52",
-      "webpage_persian_date": "۸ دی ۱۴۰۵",
-      "webpage_gregorian_date": "۲۹ December ۲۰۲۶",
-      "webpage_publish_time": "۲۳:۵۰",
-      "topic": "عمومی و ایران",
-      "title": "با تداوم آلودگی شدید هوا در شماری از شهرهای ایران اختلاف بر سر تعطیلی مدارس ادامه دارد",
-      "summary": "با تداوم آلودگی هوا در شماری از شهرهای ایران، هوای شش کلان‌شهر در وضعیت ناسالم برای تمامی گروه‌ها قرار گرفت. مدارس تهران و اصفهان با وجود آلودگی شدید هوا همچنان به فعالیت حضوری ادامه دادند و اختلاف‌ها میان نهادهای مسئول بر سر تعطیلی مدارس بالا گرفت.",
-      "source": "Iran International",
-      "source_datetime_fa": "۷ دی • ۲۲:۳۷",
-      "source_date_raw": "2026-12-28T19:07:03+00:00",
-      "category": "جامعه و رویدادها",
-      "tags": [
-        "رویداد",
-        "گزارش"
-      ],
-      "link": "https://www.iranintl.com/202612289108"
     }
   ]
 }
